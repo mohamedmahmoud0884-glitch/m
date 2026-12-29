@@ -795,39 +795,6 @@
                 "check_b": "sec²x."
               }
             ]
-          },
-          {
-            "id": 56,
-            "url": "https://www.youtube.com/watch?v=fV7syjuq-QY",
-            "title": "Parametric Differentiation",
-            "summary": "Book-based summary; transcript text could not be retrieved, so this summary uses the book.",
-            "done": false,
-            "questions": [
-              {
-                "id": 166,
-                "prompt": "If x=t²+3 and y=4t³, find dy/dx.",
-                "answer": "6t.",
-                "solution": "Compute dx/dt=2t and dy/dt=12t²; their ratio is 12t²/(2t)=6t.",
-                "check_a": "6t.",
-                "check_b": "6t."
-              },
-              {
-                "id": 167,
-                "prompt": "State the slope formula for a parametrically defined curve.",
-                "answer": "dy/dx=(dy/dt)/(dx/dt), when dx/dt≠0.",
-                "solution": "Apply the chain rule: dy/dx=(dy/dt)(dt/dx), and dt/dx=1/(dx/dt).",
-                "check_a": "dy/dx=(dy/dt)/(dx/dt), when dx/dt≠0.",
-                "check_b": "dy/dx=(dy/dt)/(dx/dt), when dx/dt≠0."
-              },
-              {
-                "id": 168,
-                "prompt": "For x=r cos t and y=r sin t, find dy/dx.",
-                "answer": "−cot t, where sin t≠0.",
-                "solution": "Divide dy/dt=r cos t by dx/dt=−r sin t.",
-                "check_a": "−cot t, where sin t≠0.",
-                "check_b": "−cot t, where sin t≠0."
-              }
-            ]
           }
         ]
       },
@@ -1537,39 +1504,6 @@
                 "check_b": "x²+3x+C."
               }
             ]
-          },
-          {
-            "id": 57,
-            "url": "https://www.youtube.com/watch?v=p8nR0J6lrJY",
-            "title": "Trigonometric Integrals by Sum and Difference Identities",
-            "summary": "Book-based summary; transcript text could not be retrieved, so this summary uses the book.",
-            "done": false,
-            "questions": [
-              {
-                "id": 169,
-                "prompt": "Rewrite cos²x using a power-reduction identity.",
-                "answer": "cos²x=(1+cos 2x)/2.",
-                "solution": "Use cos 2x=2cos²x−1 and solve for cos²x.",
-                "check_a": "cos²x=(1+cos 2x)/2.",
-                "check_b": "cos²x=(1+cos 2x)/2."
-              },
-              {
-                "id": 170,
-                "prompt": "Rewrite sin a cos b as a sum.",
-                "answer": "sin a cos b=½[sin(a+b)+sin(a−b)].",
-                "solution": "Apply the product-to-sum identity to turn a product into two sine terms.",
-                "check_a": "sin a cos b=½[sin(a+b)+sin(a−b)].",
-                "check_b": "sin a cos b=½[sin(a+b)+sin(a−b)]."
-              },
-              {
-                "id": 171,
-                "prompt": "Evaluate ∫cos²(3x)dx.",
-                "answer": "x/2+sin(6x)/12+C.",
-                "solution": "Use cos²(3x)=(1+cos 6x)/2, then integrate each term.",
-                "check_a": "x/2+sin(6x)/12+C.",
-                "check_b": "x/2+sin(6x)/12+C."
-              }
-            ]
           }
         ]
       },
@@ -2163,6 +2097,132 @@
             ]
           }
         ]
+      }
+    ]
+  },
+  {
+    "title": "Supplemental topics from your notes",
+    "topics": [
+      {
+        "section": "S1",
+        "title": "Parametric Differentiation",
+        "summary": "Supplemental topic from your study notes; it is not a numbered section in the book. For x=x(t), y=y(t), dy/dx=(dy/dt)/(dx/dt), when dx/dt is nonzero.",
+        "videos": [
+          {
+            "id": 56,
+            "url": "https://www.youtube.com/watch?v=fV7syjuq-QY",
+            "title": "Parametric Differentiation",
+            "summary": "Book-based summary; transcript text could not be retrieved, so this summary uses the book.",
+            "done": false,
+            "questions": [
+              {
+                "id": 166,
+                "prompt": "If x=t²+3 and y=4t³, find dy/dx.",
+                "answer": "6t.",
+                "solution": "Compute dx/dt=2t and dy/dt=12t²; their ratio is 12t²/(2t)=6t.",
+                "check_a": "6t.",
+                "check_b": "6t."
+              },
+              {
+                "id": 167,
+                "prompt": "State the slope formula for a parametrically defined curve.",
+                "answer": "dy/dx=(dy/dt)/(dx/dt), when dx/dt≠0.",
+                "solution": "Apply the chain rule: dy/dx=(dy/dt)(dt/dx), and dt/dx=1/(dx/dt).",
+                "check_a": "dy/dx=(dy/dt)/(dx/dt), when dx/dt≠0.",
+                "check_b": "dy/dx=(dy/dt)/(dx/dt), when dx/dt≠0."
+              },
+              {
+                "id": 168,
+                "prompt": "For x=r cos t and y=r sin t, find dy/dx.",
+                "answer": "−cot t, where sin t≠0.",
+                "solution": "Divide dy/dt=r cos t by dx/dt=−r sin t.",
+                "check_a": "−cot t, where sin t≠0.",
+                "check_b": "−cot t, where sin t≠0."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "section": "S2",
+        "title": "Trigonometric Integrals by Identities",
+        "summary": "Supplemental topic from your study notes. Use power-reduction and product-to-sum identities to rewrite trigonometric products before integrating.",
+        "videos": [
+          {
+            "id": 57,
+            "url": "https://www.youtube.com/watch?v=p8nR0J6lrJY",
+            "title": "Trigonometric Integrals by Sum and Difference Identities",
+            "summary": "Book-based summary; transcript text could not be retrieved, so this summary uses the book.",
+            "done": false,
+            "questions": [
+              {
+                "id": 169,
+                "prompt": "Rewrite cos²x using a power-reduction identity.",
+                "answer": "cos²x=(1+cos 2x)/2.",
+                "solution": "Use cos 2x=2cos²x−1 and solve for cos²x.",
+                "check_a": "cos²x=(1+cos 2x)/2.",
+                "check_b": "cos²x=(1+cos 2x)/2."
+              },
+              {
+                "id": 170,
+                "prompt": "Rewrite sin a cos b as a sum.",
+                "answer": "sin a cos b=½[sin(a+b)+sin(a−b)].",
+                "solution": "Apply the product-to-sum identity to turn a product into two sine terms.",
+                "check_a": "sin a cos b=½[sin(a+b)+sin(a−b)].",
+                "check_b": "sin a cos b=½[sin(a+b)+sin(a−b)]."
+              },
+              {
+                "id": 171,
+                "prompt": "Evaluate ∫cos²(3x)dx.",
+                "answer": "x/2+sin(6x)/12+C.",
+                "solution": "Use cos²(3x)=(1+cos 6x)/2, then integrate each term.",
+                "check_a": "x/2+sin(6x)/12+C.",
+                "check_b": "x/2+sin(6x)/12+C."
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "title": "Book problem sheets",
+    "topics": [
+      {
+        "section": "P1",
+        "title": "Sheet 1",
+        "summary": "Book problems, printed pages 299–301.",
+        "videos": []
+      },
+      {
+        "section": "P2",
+        "title": "Sheet 2",
+        "summary": "Book problems, printed pages 302–304.",
+        "videos": []
+      },
+      {
+        "section": "P3",
+        "title": "Sheet 3",
+        "summary": "Book problems, printed page 305.",
+        "videos": []
+      },
+      {
+        "section": "P4",
+        "title": "Sheet 4",
+        "summary": "Book problems, printed pages 306–307.",
+        "videos": []
+      },
+      {
+        "section": "P5",
+        "title": "Sheet 5",
+        "summary": "Book problems, printed pages 308–309.",
+        "videos": []
+      },
+      {
+        "section": "P6",
+        "title": "Sheet 6",
+        "summary": "Book problems, printed page 310.",
+        "videos": []
       }
     ]
   }

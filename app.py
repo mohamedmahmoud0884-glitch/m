@@ -84,7 +84,7 @@ CHAPTER3 = [
 ('Differentiate y=eˣ.','eˣ.','The natural exponential is its own derivative.'),
 ('Differentiate y=e^(3x²).','6x e^(3x²).','Chain rule: e^(3x²) times the derivative 6x of the exponent.'),
 ('Simplify eˣ·e⁴.','e^(x+4).','For a common base, add exponents; checking with the exponent law gives the same form.')]),
-('3.4','Trigonometric Functions','The section develops the circular functions and their calculus behavior. Basic derivative pairs include (sin x)′=cos x and (cos x)′=−sin x; the remaining four derivatives follow from quotient and reciprocal rules. It also introduces parametric differentiation: when x=x(t) and y=y(t), dy/dx=(dy/dt)/(dx/dt), provided dx/dt≠0.','https://www.youtube.com/watch?v=FrAcvcpvMjU','Derivatives of Trigonometric Functions','Book-based summary; transcript text could not be retrieved, so this summary uses the book.',[
+('3.4','Trigonometric Functions','The section develops the circular functions and their calculus behavior. Basic derivative pairs include (sin x)′=cos x and (cos x)′=−sin x; the remaining four derivatives follow from quotient and reciprocal rules.','https://www.youtube.com/watch?v=FrAcvcpvMjU','Derivatives of Trigonometric Functions','Book-based summary; transcript text could not be retrieved, so this summary uses the book.',[
 ('Differentiate y=sin x.','cos x.','Use the basic sine derivative rule.'),
 ('Differentiate y=cos x.','−sin x.','The cosine derivative carries a negative sign.'),
 ('Differentiate y=tan x.','sec²x.','Since tan x=sin x/cos x, the quotient rule simplifies to sec²x.')]),
@@ -228,14 +228,6 @@ CHAPTER_EXTRAS = {
   ('Evaluate ∫x cos x dx.','x sin x+cos x+C.','Choose u=x, dv=cos x dx; then uv−∫vdu=x sin x−∫sin x dx.'),
   ('Evaluate ∫x²eˣ dx.','eˣ(x²−2x+2)+C.','Apply parts twice, each time differentiating the polynomial and integrating eˣ.'),
   ('Which part of ∫x ln x dx is a useful u choice?','u=ln x and dv=x dx.','Differentiating ln x simplifies it to 1/x, while x is easy to integrate.')])],
- '3.4':[('https://www.youtube.com/watch?v=fV7syjuq-QY','Parametric Differentiation','Book-based summary; transcript text could not be retrieved, so this summary uses the book.',[
-  ('If x=t²+3 and y=4t³, find dy/dx.','6t.','Compute dx/dt=2t and dy/dt=12t²; their ratio is 12t²/(2t)=6t.'),
-  ('State the slope formula for a parametrically defined curve.','dy/dx=(dy/dt)/(dx/dt), when dx/dt≠0.','Apply the chain rule: dy/dx=(dy/dt)(dt/dx), and dt/dx=1/(dx/dt).'),
-  ('For x=r cos t and y=r sin t, find dy/dx.','−cot t, where sin t≠0.','Divide dy/dt=r cos t by dx/dt=−r sin t.')])],
- '5.2':[('https://www.youtube.com/watch?v=p8nR0J6lrJY','Trigonometric Integrals by Sum and Difference Identities','Book-based summary; transcript text could not be retrieved, so this summary uses the book.',[
-  ('Rewrite cos²x using a power-reduction identity.','cos²x=(1+cos 2x)/2.','Use cos 2x=2cos²x−1 and solve for cos²x.'),
-  ('Rewrite sin a cos b as a sum.','sin a cos b=½[sin(a+b)+sin(a−b)].','Apply the product-to-sum identity to turn a product into two sine terms.'),
-  ('Evaluate ∫cos²(3x)dx.','x/2+sin(6x)/12+C.','Use cos²(3x)=(1+cos 6x)/2, then integrate each term.')])],
  '6.6':[('https://www.youtube.com/watch?v=qzj17dEMkyg','Volume of Solid of Revolution: Disk and Washer Method','Book-based summary; transcript text could not be retrieved, so this summary uses the book.',[
   ('State the washer formula about the x-axis.','V=π∫ₐᵇ(R(x)²−r(x)²)dx.','Each cross-section is an outer disk minus an inner disk.'),
   ('What is the disk-method volume for y=2 on [0,3] revolved about x-axis?','12π.','V=π∫₀³2²dx=4π·3.'),
@@ -274,6 +266,31 @@ def seed():
                     if db.execute('SELECT COUNT(*) FROM questions WHERE video_id=?',(vid,)).fetchone()[0]==0:
                         for q,a,s in vqs:
                             db.execute('INSERT INTO questions(video_id,prompt,answer,solution,check_a,check_b) VALUES(?,?,?,?,?,?)',(vid,q,a,s,a,a))
+        extras=[
+          ('Parametric Differentiation','Supplemental topic from your study notes; it is not a numbered section in the book. For x=x(t), y=y(t), dy/dx=(dy/dt)/(dx/dt), when dx/dt is nonzero.','https://www.youtube.com/watch?v=fV7syjuq-QY','Parametric Differentiation',[
+            ('If x=t²+3 and y=4t³, find dy/dx.','6t.','dx/dt=2t and dy/dt=12t², so dy/dx=12t²/(2t)=6t.'),
+            ('State the slope formula for a parametrically defined curve.','dy/dx=(dy/dt)/(dx/dt), when dx/dt≠0.','By the chain rule, dy/dx=(dy/dt)(dt/dx), and dt/dx=1/(dx/dt).'),
+            ('For x=r cos t and y=r sin t, find dy/dx.','−cot t, where sin t≠0.','Divide dy/dt=r cos t by dx/dt=−r sin t.')]),
+          ('Trigonometric Integrals by Identities','Supplemental topic from your study notes. Use power-reduction and product-to-sum identities to rewrite trigonometric products before integrating.','https://www.youtube.com/watch?v=p8nR0J6lrJY','Trigonometric Integrals by Sum and Difference Identities',[
+            ('Rewrite cos²x using a power-reduction identity.','cos²x=(1+cos 2x)/2.','Use cos 2x=2cos²x−1 and solve for cos²x.'),
+            ('Rewrite sin a cos b as a sum.','sin a cos b=½[sin(a+b)+sin(a−b)].','Apply the product-to-sum identity.'),
+            ('Evaluate ∫cos²(3x)dx.','x/2+sin(6x)/12+C.','Use cos²(3x)=(1+cos 6x)/2, then integrate both terms.')])]
+        db.execute('INSERT OR IGNORE INTO chapters(title,position) VALUES(?,?)',('Supplemental topics from your notes',7))
+        extra_cid=db.execute('SELECT id FROM chapters WHERE position=7').fetchone()[0]
+        for pos,(title,summary,url,vtitle,qs) in enumerate(extras,1):
+            sec=f'S{pos}'
+            db.execute('INSERT OR IGNORE INTO topics(chapter_id,section,title,summary,position) VALUES(?,?,?,?,?)',(extra_cid,sec,title,summary,pos))
+            tid=db.execute('SELECT id FROM topics WHERE chapter_id=? AND section=?',(extra_cid,sec)).fetchone()[0]
+            db.execute('INSERT OR IGNORE INTO videos(topic_id,url,title,summary) VALUES(?,?,?,?)',(tid,url,vtitle,'Book-based summary; transcript text could not be retrieved, so this summary uses your study notes and related book methods.'))
+            db.execute('UPDATE videos SET topic_id=?,title=? WHERE url=?',(tid,vtitle,url))
+            vid=db.execute('SELECT id FROM videos WHERE url=?',(url,)).fetchone()[0]
+            if db.execute('SELECT COUNT(*) FROM questions WHERE video_id=?',(vid,)).fetchone()[0]==0:
+                for q,a,s in qs: db.execute('INSERT INTO questions(video_id,prompt,answer,solution,check_a,check_b) VALUES(?,?,?,?,?,?)',(vid,q,a,s,a,a))
+        problem_sheets=[('Sheet 1','Book problems, printed pages 299–301.'),('Sheet 2','Book problems, printed pages 302–304.'),('Sheet 3','Book problems, printed page 305.'),('Sheet 4','Book problems, printed pages 306–307.'),('Sheet 5','Book problems, printed pages 308–309.'),('Sheet 6','Book problems, printed page 310.')]
+        db.execute('INSERT OR IGNORE INTO chapters(title,position) VALUES(?,?)',('Book problem sheets',8))
+        problem_cid=db.execute('SELECT id FROM chapters WHERE position=8').fetchone()[0]
+        for pos,(title,summary) in enumerate(problem_sheets,1):
+            db.execute('INSERT OR IGNORE INTO topics(chapter_id,section,title,summary,position) VALUES(?,?,?,?,?)',(problem_cid,f'P{pos}',title,summary,pos))
         db.commit()
         rows=[]
         for ch in db.execute('SELECT id,title FROM chapters ORDER BY position'):

@@ -1,31 +1,30 @@
 # Math Study Desk
 
-A personal math study website based on all six chapters in the supplied *Mathematics* PDF. It follows the book’s chapter and section order, stores topics, videos, summaries and review questions in SQLite, and exports the content to static JSON for the HTML/CSS/JS frontend. YouTube videos are embedded; no videos are downloaded.
+A personal math study website based on the supplied *Mathematics* PDF. The six numbered chapters and all 46 numbered sections appear in the same order as the book. A separate supplemental section holds two videos from the user's study notes, and a final section exposes the book's six problem sheets (printed pages 299–310).
 
-## Included chapters
+## Included content
 
-1. Functions and Limits — 7 sections
-2. Differentiation — 7 sections
-3. Transcendental Functions — 9 sections
-4. Logarithmic Functions — 8 sections
-5. Integration — 5 sections
-6. Integration Techniques — 10 sections
+- Chapters 1–6: all 46 numbered sections, in book order.
+- 55 verified YouTube links, each with a summary and three practice questions with hidden answers and solution steps.
+- Supplemental topics from your notes: parametric differentiation and trigonometric integral identities.
+- Book problem sheets 1–6. These are labeled as practice sheets without lesson videos; use the supplied PDF pages listed on each sheet.
+- SQLite database at `data\study.sqlite3` and static JSON at `static\data.json`.
 
-Each video has a short summary and three review questions with expandable answers and solution steps. Summaries use the book where YouTube transcript text could not be retrieved. Progress is stored in SQLite when using the Python server and in browser storage on GitHub Pages. Search filters the current chapter.
+Summaries use book content when transcripts were unavailable. YouTube videos are embedded, never downloaded. Progress is stored in SQLite on localhost and in browser storage on GitHub Pages.
 
 ## GitHub Pages
 
-The workflow in `.github/workflows/pages.yml` publishes the contents of `static/` whenever `main` is updated. The Pages site is public, and progress is saved separately in each browser.
+The workflow in `.github/workflows/pages.yml` publishes the contents of `static/` when `main` is updated. The Pages site is public, and progress is saved separately in each browser.
 
 ## Run on Windows
 
-1. Install Python 3.10 or newer if needed.
+1. Install Python 3.10 or newer.
 2. Open PowerShell and run:
    ```powershell
    cd "$env:USERPROFILE\Documents\Codex\2026-12-24\new-chat\outputs\math-study"
    python app.py
    ```
 3. Open `http://127.0.0.1:8000` in a browser.
-4. Leave the PowerShell window open while studying. Press `Ctrl+C` there to stop the local server.
+4. Leave PowerShell open while studying. Press `Ctrl+C` there to stop the server.
 
-The server listens only on localhost. SQLite data is in `data\study.sqlite3`; the static data export is `static\data.json`.
+The server listens only on localhost.
