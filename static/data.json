@@ -1,0 +1,2169 @@
+[
+  {
+    "title": "Chapter 1: Functions and Limits",
+    "topics": [
+      {
+        "section": "1.1",
+        "title": "Functions",
+        "summary": "A function assigns each input in its domain exactly one output. The chapter introduces function notation and deciding whether a rule defines a function.",
+        "videos": [
+          {
+            "id": 1,
+            "url": "https://www.youtube.com/watch?v=kLGvgj5-cec",
+            "title": "Understanding Functions: A Deep Dive into Domain & Range",
+            "summary": "Book-based summary; transcript text could not be retrieved, so this summary uses the book.",
+            "done": false,
+            "questions": [
+              {
+                "id": 1,
+                "prompt": "Does f(x)=x² define a function on the real numbers?",
+                "answer": "Yes. Each real input has exactly one square as its output.",
+                "solution": "Substitute any x: its square is unique. Different inputs may share an output, which is allowed.",
+                "check_a": "Yes. Each real input has exactly one square as its output.",
+                "check_b": "Yes. Each real input has exactly one square as its output."
+              },
+              {
+                "id": 2,
+                "prompt": "Can one input in a function have two different outputs?",
+                "answer": "No.",
+                "solution": "A function must assign exactly one output to every input in its domain.",
+                "check_a": "No.",
+                "check_b": "No."
+              },
+              {
+                "id": 3,
+                "prompt": "If f(2)=5 and f(3)=5, does that violate the definition of a function?",
+                "answer": "No.",
+                "solution": "The definition requires one output per input, not one input per output.",
+                "check_a": "No.",
+                "check_b": "No."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "section": "1.2",
+        "title": "The Domain and Range",
+        "summary": "The domain is the set of allowed inputs; the range is the set of outputs. For formulas, check restrictions such as nonzero denominators and nonnegative radicands.",
+        "videos": [
+          {
+            "id": 2,
+            "url": "https://www.youtube.com/playlist?list=PL2X54KEg-f9lSTm8IpxRnuugETvWeL4eA",
+            "title": "المجال، المدى، Domain and Range",
+            "summary": "Book-based summary; transcript text could not be retrieved, so this summary uses the book.",
+            "done": false,
+            "questions": [
+              {
+                "id": 4,
+                "prompt": "Find the domain of f(x)=√(x−3).",
+                "answer": "[3,∞).",
+                "solution": "Require x−3≥0, so x≥3.",
+                "check_a": "[3,∞).",
+                "check_b": "[3,∞)."
+              },
+              {
+                "id": 5,
+                "prompt": "Find the domain of f(x)=1/(x−4).",
+                "answer": "All real x except 4.",
+                "solution": "The denominator cannot be zero: x−4≠0.",
+                "check_a": "All real x except 4.",
+                "check_b": "All real x except 4."
+              },
+              {
+                "id": 6,
+                "prompt": "What is the range of f(x)=x² for real x?",
+                "answer": "[0,∞).",
+                "solution": "Squares are never negative, and every nonnegative value is attained.",
+                "check_a": "[0,∞).",
+                "check_b": "[0,∞)."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "section": "1.3",
+        "title": "Composition of Functions",
+        "summary": "The composition g∘f applies f first and then g: (g∘f)(x)=g(f(x)). The order matters and the intermediate output must be in the next function’s domain.",
+        "videos": [
+          {
+            "id": 54,
+            "url": "https://www.youtube.com/watch?v=S4AEZElTPDo",
+            "title": "Composition of Functions",
+            "summary": "Book-based summary; transcript text could not be retrieved, so this summary uses the book.",
+            "done": false,
+            "questions": [
+              {
+                "id": 160,
+                "prompt": "If f(x)=x+1 and g(x)=x², find (g∘f)(2).",
+                "answer": "9.",
+                "solution": "First f(2)=3, then g(3)=3²=9.",
+                "check_a": "9.",
+                "check_b": "9."
+              },
+              {
+                "id": 161,
+                "prompt": "For f(x)=2x and g(x)=x−5, find (f∘g)(x).",
+                "answer": "2x−10.",
+                "solution": "Apply g first: g(x)=x−5. Then f(g(x))=2(x−5).",
+                "check_a": "2x−10.",
+                "check_b": "2x−10."
+              },
+              {
+                "id": 162,
+                "prompt": "Are f∘g and g∘f always equal?",
+                "answer": "No.",
+                "solution": "Composition order can change the result; for example with f(x)=2x and g(x)=x+1, f∘g=2x+2 while g∘f=2x+1.",
+                "check_a": "No.",
+                "check_b": "No."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "section": "1.4",
+        "title": "The Inverse of a Function",
+        "summary": "An inverse reverses a one-to-one function’s input-output mapping. Find it by writing y=f(x), swapping x and y, and solving for y; verify the domain and range.",
+        "videos": [
+          {
+            "id": 4,
+            "url": "https://www.youtube.com/watch?v=kLGvgj5-cec&t=1460s",
+            "title": "Understanding Functions: A Deep Dive into Domain & Range — inverse section",
+            "summary": "Book-based summary; transcript text could not be retrieved, so this summary uses the book.",
+            "done": false,
+            "questions": [
+              {
+                "id": 10,
+                "prompt": "Find the inverse of f(x)=3x+2.",
+                "answer": "f⁻¹(x)=(x−2)/3.",
+                "solution": "Set y=3x+2, swap x and y, then solve x=3y+2 for y.",
+                "check_a": "f⁻¹(x)=(x−2)/3.",
+                "check_b": "f⁻¹(x)=(x−2)/3."
+              },
+              {
+                "id": 11,
+                "prompt": "Is f(x)=x² invertible on all real numbers?",
+                "answer": "No.",
+                "solution": "It is not one-to-one because f(2)=f(−2). Restricting the domain can make an inverse possible.",
+                "check_a": "No.",
+                "check_b": "No."
+              },
+              {
+                "id": 12,
+                "prompt": "What should f(f⁻¹(x)) equal for x in the inverse’s domain?",
+                "answer": "x.",
+                "solution": "The inverse undoes the original function, so composing them returns the input.",
+                "check_a": "x.",
+                "check_b": "x."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "section": "1.5",
+        "title": "Limits: A Numerical and Graphical Approach",
+        "summary": "A limit describes the value f(x) approaches as x approaches a, even if f(a) is undefined or different. Tables and graphs help estimate limits; two-sided limits require matching one-sided behavior.",
+        "videos": [
+          {
+            "id": 55,
+            "url": "https://www.youtube.com/watch?v=9t17cG-jXmM",
+            "title": "Introduction to Limits (Calculus 1)",
+            "summary": "Book-based summary; transcript text could not be retrieved, so this summary uses the book.",
+            "done": false,
+            "questions": [
+              {
+                "id": 163,
+                "prompt": "For f(x)=x+4, find lim x→2 f(x).",
+                "answer": "6.",
+                "solution": "As x approaches 2, x+4 approaches 2+4=6.",
+                "check_a": "6.",
+                "check_b": "6."
+              },
+              {
+                "id": 164,
+                "prompt": "If the left limit is 3 and the right limit is 3, what is the two-sided limit?",
+                "answer": "3.",
+                "solution": "The one-sided limits agree, so the two-sided limit exists and equals 3.",
+                "check_a": "3.",
+                "check_b": "3."
+              },
+              {
+                "id": 165,
+                "prompt": "Can a limit exist when f(a) is undefined?",
+                "answer": "Yes.",
+                "solution": "A limit depends on nearby values, not necessarily the value at a itself.",
+                "check_a": "Yes.",
+                "check_b": "Yes."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "section": "1.6",
+        "title": "Limits Involving Infinity",
+        "summary": "This section studies limits as x grows without bound or decreases without bound, and functions that grow without bound near a point. Use dominant behavior and graph/table trends to identify finite limits, divergence, and horizontal or vertical asymptotes.",
+        "videos": [
+          {
+            "id": 6,
+            "url": "https://www.youtube.com/watch?v=bxY9At2_vus",
+            "title": "نهاية الدوال عند المالانهاية",
+            "summary": "Book-based summary; transcript text could not be retrieved, so this summary uses the book.",
+            "done": false,
+            "questions": [
+              {
+                "id": 16,
+                "prompt": "Find lim x→∞ 1/x.",
+                "answer": "0.",
+                "solution": "As x becomes arbitrarily large, its reciprocal approaches zero.",
+                "check_a": "0.",
+                "check_b": "0."
+              },
+              {
+                "id": 17,
+                "prompt": "Find lim x→∞ (3x²+1)/(x²−4).",
+                "answer": "3.",
+                "solution": "Divide numerator and denominator by x²; the lower-order terms vanish, leaving 3/1.",
+                "check_a": "3.",
+                "check_b": "3."
+              },
+              {
+                "id": 18,
+                "prompt": "What horizontal asymptote corresponds to a finite limit L at infinity?",
+                "answer": "y=L.",
+                "solution": "If f(x) approaches L as x→∞ or x→−∞, the graph approaches the horizontal line y=L.",
+                "check_a": "y=L.",
+                "check_b": "y=L."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "section": "1.7",
+        "title": "Algebraic Limits and Continuity",
+        "summary": "Use limit laws and algebraic simplification to evaluate limits. For an indeterminate 0/0 form, factor or rationalize before substituting. Continuity at a requires f(a) to exist, the limit to exist, and the two values to agree.",
+        "videos": [
+          {
+            "id": 7,
+            "url": "https://www.youtube.com/watch?v=4lKyyuik1BE",
+            "title": "النهايات في حالة 0/0",
+            "summary": "Book-based summary; transcript text could not be retrieved, so this summary uses the book.",
+            "done": false,
+            "questions": [
+              {
+                "id": 19,
+                "prompt": "Evaluate lim x→2 (x²−4)/(x−2).",
+                "answer": "4.",
+                "solution": "Direct substitution gives 0/0. Factor x²−4=(x−2)(x+2), cancel x−2 for x≠2, then substitute 2.",
+                "check_a": "4.",
+                "check_b": "4."
+              },
+              {
+                "id": 20,
+                "prompt": "For continuity at x=a, what three conditions must hold?",
+                "answer": "f(a) exists; lim x→a f(x) exists; and the limit equals f(a).",
+                "solution": "Check the function value, the two-sided limit, and whether they match.",
+                "check_a": "f(a) exists; lim x→a f(x) exists; and the limit equals f(a).",
+                "check_b": "f(a) exists; lim x→a f(x) exists; and the limit equals f(a)."
+              },
+              {
+                "id": 21,
+                "prompt": "Evaluate lim x→3 (x²−9)/(x−3).",
+                "answer": "6.",
+                "solution": "Factor as (x−3)(x+3), cancel x−3, then substitute x=3.",
+                "check_a": "6.",
+                "check_b": "6."
+              }
+            ]
+          },
+          {
+            "id": 8,
+            "url": "https://www.youtube.com/watch?v=zwcPO3SO92s",
+            "title": "شرح النهايات في حالة وجود جذر تربيعي",
+            "summary": "Book-based summary; transcript text could not be retrieved, so this summary uses the book.",
+            "done": false,
+            "questions": [
+              {
+                "id": 22,
+                "prompt": "Evaluate lim x→4 (√x−2)/(x−4).",
+                "answer": "1/4.",
+                "solution": "Multiply by the conjugate: 1/(√x+2), then substitute 4. Conjugate simplification independently gives 1/4.",
+                "check_a": "1/4.",
+                "check_b": "1/4."
+              },
+              {
+                "id": 23,
+                "prompt": "Why multiply a square-root limit expression by a conjugate?",
+                "answer": "To remove the radical difference and expose a factor that can cancel.",
+                "solution": "The product (√A−√B)(√A+√B)=A−B, often removing the 0/0 factor.",
+                "check_a": "To remove the radical difference and expose a factor that can cancel.",
+                "check_b": "To remove the radical difference and expose a factor that can cancel."
+              },
+              {
+                "id": 24,
+                "prompt": "Evaluate lim x→0 (√(x+9)−3)/x.",
+                "answer": "1/6.",
+                "solution": "Rationalize to 1/(√(x+9)+3), then substitute x=0.",
+                "check_a": "1/6.",
+                "check_b": "1/6."
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "title": "Chapter 2: Differentiation",
+    "topics": [
+      {
+        "section": "2.1",
+        "title": "Average Rates of Change",
+        "summary": "Average rate of change on [a,b] is (f(b)−f(a))/(b−a), the slope of the secant line. It measures the function’s net change per unit input.",
+        "videos": [
+          {
+            "id": 9,
+            "url": "https://www.youtube.com/watch?v=lQRiw264bnI",
+            "title": "Calculus - Average Rate of Change of a Function",
+            "summary": "Transcript-based summary: the video develops function change through secant-line slopes between two points and motivates instantaneous change by letting the points draw closer.",
+            "done": false,
+            "questions": [
+              {
+                "id": 25,
+                "prompt": "Find the average rate of change of f(x)=x² on [1,3].",
+                "answer": "4.",
+                "solution": "Compute (f(3)−f(1))/(3−1)=(9−1)/2=4. Check: the secant slope between (1,1) and (3,9) is 8/2=4.",
+                "check_a": "4.",
+                "check_b": "4."
+              },
+              {
+                "id": 26,
+                "prompt": "For f(x)=5x−2, find the average rate of change on [2,6].",
+                "answer": "5.",
+                "solution": "(f(6)−f(2))/(6−2)=(28−8)/4=5. A linear function has constant slope 5.",
+                "check_a": "5.",
+                "check_b": "5."
+              },
+              {
+                "id": 27,
+                "prompt": "What geometric quantity is the average rate of change?",
+                "answer": "The slope of the secant line through the two endpoint graph points.",
+                "solution": "The points are (a,f(a)) and (b,f(b)); rise over run gives (f(b)−f(a))/(b−a).",
+                "check_a": "The slope of the secant line through the two endpoint graph points.",
+                "check_b": "The slope of the secant line through the two endpoint graph points."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "section": "2.2",
+        "title": "Differentiation Using Limits of Difference Quotients",
+        "summary": "The derivative is the limit of the difference quotient [f(x+h)−f(x)]/h as h→0, when that limit exists. It is the tangent-line slope and instantaneous rate of change.",
+        "videos": [
+          {
+            "id": 10,
+            "url": "https://www.youtube.com/watch?v=x8j-4WYLM6Y",
+            "title": "Derivative Using Difference Quotient",
+            "summary": "Book-based summary; transcript text could not be retrieved, so this summary uses the book.",
+            "done": false,
+            "questions": [
+              {
+                "id": 28,
+                "prompt": "Use the limit definition to find the derivative of f(x)=x².",
+                "answer": "f′(x)=2x.",
+                "solution": "[ (x+h)²−x² ]/h=(2xh+h²)/h=2x+h; as h→0 this approaches 2x. Direct differentiation confirms 2x.",
+                "check_a": "f′(x)=2x.",
+                "check_b": "f′(x)=2x."
+              },
+              {
+                "id": 29,
+                "prompt": "What does f′(a) represent geometrically?",
+                "answer": "The slope of the tangent line to y=f(x) at x=a.",
+                "solution": "It is the limit of secant slopes as the second point approaches (a,f(a)).",
+                "check_a": "The slope of the tangent line to y=f(x) at x=a.",
+                "check_b": "The slope of the tangent line to y=f(x) at x=a."
+              },
+              {
+                "id": 30,
+                "prompt": "For f(x)=3x+1, evaluate the difference quotient for h≠0.",
+                "answer": "3.",
+                "solution": "[3(x+h)+1−(3x+1)]/h=3h/h=3; its limit is 3, matching the line’s slope.",
+                "check_a": "3.",
+                "check_b": "3."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "section": "2.3",
+        "title": "Rules of Differentiation",
+        "summary": "Linearity gives the sum, difference, constant multiple, and constant rules. The power rule differentiates xⁿ as nxⁿ⁻¹; apply rules term by term to polynomial expressions.",
+        "videos": [
+          {
+            "id": 11,
+            "url": "https://www.youtube.com/watch?v=IYTdCpC5_uM",
+            "title": "قواعد الاشتقاق الأساسية",
+            "summary": "Book-based summary; transcript text could not be retrieved, so this summary uses the book.",
+            "done": false,
+            "questions": [
+              {
+                "id": 31,
+                "prompt": "Differentiate f(x)=4x³−2x+7.",
+                "answer": "12x²−2.",
+                "solution": "Differentiate each term: 4·3x², −2, and 0. Recheck by the power rule termwise.",
+                "check_a": "12x²−2.",
+                "check_b": "12x²−2."
+              },
+              {
+                "id": 32,
+                "prompt": "Differentiate g(x)=x⁵.",
+                "answer": "5x⁴.",
+                "solution": "Apply d(xⁿ)/dx=nxⁿ⁻¹ with n=5.",
+                "check_a": "5x⁴.",
+                "check_b": "5x⁴."
+              },
+              {
+                "id": 33,
+                "prompt": "What is the derivative of a constant function f(x)=c?",
+                "answer": "0.",
+                "solution": "The difference quotient is (c−c)/h=0 for every h≠0, so its limit is zero.",
+                "check_a": "0.",
+                "check_b": "0."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "section": "2.4",
+        "title": "The Product and Quotient Rules",
+        "summary": "For differentiable f and g, (fg)′=f′g+fg′. For g≠0, (f/g)′=(f′g−fg′)/g². These rules handle products and ratios that cannot be differentiated termwise.",
+        "videos": [
+          {
+            "id": 12,
+            "url": "https://www.youtube.com/watch?v=h78GdGiRmpM",
+            "title": "Product rule | Taking derivatives | Differential Calculus",
+            "summary": "Book-based summary; transcript text could not be retrieved, so this summary uses the book.",
+            "done": false,
+            "questions": [
+              {
+                "id": 34,
+                "prompt": "Differentiate y=x²(x+1).",
+                "answer": "3x²+2x.",
+                "solution": "Product rule: 2x(x+1)+x²=3x²+2x. Expanding first gives x³+x² and the same derivative.",
+                "check_a": "3x²+2x.",
+                "check_b": "3x²+2x."
+              },
+              {
+                "id": 35,
+                "prompt": "Differentiate y=(x+1)/(x−1), x≠1.",
+                "answer": "−2/(x−1)².",
+                "solution": "Quotient rule: [(x−1)−(x+1)]/(x−1)²=−2/(x−1)².",
+                "check_a": "−2/(x−1)².",
+                "check_b": "−2/(x−1)²."
+              },
+              {
+                "id": 36,
+                "prompt": "Differentiate y=(x²+1)(x³).",
+                "answer": "5x⁴+3x².",
+                "solution": "Product rule gives 2x·x³+(x²+1)·3x²=5x⁴+3x²; expansion x⁵+x³ verifies it.",
+                "check_a": "5x⁴+3x².",
+                "check_b": "5x⁴+3x²."
+              }
+            ]
+          },
+          {
+            "id": 13,
+            "url": "https://www.youtube.com/watch?v=ho87DN9wO70",
+            "title": "Quotient rule from product & chain rules | Khan Academy",
+            "summary": "Book-based summary; transcript text could not be retrieved, so this summary uses the book.",
+            "done": false,
+            "questions": [
+              {
+                "id": 37,
+                "prompt": "Differentiate y=(x²+1)/x, x≠0.",
+                "answer": "1−1/x².",
+                "solution": "Quotient rule gives [2x·x−(x²+1)]/x²=(x²−1)/x². Rewriting x+1/x and differentiating agrees.",
+                "check_a": "1−1/x².",
+                "check_b": "1−1/x²."
+              },
+              {
+                "id": 38,
+                "prompt": "State the quotient rule for f/g.",
+                "answer": "(f′g−fg′)/g², where g≠0.",
+                "solution": "Differentiate numerator times denominator minus numerator times denominator derivative, all over denominator squared.",
+                "check_a": "(f′g−fg′)/g², where g≠0.",
+                "check_b": "(f′g−fg′)/g², where g≠0."
+              },
+              {
+                "id": 39,
+                "prompt": "Differentiate y=(x+2)/(x²+1).",
+                "answer": "(1−4x−x²)/(x²+1)².",
+                "solution": "Quotient rule: [(x²+1)−2x(x+2)]/(x²+1)²; simplify the numerator.",
+                "check_a": "(1−4x−x²)/(x²+1)².",
+                "check_b": "(1−4x−x²)/(x²+1)²."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "section": "2.5",
+        "title": "The Chain Rule",
+        "summary": "For a composite function f(g(x)), the chain rule is d/dx f(g(x))=f′(g(x))g′(x). Differentiate the outside function first, keep the inside, then multiply by the inside derivative.",
+        "videos": [
+          {
+            "id": 14,
+            "url": "https://www.youtube.com/watch?v=ozZWVKlXUCE",
+            "title": "Chain rule",
+            "summary": "Book-based summary; transcript text could not be retrieved, so this summary uses the book.",
+            "done": false,
+            "questions": [
+              {
+                "id": 40,
+                "prompt": "Differentiate y=(3x+2)⁴.",
+                "answer": "12(3x+2)³.",
+                "solution": "Outer derivative is 4(3x+2)³, then multiply by inner derivative 3.",
+                "check_a": "12(3x+2)³.",
+                "check_b": "12(3x+2)³."
+              },
+              {
+                "id": 41,
+                "prompt": "Differentiate y=√(x²+1).",
+                "answer": "x/√(x²+1).",
+                "solution": "Write (x²+1)^(1/2); chain rule gives (1/2)(x²+1)^(−1/2)·2x.",
+                "check_a": "x/√(x²+1).",
+                "check_b": "x/√(x²+1)."
+              },
+              {
+                "id": 42,
+                "prompt": "Differentiate y=sin(x²).",
+                "answer": "2x cos(x²).",
+                "solution": "Outer derivative cos(x²); multiply by derivative of x², which is 2x.",
+                "check_a": "2x cos(x²).",
+                "check_b": "2x cos(x²)."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "section": "2.6",
+        "title": "Higher-order Derivatives",
+        "summary": "Differentiate a derivative again to obtain the second derivative, and continue for higher orders. Notation includes f″, f‴, f⁽ⁿ⁾ and Leibniz notation dⁿy/dxⁿ.",
+        "videos": [
+          {
+            "id": 15,
+            "url": "https://www.youtube.com/watch?v=uGZIkouNX7E",
+            "title": "Higher-order derivatives",
+            "summary": "Book-based summary; transcript text could not be retrieved, so this summary uses the book.",
+            "done": false,
+            "questions": [
+              {
+                "id": 43,
+                "prompt": "If f(x)=x⁴, find f″(x).",
+                "answer": "12x².",
+                "solution": "First f′=4x³; differentiating again gives 12x².",
+                "check_a": "12x².",
+                "check_b": "12x²."
+              },
+              {
+                "id": 44,
+                "prompt": "If s(t)=t³−2t, find s″(t).",
+                "answer": "6t.",
+                "solution": "s′=3t²−2, then s″=6t. This is the second rate derivative.",
+                "check_a": "6t.",
+                "check_b": "6t."
+              },
+              {
+                "id": 45,
+                "prompt": "What does d³y/dx³ denote?",
+                "answer": "The third derivative of y with respect to x.",
+                "solution": "Differentiate y three times; it is also written y‴ when the variable is clear.",
+                "check_a": "The third derivative of y with respect to x.",
+                "check_b": "The third derivative of y with respect to x."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "section": "2.7",
+        "title": "Implicit Differentiation",
+        "summary": "When x and y are related by an equation rather than y written explicitly, differentiate both sides with respect to x. Treat y as y(x), so each derivative of a y-expression includes y′; then solve for y′. Related rates use the same idea with respect to time.",
+        "videos": [
+          {
+            "id": 16,
+            "url": "https://www.youtube.com/watch?v=xbviQHhU1rA",
+            "title": "Implicit Differentiation",
+            "summary": "Book-based summary; transcript text could not be retrieved, so this summary uses the book.",
+            "done": false,
+            "questions": [
+              {
+                "id": 46,
+                "prompt": "For x²+y²=25, find dy/dx.",
+                "answer": "−x/y.",
+                "solution": "Differentiate: 2x+2y y′=0, so y′=−x/y. Substitution verifies the tangent slope relation.",
+                "check_a": "−x/y.",
+                "check_b": "−x/y."
+              },
+              {
+                "id": 47,
+                "prompt": "For xy=6, find dy/dx.",
+                "answer": "−y/x.",
+                "solution": "Product rule: y+x y′=0, hence y′=−y/x. Since y=6/x, differentiating gives −6/x², the same result.",
+                "check_a": "−y/x.",
+                "check_b": "−y/x."
+              },
+              {
+                "id": 48,
+                "prompt": "A circle has x²+y²=25. If x changes with time, what equation relates dx/dt and dy/dt?",
+                "answer": "x(dx/dt)+y(dy/dt)=0.",
+                "solution": "Differentiate both sides with respect to t: 2x x′+2y y′=0; divide by 2.",
+                "check_a": "x(dx/dt)+y(dy/dt)=0.",
+                "check_b": "x(dx/dt)+y(dy/dt)=0."
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "title": "Chapter 3: Transcendental Functions",
+    "topics": [
+      {
+        "section": "3.1",
+        "title": "Transcendental Functions",
+        "summary": "Transcendental functions are not algebraic functions; this section introduces the exponential, trigonometric, and hyperbolic families that recur throughout calculus.",
+        "videos": [
+          {
+            "id": 17,
+            "url": "https://www.youtube.com/watch?v=A6s2jg0kXkQ",
+            "title": "Identifying Functions: Transcendental Functions",
+            "summary": "Book-based summary; transcript text could not be retrieved, so this summary uses the book.",
+            "done": false,
+            "questions": [
+              {
+                "id": 49,
+                "prompt": "Which of these is transcendental: x², √x, or sin x?",
+                "answer": "sin x.",
+                "solution": "Polynomials and radicals are algebraic; sine is transcendental.",
+                "check_a": "sin x.",
+                "check_b": "sin x."
+              },
+              {
+                "id": 50,
+                "prompt": "Name three families of transcendental functions introduced here.",
+                "answer": "Exponential, trigonometric, and hyperbolic.",
+                "solution": "The book groups the chapter’s families under these three kinds.",
+                "check_a": "Exponential, trigonometric, and hyperbolic.",
+                "check_b": "Exponential, trigonometric, and hyperbolic."
+              },
+              {
+                "id": 51,
+                "prompt": "Is eˣ algebraic or transcendental?",
+                "answer": "Transcendental.",
+                "solution": "It is an exponential function, one of the chapter’s transcendental families.",
+                "check_a": "Transcendental.",
+                "check_b": "Transcendental."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "section": "3.2",
+        "title": "Graphs of Exponential Functions",
+        "summary": "For f(x)=aˣ, a>0 and a≠1, the domain is all real numbers and the range is positive. Bases above 1 give increasing growth; bases between 0 and 1 give decreasing decay; the x-axis is a horizontal asymptote.",
+        "videos": [
+          {
+            "id": 18,
+            "url": "https://www.youtube.com/watch?v=DASfP8KAyvs",
+            "title": "How To Graph Exponential Functions",
+            "summary": "Book-based summary; transcript text could not be retrieved, so this summary uses the book.",
+            "done": false,
+            "questions": [
+              {
+                "id": 52,
+                "prompt": "Give the domain and range of y=2ˣ.",
+                "answer": "Domain: (−∞,∞); range: (0,∞).",
+                "solution": "Every real exponent is allowed and an exponential output is always positive.",
+                "check_a": "Domain: (−∞,∞); range: (0,∞).",
+                "check_b": "Domain: (−∞,∞); range: (0,∞)."
+              },
+              {
+                "id": 53,
+                "prompt": "Is y=(1/3)ˣ increasing or decreasing?",
+                "answer": "Decreasing.",
+                "solution": "For 0<a<1, increasing x makes aˣ smaller.",
+                "check_a": "Decreasing.",
+                "check_b": "Decreasing."
+              },
+              {
+                "id": 54,
+                "prompt": "What is the horizontal asymptote of y=4ˣ?",
+                "answer": "y=0.",
+                "solution": "As x→−∞, 4ˣ→0 while remaining positive.",
+                "check_a": "y=0.",
+                "check_b": "y=0."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "section": "3.3",
+        "title": "The Natural Exponential Function",
+        "summary": "The natural exponential is eˣ, where e≈2.71828. It is positive and increasing, satisfies eˣeʸ=eˣ⁺ʸ, and its derivative is itself; the chain rule extends this to eᵘu′.",
+        "videos": [
+          {
+            "id": 19,
+            "url": "https://www.youtube.com/watch?v=seUIPPOD1Nk",
+            "title": "Derivative of a^x Explained | Calculus 1",
+            "summary": "Book-based summary; transcript text could not be retrieved, so this summary uses the book.",
+            "done": false,
+            "questions": [
+              {
+                "id": 55,
+                "prompt": "Differentiate y=eˣ.",
+                "answer": "eˣ.",
+                "solution": "The natural exponential is its own derivative.",
+                "check_a": "eˣ.",
+                "check_b": "eˣ."
+              },
+              {
+                "id": 56,
+                "prompt": "Differentiate y=e^(3x²).",
+                "answer": "6x e^(3x²).",
+                "solution": "Chain rule: e^(3x²) times the derivative 6x of the exponent.",
+                "check_a": "6x e^(3x²).",
+                "check_b": "6x e^(3x²)."
+              },
+              {
+                "id": 57,
+                "prompt": "Simplify eˣ·e⁴.",
+                "answer": "e^(x+4).",
+                "solution": "For a common base, add exponents; checking with the exponent law gives the same form.",
+                "check_a": "e^(x+4).",
+                "check_b": "e^(x+4)."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "section": "3.4",
+        "title": "Trigonometric Functions",
+        "summary": "The section develops the circular functions and their calculus behavior. Basic derivative pairs include (sin x)′=cos x and (cos x)′=−sin x; the remaining four derivatives follow from quotient and reciprocal rules.",
+        "videos": [
+          {
+            "id": 20,
+            "url": "https://www.youtube.com/watch?v=FrAcvcpvMjU",
+            "title": "Derivatives of Trigonometric Functions",
+            "summary": "Book-based summary; transcript text could not be retrieved, so this summary uses the book.",
+            "done": false,
+            "questions": [
+              {
+                "id": 58,
+                "prompt": "Differentiate y=sin x.",
+                "answer": "cos x.",
+                "solution": "Use the basic sine derivative rule.",
+                "check_a": "cos x.",
+                "check_b": "cos x."
+              },
+              {
+                "id": 59,
+                "prompt": "Differentiate y=cos x.",
+                "answer": "−sin x.",
+                "solution": "The cosine derivative carries a negative sign.",
+                "check_a": "−sin x.",
+                "check_b": "−sin x."
+              },
+              {
+                "id": 60,
+                "prompt": "Differentiate y=tan x.",
+                "answer": "sec²x.",
+                "solution": "Since tan x=sin x/cos x, the quotient rule simplifies to sec²x.",
+                "check_a": "sec²x.",
+                "check_b": "sec²x."
+              }
+            ]
+          },
+          {
+            "id": 56,
+            "url": "https://www.youtube.com/watch?v=fV7syjuq-QY",
+            "title": "Parametric Differentiation",
+            "summary": "Book-based summary; transcript text could not be retrieved, so this summary uses the book.",
+            "done": false,
+            "questions": [
+              {
+                "id": 166,
+                "prompt": "If x=t²+3 and y=4t³, find dy/dx.",
+                "answer": "6t.",
+                "solution": "Compute dx/dt=2t and dy/dt=12t²; their ratio is 12t²/(2t)=6t.",
+                "check_a": "6t.",
+                "check_b": "6t."
+              },
+              {
+                "id": 167,
+                "prompt": "State the slope formula for a parametrically defined curve.",
+                "answer": "dy/dx=(dy/dt)/(dx/dt), when dx/dt≠0.",
+                "solution": "Apply the chain rule: dy/dx=(dy/dt)(dt/dx), and dt/dx=1/(dx/dt).",
+                "check_a": "dy/dx=(dy/dt)/(dx/dt), when dx/dt≠0.",
+                "check_b": "dy/dx=(dy/dt)/(dx/dt), when dx/dt≠0."
+              },
+              {
+                "id": 168,
+                "prompt": "For x=r cos t and y=r sin t, find dy/dx.",
+                "answer": "−cot t, where sin t≠0.",
+                "solution": "Divide dy/dt=r cos t by dx/dt=−r sin t.",
+                "check_a": "−cot t, where sin t≠0.",
+                "check_b": "−cot t, where sin t≠0."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "section": "3.5",
+        "title": "The Hyperbolic Functions",
+        "summary": "Hyperbolic functions are built from exponentials: sinh x=(eˣ−e⁻ˣ)/2 and cosh x=(eˣ+e⁻ˣ)/2. They obey cosh²x−sinh²x=1; their derivatives mirror related exponential combinations.",
+        "videos": [
+          {
+            "id": 21,
+            "url": "https://www.youtube.com/watch?v=YyzrBkIFC0w",
+            "title": "Hyperbolic Functions (Introduction)",
+            "summary": "Book-based summary; transcript text could not be retrieved, so this summary uses the book.",
+            "done": false,
+            "questions": [
+              {
+                "id": 61,
+                "prompt": "Write sinh x using exponentials.",
+                "answer": "(eˣ−e⁻ˣ)/2.",
+                "solution": "This is the defining difference of the positive and negative exponential terms.",
+                "check_a": "(eˣ−e⁻ˣ)/2.",
+                "check_b": "(eˣ−e⁻ˣ)/2."
+              },
+              {
+                "id": 62,
+                "prompt": "What identity relates cosh x and sinh x?",
+                "answer": "cosh²x−sinh²x=1.",
+                "solution": "Substitute their exponential definitions and simplify.",
+                "check_a": "cosh²x−sinh²x=1.",
+                "check_b": "cosh²x−sinh²x=1."
+              },
+              {
+                "id": 63,
+                "prompt": "Differentiate y=sinh x.",
+                "answer": "cosh x.",
+                "solution": "Differentiating (eˣ−e⁻ˣ)/2 gives (eˣ+e⁻ˣ)/2, which is cosh x.",
+                "check_a": "cosh x.",
+                "check_b": "cosh x."
+              }
+            ]
+          },
+          {
+            "id": 22,
+            "url": "https://www.youtube.com/watch?v=Q6-QZxUDfE0",
+            "title": "Derivatives of Hyperbolic Functions",
+            "summary": "Book-based summary; transcript text could not be retrieved, so this summary uses the book.",
+            "done": false,
+            "questions": [
+              {
+                "id": 64,
+                "prompt": "Differentiate y=cosh x.",
+                "answer": "sinh x.",
+                "solution": "Differentiate (eˣ+e⁻ˣ)/2 to obtain (eˣ−e⁻ˣ)/2.",
+                "check_a": "sinh x.",
+                "check_b": "sinh x."
+              },
+              {
+                "id": 65,
+                "prompt": "Differentiate y=tanh x.",
+                "answer": "sech²x.",
+                "solution": "Apply the quotient rule to sinh x/cosh x and use cosh²x−sinh²x=1.",
+                "check_a": "sech²x.",
+                "check_b": "sech²x."
+              },
+              {
+                "id": 66,
+                "prompt": "Differentiate y=sinh(2x).",
+                "answer": "2cosh(2x).",
+                "solution": "Apply the chain rule to sinh u and multiply by u′=2.",
+                "check_a": "2cosh(2x).",
+                "check_b": "2cosh(2x)."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "section": "3.6",
+        "title": "The Derivative of a Composite Function",
+        "summary": "For a composite y=f(g(x)), the chain rule gives y′=f′(g(x))g′(x). This section applies the rule to transcendental functions whose arguments are themselves functions of x.",
+        "videos": [
+          {
+            "id": 53,
+            "url": "https://www.youtube.com/watch?v=HaHsqDjWMLU",
+            "title": "Chain Rule For Finding Derivatives — The Organic Chemistry Tutor",
+            "summary": "Book-based summary; transcript text could not be retrieved, so this summary uses the book.",
+            "done": false,
+            "questions": [
+              {
+                "id": 157,
+                "prompt": "Differentiate y=cos(5x).",
+                "answer": "−5 sin(5x).",
+                "solution": "Differentiate the outside cosine, then multiply by the inner derivative 5.",
+                "check_a": "−5 sin(5x).",
+                "check_b": "−5 sin(5x)."
+              },
+              {
+                "id": 158,
+                "prompt": "Differentiate y=ln(x²+1).",
+                "answer": "2x/(x²+1).",
+                "solution": "Use (ln u)′=u′/u with u=x²+1.",
+                "check_a": "2x/(x²+1).",
+                "check_b": "2x/(x²+1)."
+              },
+              {
+                "id": 159,
+                "prompt": "Differentiate y=(eˣ+1)³.",
+                "answer": "3(eˣ+1)²eˣ.",
+                "solution": "Outer power derivative times the derivative eˣ of the inner expression.",
+                "check_a": "3(eˣ+1)²eˣ.",
+                "check_b": "3(eˣ+1)²eˣ."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "section": "3.7",
+        "title": "Inverse of Transcendental Functions",
+        "summary": "An inverse reverses the input-output mapping of a one-to-one function. If y=f⁻¹(x), then (f⁻¹)′(x)=1/f′(f⁻¹(x)); exponential and logarithmic functions are a central inverse pair.",
+        "videos": [
+          {
+            "id": 23,
+            "url": "https://www.youtube.com/watch?v=Hw6ltuCEtuU",
+            "title": "Derivatives of Inverse Functions | Calculus",
+            "summary": "Book-based summary; transcript text could not be retrieved, so this summary uses the book.",
+            "done": false,
+            "questions": [
+              {
+                "id": 67,
+                "prompt": "If f′(f⁻¹(4))=5, what is (f⁻¹)′(4)?",
+                "answer": "1/5.",
+                "solution": "The inverse derivative formula takes the reciprocal of f′ at the corresponding input.",
+                "check_a": "1/5.",
+                "check_b": "1/5."
+              },
+              {
+                "id": 68,
+                "prompt": "What function is inverse to eˣ?",
+                "answer": "ln x, for x>0.",
+                "solution": "The natural logarithm undoes the natural exponential.",
+                "check_a": "ln x, for x>0.",
+                "check_b": "ln x, for x>0."
+              },
+              {
+                "id": 69,
+                "prompt": "If f and f⁻¹ are composed, what is f(f⁻¹(x))?",
+                "answer": "x.",
+                "solution": "An inverse reverses the original mapping on its domain.",
+                "check_a": "x.",
+                "check_b": "x."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "section": "3.8",
+        "title": "Inverse of Trigonometric Functions",
+        "summary": "Principal-value inverse trigonometric functions undo sine, cosine, tangent, and their reciprocal partners on restricted domains. Their derivatives follow by implicit differentiation and include domain restrictions such as |x|<1 for arcsin x.",
+        "videos": [
+          {
+            "id": 24,
+            "url": "https://www.youtube.com/watch?v=wH3JYo8U2uM",
+            "title": "Inverse Trig Functions: Derivatives",
+            "summary": "Book-based summary; transcript text could not be retrieved, so this summary uses the book.",
+            "done": false,
+            "questions": [
+              {
+                "id": 70,
+                "prompt": "Differentiate y=arcsin x.",
+                "answer": "1/√(1−x²), for |x|<1.",
+                "solution": "Let sin y=x; differentiate to get cos(y)y′=1, then use cos y=√(1−x²) on the principal range.",
+                "check_a": "1/√(1−x²), for |x|<1.",
+                "check_b": "1/√(1−x²), for |x|<1."
+              },
+              {
+                "id": 71,
+                "prompt": "Differentiate y=arctan x.",
+                "answer": "1/(1+x²).",
+                "solution": "Let tan y=x; sec²(y)y′=1 and sec²(y)=1+tan²(y)=1+x².",
+                "check_a": "1/(1+x²).",
+                "check_b": "1/(1+x²)."
+              },
+              {
+                "id": 72,
+                "prompt": "Evaluate arccos(1).",
+                "answer": "0.",
+                "solution": "Cosine of 0 is 1, and 0 belongs to arccos’s principal range [0,π].",
+                "check_a": "0.",
+                "check_b": "0."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "section": "3.9",
+        "title": "Inverse of Hyperbolic Functions",
+        "summary": "Inverse hyperbolic functions undo sinh, cosh, and related functions on their appropriate ranges. Their derivatives can be obtained by implicit differentiation and simplified using cosh²u−sinh²u=1.",
+        "videos": [
+          {
+            "id": 25,
+            "url": "https://www.youtube.com/watch?v=updbp77UVwg",
+            "title": "Inverse Hyperbolic Functions: Derivatives",
+            "summary": "Book-based summary; transcript text could not be retrieved, so this summary uses the book.",
+            "done": false,
+            "questions": [
+              {
+                "id": 73,
+                "prompt": "Differentiate y=arsinh x.",
+                "answer": "1/√(1+x²).",
+                "solution": "Since sinh y=x, differentiate to cosh(y)y′=1; cosh y=√(1+sinh²y)=√(1+x²).",
+                "check_a": "1/√(1+x²).",
+                "check_b": "1/√(1+x²)."
+              },
+              {
+                "id": 74,
+                "prompt": "What identity helps simplify inverse hyperbolic derivatives?",
+                "answer": "cosh²u−sinh²u=1.",
+                "solution": "Substitute sinh u or cosh u in terms of x after implicit differentiation.",
+                "check_a": "cosh²u−sinh²u=1.",
+                "check_b": "cosh²u−sinh²u=1."
+              },
+              {
+                "id": 75,
+                "prompt": "What is arsinh(0)?",
+                "answer": "0.",
+                "solution": "Because sinh(0)=0 and sinh is one-to-one over the real numbers.",
+                "check_a": "0.",
+                "check_b": "0."
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "title": "Chapter 4: Logarithmic Functions",
+    "topics": [
+      {
+        "section": "4.1",
+        "title": "Logarithmic Functions (Inverse Exponential Functions)",
+        "summary": "For a>0, a≠1, logₐx is the inverse of aˣ on x>0. Thus logₐx=y exactly when aʸ=x; the product, quotient, and power laws turn multiplicative structure into additive structure.",
+        "videos": [
+          {
+            "id": 26,
+            "url": "https://www.youtube.com/watch?v=Zw5t6BTQYRU",
+            "title": "Logarithms... How? (NancyPi)",
+            "summary": "Book-based summary; transcript text could not be retrieved, so this summary uses the book.",
+            "done": false,
+            "questions": [
+              {
+                "id": 76,
+                "prompt": "Rewrite log₂8=3 in exponential form.",
+                "answer": "2³=8.",
+                "solution": "The logarithm asks which exponent on base 2 produces 8.",
+                "check_a": "2³=8.",
+                "check_b": "2³=8."
+              },
+              {
+                "id": 77,
+                "prompt": "Evaluate log₁₀100.",
+                "answer": "2.",
+                "solution": "Since 10²=100, the logarithm is 2.",
+                "check_a": "2.",
+                "check_b": "2."
+              },
+              {
+                "id": 78,
+                "prompt": "State the product law for logarithms.",
+                "answer": "logₐ(xy)=logₐx+logₐy.",
+                "solution": "A product becomes a sum when the base is fixed and inputs are positive.",
+                "check_a": "logₐ(xy)=logₐx+logₐy.",
+                "check_b": "logₐ(xy)=logₐx+logₐy."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "section": "4.2",
+        "title": "Logarithmic Functions and Their Graph",
+        "summary": "The logarithm graph is the reflection of its exponential inverse across y=x. Its domain is x>0, its range is all real numbers, and x=0 is a vertical asymptote for logₐx.",
+        "videos": [
+          {
+            "id": 27,
+            "url": "https://www.youtube.com/watch?v=U01BF0G6FBs",
+            "title": "Graph Basic Logarithmic Functions and Asymptotes",
+            "summary": "Book-based summary; transcript text could not be retrieved, so this summary uses the book.",
+            "done": false,
+            "questions": [
+              {
+                "id": 79,
+                "prompt": "Give the domain and range of y=ln x.",
+                "answer": "Domain (0,∞); range (−∞,∞).",
+                "solution": "The logarithm accepts only positive inputs, and its outputs can be any real exponent.",
+                "check_a": "Domain (0,∞); range (−∞,∞).",
+                "check_b": "Domain (0,∞); range (−∞,∞)."
+              },
+              {
+                "id": 80,
+                "prompt": "What is the vertical asymptote of y=log₃x?",
+                "answer": "x=0.",
+                "solution": "The graph approaches the y-axis as x approaches zero from the right.",
+                "check_a": "x=0.",
+                "check_b": "x=0."
+              },
+              {
+                "id": 81,
+                "prompt": "What is the inverse-graph relationship between y=2ˣ and y=log₂x?",
+                "answer": "They are reflections across y=x.",
+                "solution": "Inverse functions exchange x and y coordinates.",
+                "check_a": "They are reflections across y=x.",
+                "check_b": "They are reflections across y=x."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "section": "4.3",
+        "title": "The Natural Logarithmic Function",
+        "summary": "The natural logarithm ln x is logₑx, the inverse of eˣ. It is defined for x>0, satisfies ln 1=0 and ln e=1, and has derivative 1/x.",
+        "videos": [
+          {
+            "id": 28,
+            "url": "https://www.youtube.com/watch?v=HETqWLBLsYc",
+            "title": "Natural Logarithm: Definition and Logarithm Laws",
+            "summary": "Book-based summary; transcript text could not be retrieved, so this summary uses the book.",
+            "done": false,
+            "questions": [
+              {
+                "id": 82,
+                "prompt": "Evaluate ln(e³).",
+                "answer": "3.",
+                "solution": "The natural logarithm and exponential are inverse functions.",
+                "check_a": "3.",
+                "check_b": "3."
+              },
+              {
+                "id": 83,
+                "prompt": "Differentiate y=ln x.",
+                "answer": "1/x, for x>0.",
+                "solution": "This is the natural-log derivative rule.",
+                "check_a": "1/x, for x>0.",
+                "check_b": "1/x, for x>0."
+              },
+              {
+                "id": 84,
+                "prompt": "Simplify ln(ab) for positive a and b.",
+                "answer": "ln a+ln b.",
+                "solution": "Apply the logarithm product rule.",
+                "check_a": "ln a+ln b.",
+                "check_b": "ln a+ln b."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "section": "4.4",
+        "title": "Logarithmic Differentiation",
+        "summary": "Take natural logarithms of both sides to simplify products, quotients, and variable powers before differentiating. Implicit differentiation then gives y′/y, which is rearranged to find y′.",
+        "videos": [
+          {
+            "id": 29,
+            "url": "https://www.youtube.com/watch?v=kQruOucVm1Q",
+            "title": "Calculus: Logarithmic Differentiation",
+            "summary": "Book-based summary; transcript text could not be retrieved, so this summary uses the book.",
+            "done": false,
+            "questions": [
+              {
+                "id": 85,
+                "prompt": "Differentiate y=xˣ for x>0.",
+                "answer": "xˣ(ln x+1).",
+                "solution": "Take ln: ln y=x ln x. Differentiate to get y′/y=ln x+1, then multiply by y=xˣ.",
+                "check_a": "xˣ(ln x+1).",
+                "check_b": "xˣ(ln x+1)."
+              },
+              {
+                "id": 86,
+                "prompt": "Why use logarithmic differentiation on y=(x²+1)⁵/x³?",
+                "answer": "It converts products, quotients, and powers into sums and simpler factors.",
+                "solution": "Take ln on both sides, use log laws, differentiate implicitly, then solve for y′.",
+                "check_a": "It converts products, quotients, and powers into sums and simpler factors.",
+                "check_b": "It converts products, quotients, and powers into sums and simpler factors."
+              },
+              {
+                "id": 87,
+                "prompt": "Differentiate y=(sin x)^x where defined and positive.",
+                "answer": "(sin x)^x[ln(sin x)+x cot x].",
+                "solution": "Take ln y=x ln(sin x), differentiate to ln(sin x)+x cot x, and multiply by y.",
+                "check_a": "(sin x)^x[ln(sin x)+x cot x].",
+                "check_b": "(sin x)^x[ln(sin x)+x cot x]."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "section": "4.5",
+        "title": "L'Hopital's Rule",
+        "summary": "For an indeterminate 0/0 or ∞/∞ limit, under the rule's differentiability and nonzero-denominator conditions, lim f/g may be evaluated as lim f′/g′ when that latter limit exists. Reapply the rule only while the form remains indeterminate.",
+        "videos": [
+          {
+            "id": 30,
+            "url": "https://www.youtube.com/watch?v=PXvhktNp27k",
+            "title": "متى وكيف تستخدم نظرية لوبيتال (1)",
+            "summary": "Book-based summary; transcript text could not be retrieved, so this summary uses the book.",
+            "done": false,
+            "questions": [
+              {
+                "id": 88,
+                "prompt": "Evaluate lim x→0 (eˣ−1)/x.",
+                "answer": "1.",
+                "solution": "This is 0/0. L’Hôpital gives lim eˣ/1=1; the derivative definition of eˣ independently agrees.",
+                "check_a": "1.",
+                "check_b": "1."
+              },
+              {
+                "id": 89,
+                "prompt": "Can L’Hôpital be used directly on lim x→1 (x²+1)?",
+                "answer": "No.",
+                "solution": "Direct substitution gives 2, not an indeterminate 0/0 or ∞/∞ form.",
+                "check_a": "No.",
+                "check_b": "No."
+              },
+              {
+                "id": 90,
+                "prompt": "Evaluate lim x→∞ ln x/x.",
+                "answer": "0.",
+                "solution": "It is ∞/∞; L’Hôpital gives lim (1/x)/1=0.",
+                "check_a": "0.",
+                "check_b": "0."
+              }
+            ]
+          },
+          {
+            "id": 31,
+            "url": "https://www.youtube.com/watch?v=VOzEz0j5MkA",
+            "title": "L’Hôpital’s Rule: second lesson",
+            "summary": "Book-based summary; transcript text could not be retrieved, so this summary uses the book.",
+            "done": false,
+            "questions": [
+              {
+                "id": 91,
+                "prompt": "Evaluate lim x→0 (1−cos x)/x².",
+                "answer": "1/2.",
+                "solution": "Apply L’Hôpital twice: sin x/(2x), then cos x/2; the limit is 1/2.",
+                "check_a": "1/2.",
+                "check_b": "1/2."
+              },
+              {
+                "id": 92,
+                "prompt": "What must remain true before applying L’Hôpital again?",
+                "answer": "The resulting expression must still be an indeterminate 0/0 or ∞/∞ form.",
+                "solution": "Check the form after each differentiation before reapplying the rule.",
+                "check_a": "The resulting expression must still be an indeterminate 0/0 or ∞/∞ form.",
+                "check_b": "The resulting expression must still be an indeterminate 0/0 or ∞/∞ form."
+              },
+              {
+                "id": 93,
+                "prompt": "Evaluate lim x→∞ x/eˣ.",
+                "answer": "0.",
+                "solution": "It is ∞/∞; L’Hôpital gives 1/eˣ→0.",
+                "check_a": "0.",
+                "check_b": "0."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "section": "4.6",
+        "title": "Taylor Series",
+        "summary": "A Taylor series about x=a uses derivatives at a: Σ f⁽ⁿ⁾(a)(x−a)ⁿ/n!. A Maclaurin series is the special case a=0; the series representation depends on convergence near the center.",
+        "videos": [
+          {
+            "id": 32,
+            "url": "https://www.youtube.com/watch?v=7m-3o9ioel4",
+            "title": "Taylor Series Expansion Part 1: Theory",
+            "summary": "Book-based summary; transcript text could not be retrieved, so this summary uses the book.",
+            "done": false,
+            "questions": [
+              {
+                "id": 94,
+                "prompt": "Write the degree-2 Maclaurin polynomial for eˣ.",
+                "answer": "1+x+x²/2.",
+                "solution": "At 0, eˣ and its first two derivatives equal 1, giving coefficients 1, 1, and 1/2.",
+                "check_a": "1+x+x²/2.",
+                "check_b": "1+x+x²/2."
+              },
+              {
+                "id": 95,
+                "prompt": "What is the Taylor coefficient of (x−a)ⁿ?",
+                "answer": "f⁽ⁿ⁾(a)/n!.",
+                "solution": "It is the nth derivative at the center divided by n factorial.",
+                "check_a": "f⁽ⁿ⁾(a)/n!.",
+                "check_b": "f⁽ⁿ⁾(a)/n!."
+              },
+              {
+                "id": 96,
+                "prompt": "What name is given to a Taylor series centered at 0?",
+                "answer": "Maclaurin series.",
+                "solution": "Maclaurin is the Taylor expansion with a=0.",
+                "check_a": "Maclaurin series.",
+                "check_b": "Maclaurin series."
+              }
+            ]
+          },
+          {
+            "id": 33,
+            "url": "https://www.youtube.com/watch?v=R0FDWcqt42c",
+            "title": "Taylor Series Expansion Part 2: Example",
+            "summary": "Book-based summary; transcript text could not be retrieved, so this summary uses the book.",
+            "done": false,
+            "questions": [
+              {
+                "id": 97,
+                "prompt": "Write the Maclaurin polynomial through degree 3 for sin x.",
+                "answer": "x−x³/6.",
+                "solution": "At zero, sin(0)=0, sin′(0)=1, sin″(0)=0, sin‴(0)=−1.",
+                "check_a": "x−x³/6.",
+                "check_b": "x−x³/6."
+              },
+              {
+                "id": 98,
+                "prompt": "What is the coefficient of (x−a)² in a Taylor expansion?",
+                "answer": "f″(a)/2.",
+                "solution": "The nth Taylor coefficient is f⁽ⁿ⁾(a)/n!; for n=2, 2!=2.",
+                "check_a": "f″(a)/2.",
+                "check_b": "f″(a)/2."
+              },
+              {
+                "id": 99,
+                "prompt": "What is the first nonzero Maclaurin term of cos x after the constant?",
+                "answer": "−x²/2.",
+                "solution": "Cosine derivatives at zero give 1, 0, −1; the quadratic coefficient is −1/2.",
+                "check_a": "−x²/2.",
+                "check_b": "−x²/2."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "section": "4.7",
+        "title": "Leibniz Formula",
+        "summary": "Leibniz’s formula gives the nth derivative of a product: (uv)⁽ⁿ⁾=Σₖ₌₀ⁿ C(n,k)u⁽ᵏ⁾v⁽ⁿ⁻ᵏ⁾. It generalizes the product rule using binomial coefficients.",
+        "videos": [
+          {
+            "id": 34,
+            "url": "https://www.youtube.com/watch?v=hQh5ZhvLT1g",
+            "title": "Leibniz Formula",
+            "summary": "Book-based summary; transcript text could not be retrieved, so this summary uses the book.",
+            "done": false,
+            "questions": [
+              {
+                "id": 100,
+                "prompt": "State Leibniz’s formula for the nth derivative of uv.",
+                "answer": "(uv)⁽ⁿ⁾=Σₖ₌₀ⁿ C(n,k)u⁽ᵏ⁾v⁽ⁿ⁻ᵏ⁾.",
+                "solution": "Sum every split of n derivative operations between u and v, weighted by the binomial coefficient.",
+                "check_a": "(uv)⁽ⁿ⁾=Σₖ₌₀ⁿ C(n,k)u⁽ᵏ⁾v⁽ⁿ⁻ᵏ⁾.",
+                "check_b": "(uv)⁽ⁿ⁾=Σₖ₌₀ⁿ C(n,k)u⁽ᵏ⁾v⁽ⁿ⁻ᵏ⁾."
+              },
+              {
+                "id": 101,
+                "prompt": "For n=2, how many terms are in the product formula?",
+                "answer": "3 terms: u″v+2u′v′+uv″.",
+                "solution": "Use binomial coefficients 1, 2, 1.",
+                "check_a": "3 terms: u″v+2u′v′+uv″.",
+                "check_b": "3 terms: u″v+2u′v′+uv″."
+              },
+              {
+                "id": 102,
+                "prompt": "How does Leibniz’s formula relate to the ordinary product rule?",
+                "answer": "For n=1, it becomes u′v+uv′.",
+                "solution": "Substitute n=1 into the summation; the two binomial coefficients are both 1.",
+                "check_a": "For n=1, it becomes u′v+uv′.",
+                "check_b": "For n=1, it becomes u′v+uv′."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "section": "4.8",
+        "title": "The Derivatives of aˣ and logₐx",
+        "summary": "For a>0, a≠1, d(aˣ)/dx=aˣ ln a and d(logₐx)/dx=1/(x ln a). The formulas follow by writing aˣ=e^(x ln a) and logₐx=ln x/ln a.",
+        "videos": [
+          {
+            "id": 35,
+            "url": "https://www.youtube.com/watch?v=y1_vzrSTLd0",
+            "title": "إيجاد مشتقة الدالة الأسية واللوغاريتمية",
+            "summary": "Book-based summary; transcript text could not be retrieved, so this summary uses the book.",
+            "done": false,
+            "questions": [
+              {
+                "id": 103,
+                "prompt": "Differentiate y=5ˣ.",
+                "answer": "5ˣ ln 5.",
+                "solution": "Use d(aˣ)/dx=aˣ ln a.",
+                "check_a": "5ˣ ln 5.",
+                "check_b": "5ˣ ln 5."
+              },
+              {
+                "id": 104,
+                "prompt": "Differentiate y=log₂x.",
+                "answer": "1/(x ln 2).",
+                "solution": "Write log₂x=ln x/ln 2 and differentiate.",
+                "check_a": "1/(x ln 2).",
+                "check_b": "1/(x ln 2)."
+              },
+              {
+                "id": 105,
+                "prompt": "Differentiate y=3^(2x).",
+                "answer": "2·3^(2x) ln 3.",
+                "solution": "Use the chain rule on aᵘ: aᵘ ln(a) times u′, with u=2x.",
+                "check_a": "2·3^(2x) ln 3.",
+                "check_b": "2·3^(2x) ln 3."
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "title": "Chapter 5: Integration",
+    "topics": [
+      {
+        "section": "5.1",
+        "title": "Antidifferentiation",
+        "summary": "Antidifferentiation reverses differentiation: if F′=f, then F is an antiderivative of f. Since constants differentiate to zero, every indefinite antiderivative includes an arbitrary constant C.",
+        "videos": [
+          {
+            "id": 36,
+            "url": "https://www.youtube.com/watch?v=BVQes9tPopQ",
+            "title": "Basic Rules of Integration",
+            "summary": "Book-based summary; transcript text could not be retrieved, so this summary uses the book.",
+            "done": false,
+            "questions": [
+              {
+                "id": 106,
+                "prompt": "Find an antiderivative of 6x.",
+                "answer": "3x²+C.",
+                "solution": "Differentiate 3x²+C to get 6x.",
+                "check_a": "3x²+C.",
+                "check_b": "3x²+C."
+              },
+              {
+                "id": 107,
+                "prompt": "Why is an arbitrary constant added to an indefinite antiderivative?",
+                "answer": "Every constant has derivative zero, so antiderivatives differ by a constant.",
+                "solution": "If F′=f, then (F+C)′=f for any constant C.",
+                "check_a": "Every constant has derivative zero, so antiderivatives differ by a constant.",
+                "check_b": "Every constant has derivative zero, so antiderivatives differ by a constant."
+              },
+              {
+                "id": 108,
+                "prompt": "Find an antiderivative of cos x.",
+                "answer": "sin x+C.",
+                "solution": "Differentiate sin x+C to verify the result is cos x.",
+                "check_a": "sin x+C.",
+                "check_b": "sin x+C."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "section": "5.2",
+        "title": "Indefinite Integrals",
+        "summary": "The notation ∫f(x)dx represents the family of antiderivatives of f. Apply reverse derivative rules, preserve the constant C, and check a proposed result by differentiating it.",
+        "videos": [
+          {
+            "id": 37,
+            "url": "https://www.youtube.com/watch?v=ZIo00OoNgpk",
+            "title": "التكامل غير المحدد",
+            "summary": "Book-based summary; transcript text could not be retrieved, so this summary uses the book.",
+            "done": false,
+            "questions": [
+              {
+                "id": 109,
+                "prompt": "Evaluate ∫x⁴ dx.",
+                "answer": "x⁵/5+C.",
+                "solution": "Increase the exponent to 5 and divide by 5; differentiating returns x⁴.",
+                "check_a": "x⁵/5+C.",
+                "check_b": "x⁵/5+C."
+              },
+              {
+                "id": 110,
+                "prompt": "Evaluate ∫1/x dx.",
+                "answer": "ln|x|+C.",
+                "solution": "The derivative of ln|x| is 1/x for x≠0.",
+                "check_a": "ln|x|+C.",
+                "check_b": "ln|x|+C."
+              },
+              {
+                "id": 111,
+                "prompt": "Evaluate ∫(2x+3) dx.",
+                "answer": "x²+3x+C.",
+                "solution": "Integrate termwise: ∫2x=x² and ∫3=3x.",
+                "check_a": "x²+3x+C.",
+                "check_b": "x²+3x+C."
+              }
+            ]
+          },
+          {
+            "id": 57,
+            "url": "https://www.youtube.com/watch?v=p8nR0J6lrJY",
+            "title": "Trigonometric Integrals by Sum and Difference Identities",
+            "summary": "Book-based summary; transcript text could not be retrieved, so this summary uses the book.",
+            "done": false,
+            "questions": [
+              {
+                "id": 169,
+                "prompt": "Rewrite cos²x using a power-reduction identity.",
+                "answer": "cos²x=(1+cos 2x)/2.",
+                "solution": "Use cos 2x=2cos²x−1 and solve for cos²x.",
+                "check_a": "cos²x=(1+cos 2x)/2.",
+                "check_b": "cos²x=(1+cos 2x)/2."
+              },
+              {
+                "id": 170,
+                "prompt": "Rewrite sin a cos b as a sum.",
+                "answer": "sin a cos b=½[sin(a+b)+sin(a−b)].",
+                "solution": "Apply the product-to-sum identity to turn a product into two sine terms.",
+                "check_a": "sin a cos b=½[sin(a+b)+sin(a−b)].",
+                "check_b": "sin a cos b=½[sin(a+b)+sin(a−b)]."
+              },
+              {
+                "id": 171,
+                "prompt": "Evaluate ∫cos²(3x)dx.",
+                "answer": "x/2+sin(6x)/12+C.",
+                "solution": "Use cos²(3x)=(1+cos 6x)/2, then integrate each term.",
+                "check_a": "x/2+sin(6x)/12+C.",
+                "check_b": "x/2+sin(6x)/12+C."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "section": "5.3",
+        "title": "Antiderivatives as Areas",
+        "summary": "A definite integral accumulates signed area. The Fundamental Theorem connects that area to antiderivatives: if F′=f, then ∫ₐᵇ f(x)dx=F(b)−F(a).",
+        "videos": [
+          {
+            "id": 38,
+            "url": "https://www.youtube.com/watch?v=XHSWEEWg-a0",
+            "title": "Fundamental Theorem of Calculus (Parts 1 and 2)",
+            "summary": "Book-based summary; transcript text could not be retrieved, so this summary uses the book.",
+            "done": false,
+            "questions": [
+              {
+                "id": 112,
+                "prompt": "Evaluate ∫₀² 3 dx.",
+                "answer": "6.",
+                "solution": "An antiderivative is 3x, so 3(2)−3(0)=6; geometrically it is a rectangle of area 3·2.",
+                "check_a": "6.",
+                "check_b": "6."
+              },
+              {
+                "id": 113,
+                "prompt": "If F′=f, what does ∫ₐᵇ f(x)dx equal?",
+                "answer": "F(b)−F(a).",
+                "solution": "Apply the Fundamental Theorem of Calculus.",
+                "check_a": "F(b)−F(a).",
+                "check_b": "F(b)−F(a)."
+              },
+              {
+                "id": 114,
+                "prompt": "Is signed area below the x-axis positive or negative in a definite integral?",
+                "answer": "Negative.",
+                "solution": "The integral accumulates f(x)dx with its sign; area below the axis contributes negatively.",
+                "check_a": "Negative.",
+                "check_b": "Negative."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "section": "5.4",
+        "title": "Properties of Definite Integrals",
+        "summary": "Definite integrals are linear, reverse sign when bounds are reversed, equal zero for equal bounds, and are additive across adjacent intervals. These properties simplify calculations and preserve signed-area meaning.",
+        "videos": [
+          {
+            "id": 39,
+            "url": "https://www.youtube.com/watch?v=QcHz3h81U-s",
+            "title": "Properties of Definite Integrals: Basic Overview",
+            "summary": "Book-based summary; transcript text could not be retrieved, so this summary uses the book.",
+            "done": false,
+            "questions": [
+              {
+                "id": 115,
+                "prompt": "What is ∫ₐᵃ f(x)dx?",
+                "answer": "0.",
+                "solution": "The interval has zero width; this is also a standard definite-integral property.",
+                "check_a": "0.",
+                "check_b": "0."
+              },
+              {
+                "id": 116,
+                "prompt": "How does ∫ᵦᵃ f(x)dx relate to ∫ₐᵇ f(x)dx?",
+                "answer": "∫ᵦᵃ f(x)dx=−∫ₐᵇ f(x)dx.",
+                "solution": "Reversing the orientation of the interval reverses the sign.",
+                "check_a": "∫ᵦᵃ f(x)dx=−∫ₐᵇ f(x)dx.",
+                "check_b": "∫ᵦᵃ f(x)dx=−∫ₐᵇ f(x)dx."
+              },
+              {
+                "id": 117,
+                "prompt": "Split ∫₀³ f(x)dx at x=1.",
+                "answer": "∫₀¹ f(x)dx+∫₁³ f(x)dx.",
+                "solution": "The additive-interval property combines adjacent intervals.",
+                "check_a": "∫₀¹ f(x)dx+∫₁³ f(x)dx.",
+                "check_b": "∫₀¹ f(x)dx+∫₁³ f(x)dx."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "section": "5.5",
+        "title": "Average Value of a Continuous Function",
+        "summary": "For continuous f on [a,b], its average value is f_avg=(1/(b−a))∫ₐᵇ f(x)dx. It is the constant height of a rectangle with the same signed area over the interval.",
+        "videos": [
+          {
+            "id": 40,
+            "url": "https://www.youtube.com/watch?v=y9OvJQTJ9rc",
+            "title": "Average Value of a Function (Calculus 1)",
+            "summary": "Book-based summary; transcript text could not be retrieved, so this summary uses the book.",
+            "done": false,
+            "questions": [
+              {
+                "id": 118,
+                "prompt": "Find the average value of f(x)=x on [0,2].",
+                "answer": "1.",
+                "solution": "(1/2)∫₀²x dx=(1/2)[x²/2]₀²=1.",
+                "check_a": "1.",
+                "check_b": "1."
+              },
+              {
+                "id": 119,
+                "prompt": "State the average-value formula for continuous f on [a,b].",
+                "answer": "f_avg=(1/(b−a))∫ₐᵇf(x)dx.",
+                "solution": "Take accumulated signed area and divide by interval width.",
+                "check_a": "f_avg=(1/(b−a))∫ₐᵇf(x)dx.",
+                "check_b": "f_avg=(1/(b−a))∫ₐᵇf(x)dx."
+              },
+              {
+                "id": 120,
+                "prompt": "For a constant f(x)=7 on [−2,4], what is its average value?",
+                "answer": "7.",
+                "solution": "The integral is 7 times the interval width, so dividing by that width returns 7.",
+                "check_a": "7.",
+                "check_b": "7."
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "title": "Chapter 6: Integration Techniques",
+    "topics": [
+      {
+        "section": "6.1",
+        "title": "Integration Techniques: Substitution",
+        "summary": "U-substitution reverses the chain rule. Choose u=g(x), replace du=g′(x)dx, integrate in u, and substitute back; for definite integrals, either change the bounds or return to x before evaluating.",
+        "videos": [
+          {
+            "id": 41,
+            "url": "https://www.youtube.com/watch?v=2o4H9KTqoQY",
+            "title": "Integration by Substitution",
+            "summary": "Book-based summary; transcript text could not be retrieved, so this summary uses the book.",
+            "done": false,
+            "questions": [
+              {
+                "id": 121,
+                "prompt": "Evaluate ∫2x cos(x²)dx.",
+                "answer": "sin(x²)+C.",
+                "solution": "Let u=x², so du=2x dx; then integrate cos u.",
+                "check_a": "sin(x²)+C.",
+                "check_b": "sin(x²)+C."
+              },
+              {
+                "id": 122,
+                "prompt": "Evaluate ∫₀¹ 2x(x²+1)³ dx.",
+                "answer": "15/4.",
+                "solution": "Let u=x²+1, bounds 1 to 2; ∫₁²u³du=(16−1)/4.",
+                "check_a": "15/4.",
+                "check_b": "15/4."
+              },
+              {
+                "id": 123,
+                "prompt": "What inside expression is natural u for ∫x e^(x²)dx?",
+                "answer": "u=x².",
+                "solution": "Its derivative is 2x, a constant multiple of the remaining x factor.",
+                "check_a": "u=x².",
+                "check_b": "u=x²."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "section": "6.2",
+        "title": "Integration Techniques: Integration by Parts",
+        "summary": "Integration by parts follows from the product rule: ∫u dv=uv−∫v du. Choose u and dv so differentiating u and integrating dv make the remaining integral simpler; repeat when needed.",
+        "videos": [
+          {
+            "id": 42,
+            "url": "https://www.youtube.com/watch?v=BXsjWXBuDl4",
+            "title": "Integration By Parts (1)",
+            "summary": "Book-based summary; transcript text could not be retrieved, so this summary uses the book.",
+            "done": false,
+            "questions": [
+              {
+                "id": 124,
+                "prompt": "Evaluate ∫x eˣ dx.",
+                "answer": "eˣ(x−1)+C.",
+                "solution": "Choose u=x, dv=eˣdx. Then uv−∫vdu=xeˣ−eˣ.",
+                "check_a": "eˣ(x−1)+C.",
+                "check_b": "eˣ(x−1)+C."
+              },
+              {
+                "id": 125,
+                "prompt": "State the integration-by-parts formula.",
+                "answer": "∫u dv=uv−∫v du.",
+                "solution": "It is obtained by integrating the product rule d(uv)=u dv+v du.",
+                "check_a": "∫u dv=uv−∫v du.",
+                "check_b": "∫u dv=uv−∫v du."
+              },
+              {
+                "id": 126,
+                "prompt": "Evaluate ∫ln x dx for x>0.",
+                "answer": "x ln x−x+C.",
+                "solution": "Choose u=ln x and dv=dx; then du=dx/x and v=x.",
+                "check_a": "x ln x−x+C.",
+                "check_b": "x ln x−x+C."
+              }
+            ]
+          },
+          {
+            "id": 43,
+            "url": "https://www.youtube.com/watch?v=qMjBokxjJek",
+            "title": "Integration By Parts (2)",
+            "summary": "Book-based summary; transcript text could not be retrieved, so this summary uses the book.",
+            "done": false,
+            "questions": [
+              {
+                "id": 127,
+                "prompt": "Evaluate ∫x cos x dx.",
+                "answer": "x sin x+cos x+C.",
+                "solution": "Choose u=x, dv=cos x dx; then uv−∫vdu=x sin x−∫sin x dx.",
+                "check_a": "x sin x+cos x+C.",
+                "check_b": "x sin x+cos x+C."
+              },
+              {
+                "id": 128,
+                "prompt": "Evaluate ∫x²eˣ dx.",
+                "answer": "eˣ(x²−2x+2)+C.",
+                "solution": "Apply parts twice, each time differentiating the polynomial and integrating eˣ.",
+                "check_a": "eˣ(x²−2x+2)+C.",
+                "check_b": "eˣ(x²−2x+2)+C."
+              },
+              {
+                "id": 129,
+                "prompt": "Which part of ∫x ln x dx is a useful u choice?",
+                "answer": "u=ln x and dv=x dx.",
+                "solution": "Differentiating ln x simplifies it to 1/x, while x is easy to integrate.",
+                "check_a": "u=ln x and dv=x dx.",
+                "check_b": "u=ln x and dv=x dx."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "section": "6.3",
+        "title": "Partial Fractions",
+        "summary": "Partial fractions decompose a proper rational function into simpler fractions whose denominators use its linear or irreducible quadratic factors. Integrate the decomposed terms separately; handle an improper rational function by division first.",
+        "videos": [
+          {
+            "id": 44,
+            "url": "https://www.youtube.com/watch?v=Yevb7dSLR9s",
+            "title": "Integration of Rational Functions: Partial Fractions",
+            "summary": "Book-based summary; transcript text could not be retrieved, so this summary uses the book.",
+            "done": false,
+            "questions": [
+              {
+                "id": 130,
+                "prompt": "Decompose 1/((x−1)(x+1)) into partial fractions.",
+                "answer": "1/2·1/(x−1)−1/2·1/(x+1).",
+                "solution": "Set A/(x−1)+B/(x+1); solving A+B=0 and A−B=1 gives A=1/2, B=−1/2.",
+                "check_a": "1/2·1/(x−1)−1/2·1/(x+1).",
+                "check_b": "1/2·1/(x−1)−1/2·1/(x+1)."
+              },
+              {
+                "id": 131,
+                "prompt": "Integrate 1/(x²−1) using that decomposition.",
+                "answer": "(1/2)ln|x−1|−(1/2)ln|x+1|+C.",
+                "solution": "Integrate each simple reciprocal term; differentiating recovers the original rational function.",
+                "check_a": "(1/2)ln|x−1|−(1/2)ln|x+1|+C.",
+                "check_b": "(1/2)ln|x−1|−(1/2)ln|x+1|+C."
+              },
+              {
+                "id": 132,
+                "prompt": "What should be done first if the rational function is improper?",
+                "answer": "Use polynomial long division.",
+                "solution": "Partial-fraction decomposition applies to the proper remainder after division.",
+                "check_a": "Use polynomial long division.",
+                "check_b": "Use polynomial long division."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "section": "6.4",
+        "title": "Reduction Formula",
+        "summary": "A reduction formula expresses an integral with a parameter or high power in terms of a simpler integral with a lower parameter. Repeated application reduces the problem to a base case.",
+        "videos": [
+          {
+            "id": 45,
+            "url": "https://www.youtube.com/watch?v=LMcj8o0ERNE",
+            "title": "Reduction Formula for Integral of cos^n(x)",
+            "summary": "Book-based summary; transcript text could not be retrieved, so this summary uses the book.",
+            "done": false,
+            "questions": [
+              {
+                "id": 133,
+                "prompt": "What is the purpose of a reduction formula for Iₙ?",
+                "answer": "Express Iₙ using one or more simpler integrals with lower indices.",
+                "solution": "Each step lowers the power or parameter until a directly integrable base case remains.",
+                "check_a": "Express Iₙ using one or more simpler integrals with lower indices.",
+                "check_b": "Express Iₙ using one or more simpler integrals with lower indices."
+              },
+              {
+                "id": 134,
+                "prompt": "If Iₙ=(n−1)/n Iₙ₋₂, what indices are used after two applications?",
+                "answer": "Iₙ, Iₙ₋₂, and Iₙ₋₄.",
+                "solution": "Apply the recurrence once to Iₙ and again to Iₙ₋₂.",
+                "check_a": "Iₙ, Iₙ₋₂, and Iₙ₋₄.",
+                "check_b": "Iₙ, Iₙ₋₂, and Iₙ₋₄."
+              },
+              {
+                "id": 135,
+                "prompt": "Why does a reduction process terminate for a nonnegative integer power?",
+                "answer": "The index eventually reaches 0 or 1.",
+                "solution": "Each recurrence lowers the integer index, and those base integrals are elementary.",
+                "check_a": "The index eventually reaches 0 or 1.",
+                "check_b": "The index eventually reaches 0 or 1."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "section": "6.5",
+        "title": "Integration Techniques: Tables",
+        "summary": "An integration table matches an integrand to a standard antiderivative form. Rewrite the integrand or use a substitution to match a table entry, then verify by differentiating the result.",
+        "videos": [
+          {
+            "id": 46,
+            "url": "https://www.youtube.com/watch?v=z9MYt9_F2xg",
+            "title": "Integral Using Table and Substitution",
+            "summary": "Book-based summary; transcript text could not be retrieved, so this summary uses the book.",
+            "done": false,
+            "questions": [
+              {
+                "id": 136,
+                "prompt": "What should you check after using an integration table?",
+                "answer": "Differentiate the proposed antiderivative.",
+                "solution": "The derivative must reproduce the original integrand.",
+                "check_a": "Differentiate the proposed antiderivative.",
+                "check_b": "Differentiate the proposed antiderivative."
+              },
+              {
+                "id": 137,
+                "prompt": "Why might substitution help before using a table?",
+                "answer": "It can transform the integrand into the standard pattern shown in the table.",
+                "solution": "Set u equal to an inner expression and account for its differential before matching a formula.",
+                "check_a": "It can transform the integrand into the standard pattern shown in the table.",
+                "check_b": "It can transform the integrand into the standard pattern shown in the table."
+              },
+              {
+                "id": 138,
+                "prompt": "If a table gives ∫du/(a²+u²), what inverse function appears?",
+                "answer": "(1/a) arctan(u/a)+C, for a>0.",
+                "solution": "Differentiate this expression to verify it gives 1/(a²+u²).",
+                "check_a": "(1/a) arctan(u/a)+C, for a>0.",
+                "check_b": "(1/a) arctan(u/a)+C, for a>0."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "section": "6.6",
+        "title": "Applications of the Definite Integral",
+        "summary": "Definite integrals compute accumulated quantities such as area between curves and volumes of solids of revolution. Set up the correct bounds and cross-sectional or washer area before integrating.",
+        "videos": [
+          {
+            "id": 47,
+            "url": "https://www.youtube.com/watch?v=wQXYtsyfbqg",
+            "title": "Area Between Curves: Applications of Definite Integrals",
+            "summary": "Book-based summary; transcript text could not be retrieved, so this summary uses the book.",
+            "done": false,
+            "questions": [
+              {
+                "id": 139,
+                "prompt": "If f(x)≥g(x) on [a,b], how is the area between their graphs found?",
+                "answer": "∫ₐᵇ(f(x)−g(x))dx.",
+                "solution": "Top minus bottom gives each vertical slice’s height; integrate those slices.",
+                "check_a": "∫ₐᵇ(f(x)−g(x))dx.",
+                "check_b": "∫ₐᵇ(f(x)−g(x))dx."
+              },
+              {
+                "id": 140,
+                "prompt": "What is the disk-method volume for radius r(x) about the x-axis?",
+                "answer": "V=π∫ₐᵇr(x)²dx.",
+                "solution": "Each cross-section is a disk of area πr²; integrate along the axis.",
+                "check_a": "V=π∫ₐᵇr(x)²dx.",
+                "check_b": "V=π∫ₐᵇr(x)²dx."
+              },
+              {
+                "id": 141,
+                "prompt": "For washers with outer radius R and inner radius r, what is the cross-sectional area?",
+                "answer": "π(R²−r²).",
+                "solution": "Subtract the inner disk area from the outer disk area.",
+                "check_a": "π(R²−r²).",
+                "check_b": "π(R²−r²)."
+              }
+            ]
+          },
+          {
+            "id": 58,
+            "url": "https://www.youtube.com/watch?v=qzj17dEMkyg",
+            "title": "Volume of Solid of Revolution: Disk and Washer Method",
+            "summary": "Book-based summary; transcript text could not be retrieved, so this summary uses the book.",
+            "done": false,
+            "questions": [
+              {
+                "id": 172,
+                "prompt": "State the washer formula about the x-axis.",
+                "answer": "V=π∫ₐᵇ(R(x)²−r(x)²)dx.",
+                "solution": "Each cross-section is an outer disk minus an inner disk.",
+                "check_a": "V=π∫ₐᵇ(R(x)²−r(x)²)dx.",
+                "check_b": "V=π∫ₐᵇ(R(x)²−r(x)²)dx."
+              },
+              {
+                "id": 173,
+                "prompt": "What is the disk-method volume for y=2 on [0,3] revolved about x-axis?",
+                "answer": "12π.",
+                "solution": "V=π∫₀³2²dx=4π·3.",
+                "check_a": "12π.",
+                "check_b": "12π."
+              },
+              {
+                "id": 174,
+                "prompt": "When revolving y=f(x) about the x-axis with no hole, what radius is used?",
+                "answer": "r(x)=|f(x)|.",
+                "solution": "The disk radius is the distance from the curve to the axis; squaring removes sign.",
+                "check_a": "r(x)=|f(x)|.",
+                "check_b": "r(x)=|f(x)|."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "section": "6.7",
+        "title": "Improper Integrals",
+        "summary": "An integral is improper when an integration bound is infinite or the integrand is unbounded on the interval. Define it as a limit; it converges if the limit exists finitely and diverges otherwise.",
+        "videos": [
+          {
+            "id": 49,
+            "url": "https://www.youtube.com/watch?v=ND9cEdfCFr0",
+            "title": "Improper Integrals: Convergence and Divergence",
+            "summary": "Book-based summary; transcript text could not be retrieved, so this summary uses the book.",
+            "done": false,
+            "questions": [
+              {
+                "id": 145,
+                "prompt": "Evaluate ∫₁^∞ 1/x² dx.",
+                "answer": "1.",
+                "solution": "Write lim b→∞∫₁ᵇx⁻²dx=lim(1−1/b)=1, so it converges.",
+                "check_a": "1.",
+                "check_b": "1."
+              },
+              {
+                "id": 146,
+                "prompt": "Does ∫₁^∞1/x dx converge?",
+                "answer": "No, it diverges.",
+                "solution": "The truncated integral is ln b, which grows without bound as b→∞.",
+                "check_a": "No, it diverges.",
+                "check_b": "No, it diverges."
+              },
+              {
+                "id": 147,
+                "prompt": "How is ∫ₐ^∞f(x)dx defined?",
+                "answer": "lim b→∞∫ₐᵇf(x)dx.",
+                "solution": "Replace the infinite bound by a finite variable and take its limit.",
+                "check_a": "lim b→∞∫ₐᵇf(x)dx.",
+                "check_b": "lim b→∞∫ₐᵇf(x)dx."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "section": "6.8",
+        "title": "Integrating Trigonometric Functions",
+        "summary": "Use basic antiderivatives and identities to integrate trigonometric expressions. For powers or products, preserve a useful odd factor for substitution or use identities such as 1+tan²x=sec²x.",
+        "videos": [
+          {
+            "id": 50,
+            "url": "https://www.youtube.com/watch?v=3pXALn2ovIE",
+            "title": "Trigonometric Integrals",
+            "summary": "Book-based summary; transcript text could not be retrieved, so this summary uses the book.",
+            "done": false,
+            "questions": [
+              {
+                "id": 148,
+                "prompt": "Evaluate ∫cos x dx.",
+                "answer": "sin x+C.",
+                "solution": "The derivative of sin x is cos x.",
+                "check_a": "sin x+C.",
+                "check_b": "sin x+C."
+              },
+              {
+                "id": 149,
+                "prompt": "Evaluate ∫sec²x dx.",
+                "answer": "tan x+C.",
+                "solution": "The derivative of tan x is sec²x.",
+                "check_a": "tan x+C.",
+                "check_b": "tan x+C."
+              },
+              {
+                "id": 150,
+                "prompt": "Evaluate ∫tan²x dx.",
+                "answer": "tan x−x+C.",
+                "solution": "Use tan²x=sec²x−1, then integrate termwise.",
+                "check_a": "tan x−x+C.",
+                "check_b": "tan x−x+C."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "section": "6.9",
+        "title": "Special Integrals",
+        "summary": "Even powers of sine and cosine are simplified with power-reduction identities: cos²x=(1+cos 2x)/2 and sin²x=(1−cos 2x)/2. These identities convert powers into directly integrable terms.",
+        "videos": [
+          {
+            "id": 51,
+            "url": "https://www.youtube.com/watch?v=0MqaL3fwPu4",
+            "title": "Trigonometric Integrals: Powers of Sine and Cosine",
+            "summary": "Book-based summary; transcript text could not be retrieved, so this summary uses the book.",
+            "done": false,
+            "questions": [
+              {
+                "id": 151,
+                "prompt": "Evaluate ∫cos²x dx.",
+                "answer": "x/2+sin(2x)/4+C.",
+                "solution": "Replace cos²x with (1+cos 2x)/2 and integrate.",
+                "check_a": "x/2+sin(2x)/4+C.",
+                "check_b": "x/2+sin(2x)/4+C."
+              },
+              {
+                "id": 152,
+                "prompt": "Evaluate ∫sin²x dx.",
+                "answer": "x/2−sin(2x)/4+C.",
+                "solution": "Use sin²x=(1−cos 2x)/2.",
+                "check_a": "x/2−sin(2x)/4+C.",
+                "check_b": "x/2−sin(2x)/4+C."
+              },
+              {
+                "id": 153,
+                "prompt": "What identity rewrites cos²x for integration?",
+                "answer": "cos²x=(1+cos 2x)/2.",
+                "solution": "It follows by adding the Pythagorean identity and cos 2x=cos²x−sin²x.",
+                "check_a": "cos²x=(1+cos 2x)/2.",
+                "check_b": "cos²x=(1+cos 2x)/2."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "section": "6.10",
+        "title": "Simple Harmonic Motion",
+        "summary": "Simple harmonic motion satisfies x″=−n²x, with solution x(t)=A sin(nt)+B cos(nt). Its amplitude and period describe the oscillation; differentiation gives velocity and acceleration.",
+        "videos": [
+          {
+            "id": 52,
+            "url": "https://www.youtube.com/watch?v=jxstE6A_CYQ",
+            "title": "Simple Harmonic Motion: Crash Course Physics #16",
+            "summary": "Book-based summary; transcript text could not be retrieved, so this summary uses the book.",
+            "done": false,
+            "questions": [
+              {
+                "id": 154,
+                "prompt": "What differential equation describes simple harmonic motion?",
+                "answer": "x″=−n²x, where n>0.",
+                "solution": "Acceleration is proportional to displacement and points toward the center.",
+                "check_a": "x″=−n²x, where n>0.",
+                "check_b": "x″=−n²x, where n>0."
+              },
+              {
+                "id": 155,
+                "prompt": "What is the period of x(t)=C sin(nt+α)?",
+                "answer": "2π/n.",
+                "solution": "The sine argument must increase by 2π for one full cycle.",
+                "check_a": "2π/n.",
+                "check_b": "2π/n."
+              },
+              {
+                "id": 156,
+                "prompt": "If x(t)=C sin(nt+α), find velocity.",
+                "answer": "v(t)=Cn cos(nt+α).",
+                "solution": "Differentiate displacement with respect to t using the chain rule.",
+                "check_a": "v(t)=Cn cos(nt+α).",
+                "check_b": "v(t)=Cn cos(nt+α)."
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  }
+]
