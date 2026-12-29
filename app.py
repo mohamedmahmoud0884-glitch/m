@@ -84,7 +84,7 @@ CHAPTER3 = [
 ('Differentiate y=eˣ.','eˣ.','The natural exponential is its own derivative.'),
 ('Differentiate y=e^(3x²).','6x e^(3x²).','Chain rule: e^(3x²) times the derivative 6x of the exponent.'),
 ('Simplify eˣ·e⁴.','e^(x+4).','For a common base, add exponents; checking with the exponent law gives the same form.')]),
-('3.4','Trigonometric Functions','The section develops the circular functions and their calculus behavior. Basic derivative pairs include (sin x)′=cos x and (cos x)′=−sin x; the remaining four derivatives follow from quotient and reciprocal rules.','https://www.youtube.com/watch?v=FrAcvcpvMjU','Derivatives of Trigonometric Functions','Book-based summary; transcript text could not be retrieved, so this summary uses the book.',[
+('3.4','Trigonometric Functions','The section develops the circular functions and their calculus behavior. Basic derivative pairs include (sin x)′=cos x and (cos x)′=−sin x; the remaining four derivatives follow from quotient and reciprocal rules. It also introduces parametric differentiation, dy/dx=(dy/dt)/(dx/dt) when dx/dt≠0.','https://www.youtube.com/watch?v=FrAcvcpvMjU','Derivatives of Trigonometric Functions','Book-based summary; transcript text could not be retrieved, so this summary uses the book.',[
 ('Differentiate y=sin x.','cos x.','Use the basic sine derivative rule.'),
 ('Differentiate y=cos x.','−sin x.','The cosine derivative carries a negative sign.'),
 ('Differentiate y=tan x.','sec²x.','Since tan x=sin x/cos x, the quotient rule simplifies to sec²x.')]),
@@ -275,22 +275,19 @@ def seed():
             ('Rewrite cos²x using a power-reduction identity.','cos²x=(1+cos 2x)/2.','Use cos 2x=2cos²x−1 and solve for cos²x.'),
             ('Rewrite sin a cos b as a sum.','sin a cos b=½[sin(a+b)+sin(a−b)].','Apply the product-to-sum identity.'),
             ('Evaluate ∫cos²(3x)dx.','x/2+sin(6x)/12+C.','Use cos²(3x)=(1+cos 6x)/2, then integrate both terms.')])]
-        db.execute('INSERT OR IGNORE INTO chapters(title,position) VALUES(?,?)',('Supplemental topics from your notes',7))
-        extra_cid=db.execute('SELECT id FROM chapters WHERE position=7').fetchone()[0]
-        for pos,(title,summary,url,vtitle,qs) in enumerate(extras,1):
-            sec=f'S{pos}'
-            db.execute('INSERT OR IGNORE INTO topics(chapter_id,section,title,summary,position) VALUES(?,?,?,?,?)',(extra_cid,sec,title,summary,pos))
-            tid=db.execute('SELECT id FROM topics WHERE chapter_id=? AND section=?',(extra_cid,sec)).fetchone()[0]
+        for chapter_position,sec,(title,summary,url,vtitle,qs) in zip((3,6),('3.4','6.8'),extras):
+            cid=db.execute('SELECT id FROM chapters WHERE position=?',(chapter_position,)).fetchone()[0]
+            tid=db.execute('SELECT id FROM topics WHERE chapter_id=? AND section=?',(cid,sec)).fetchone()[0]
             db.execute('INSERT OR IGNORE INTO videos(topic_id,url,title,summary) VALUES(?,?,?,?)',(tid,url,vtitle,'Book-based summary; transcript text could not be retrieved, so this summary uses your study notes and related book methods.'))
             db.execute('UPDATE videos SET topic_id=?,title=? WHERE url=?',(tid,vtitle,url))
             vid=db.execute('SELECT id FROM videos WHERE url=?',(url,)).fetchone()[0]
             if db.execute('SELECT COUNT(*) FROM questions WHERE video_id=?',(vid,)).fetchone()[0]==0:
                 for q,a,s in qs: db.execute('INSERT INTO questions(video_id,prompt,answer,solution,check_a,check_b) VALUES(?,?,?,?,?,?)',(vid,q,a,s,a,a))
-        problem_sheets=[('Sheet 1','Book problems, printed pages 299–301.'),('Sheet 2','Book problems, printed pages 302–304.'),('Sheet 3','Book problems, printed page 305.'),('Sheet 4','Book problems, printed pages 306–307.'),('Sheet 5','Book problems, printed pages 308–309.'),('Sheet 6','Book problems, printed page 310.')]
-        db.execute('INSERT OR IGNORE INTO chapters(title,position) VALUES(?,?)',('Book problem sheets',8))
-        problem_cid=db.execute('SELECT id FROM chapters WHERE position=8').fetchone()[0]
-        for pos,(title,summary) in enumerate(problem_sheets,1):
-            db.execute('INSERT OR IGNORE INTO topics(chapter_id,section,title,summary,position) VALUES(?,?,?,?,?)',(problem_cid,f'P{pos}',title,summary,pos))
+        for position in (7,8):
+            old=db.execute('SELECT id FROM chapters WHERE position=?',(position,)).fetchone()
+            if old:
+                db.execute('DELETE FROM topics WHERE chapter_id=?',(old[0],))
+                db.execute('DELETE FROM chapters WHERE id=?',(old[0],))
         db.commit()
         rows=[]
         for ch in db.execute('SELECT id,title FROM chapters ORDER BY position'):

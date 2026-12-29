@@ -1,20 +1,18 @@
 # Math Study Desk
 
-A personal math study website based on the supplied *Mathematics* PDF. The six numbered chapters and all 46 numbered sections appear in the same order as the book. A separate supplemental section holds two videos from the user's study notes, and a final section exposes the book's six problem sheets (printed pages 299–310).
+A personal math study website based on the supplied *Mathematics* PDF. It contains the book's six chapters and all 46 numbered sections, in their original order. Videos from your study notes are placed under the matching book topics.
 
 ## Included content
 
-- Chapters 1–6: all 46 numbered sections, in book order.
-- 55 verified YouTube links, each with a summary and three practice questions with hidden answers and solution steps.
-- Supplemental topics from your notes: parametric differentiation and trigonometric integral identities.
-- Book problem sheets 1–6. These are labeled as practice sheets without lesson videos; use the supplied PDF pages listed on each sheet.
+- 6 chapters and 46 book sections.
+- 55 YouTube videos, each with a summary and three practice questions with hidden answers and solution steps.
 - SQLite database at `data\study.sqlite3` and static JSON at `static\data.json`.
 
-Summaries use book content when transcripts were unavailable. YouTube videos are embedded, never downloaded. Progress is stored in SQLite on localhost and in browser storage on GitHub Pages.
+YouTube videos are embedded and never downloaded. Progress is stored in SQLite on localhost and in browser storage on GitHub Pages.
 
 ## GitHub Pages
 
-The workflow in `.github/workflows/pages.yml` publishes the contents of `static/` when `main` is updated. The Pages site is public, and progress is saved separately in each browser.
+The workflow in `.github/workflows/pages.yml` publishes the contents of `static/` when `main` is updated. Progress is saved separately in each browser.
 
 ## Run on Windows
 
