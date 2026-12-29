@@ -224,9 +224,9 @@
           "summary": "Book-based summary: a decision tests a Boolean condition and follows the matching branch; nested tests must be ordered so earlier cases do not capture later ones. The lesson illustrates conditions in flowcharts and pseudocode.",
           "questions": [
             {
-              "prompt": "If n=9, what does IF n MOD 2=0 THEN output?",
-              "answer": "The ELSE branch outputs “odd”.",
-              "solution": "9 MOD 2=1, so the equality to zero is false and execution takes ELSE."
+              "prompt": "If n=9 and the pseudocode is IF n MOD 2=0 THEN OUTPUT “even” ELSE OUTPUT “odd”, what is output?",
+              "answer": "odd.",
+              "solution": "9 MOD 2=1, so the condition is false and the ELSE branch outputs “odd”."
             },
             {
               "prompt": "A grade rule checks score≥80 before score≥90. What can go wrong for score 95?",

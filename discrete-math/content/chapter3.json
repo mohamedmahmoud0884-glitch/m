@@ -171,7 +171,7 @@
             {
               "prompt": "Why does naïve recursive Fibonacci repeat work?",
               "answer": "Different calls compute the same smaller Fibonacci values.",
-              "solution": "For example, F₅ and F₄ subcalls both require F₃ and F₂."
+              "solution": "For example, computing F₅ requires F₄ and F₃; computing F₄ also requires F₃. That repeats the F₃ computation."
             },
             {
               "prompt": "What does each level of a recursion tree represent?",
@@ -344,9 +344,9 @@
           "summary": "Book-based summary: inspect the branching and depth of recursive calls to reason about total work; merge sort’s balanced split gives far fewer levels than one-step recursion. The lecture discusses merge-sort complexity and recursive algorithms.",
           "questions": [
             {
-              "prompt": "A recurrence T(n)=T(n−1)+1 makes one smaller call. How many calls are made before n reaches 0, starting at n?",
+              "prompt": "For n≥0, a recurrence T(n)=T(n−1)+1 makes one smaller call. How many calls are made before n reaches 0, starting at n?",
               "answer": "n+1 calls, including the initial call.",
-              "solution": "The inputs are n,n−1,…,1,0, which contains n+1 values."
+              "solution": "The inputs are n,n−1,…,1,0, which contains n+1 values. Independent check: there are n decrements to reach zero plus the initial call."
             },
             {
               "prompt": "Why is naïve Fibonacci recursion expensive?",
