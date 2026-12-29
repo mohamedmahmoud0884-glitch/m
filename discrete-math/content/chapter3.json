@@ -1,0 +1,366 @@
+{
+  "title": "Chapter 3: Mathematical Induction and Recursion",
+  "summary": "Build induction proofs from a base case and inductive step, then connect recursive definitions and algorithms to computation trees, searching, and sorting.",
+  "topics": [
+    {
+      "section": "3.1",
+      "title": "Mathematical Induction",
+      "summary": "To prove P(n) for all integers from a starting value, verify the base case and prove P(k) implies P(k+1). This is the domino-style logic that extends one case to every later case.",
+      "videos": [
+        {
+          "id": 301,
+          "url": "https://www.youtube.com/watch?v=D6n13492oSU&t=0s",
+          "title": "Mathematical Induction, Strong Induction & Recursion — Discrete Mathematics | 5",
+          "summary": "Book-based summary: identify the starting integer, establish its base case, assume the statement at k, and derive it at k+1. The lesson introduces ordinary and strong induction with worked examples.",
+          "questions": [
+            {
+              "prompt": "For an induction proof starting at n=1, what must the base case establish?",
+              "answer": "P(1) is true.",
+              "solution": "The base case anchors the chain at the first value in the claimed range."
+            },
+            {
+              "prompt": "In the inductive step, what is assumed and what is proved?",
+              "answer": "Assume P(k), then prove P(k+1).",
+              "solution": "The assumption is the induction hypothesis; the target is the next integer case."
+            },
+            {
+              "prompt": "Why do base case and inductive step prove all n≥1?",
+              "answer": "They establish the first case and connect every case to its successor.",
+              "solution": "Starting at 1, repeated application of the implication reaches each positive integer."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "section": "3.2",
+      "title": "The Structure of an Induction Proof",
+      "summary": "A reliable proof names the proposition P(n), states the base case, writes the induction hypothesis precisely, and derives the next case without assuming the conclusion.",
+      "videos": [
+        {
+          "id": 302,
+          "url": "https://www.youtube.com/watch?v=D6n13492oSU&t=1322s",
+          "title": "Mathematical Induction, Strong Induction & Recursion — Discrete Mathematics | 5",
+          "summary": "Book-based summary: use the proof checklist to separate the verified base case, the temporary hypothesis, and the algebra or logic that establishes the next case. The lecture discusses induction-proof guidelines.",
+          "questions": [
+            {
+              "prompt": "When proving 1+3+…+(2n−1)=n², what is the induction hypothesis?",
+              "answer": "Assume 1+3+…+(2k−1)=k².",
+              "solution": "The hypothesis is the statement for an arbitrary fixed k; it does not yet assert the k+1 case."
+            },
+            {
+              "prompt": "What is the new term when moving from the sum through k to the sum through k+1?",
+              "answer": "2k+1.",
+              "solution": "The (k+1)th odd number is 2(k+1)−1=2k+1."
+            },
+            {
+              "prompt": "What should the final line of the inductive step establish?",
+              "answer": "The formula for P(k+1).",
+              "solution": "After using the hypothesis, simplify until the expression equals the claimed right side for k+1."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "section": "3.3",
+      "title": "Strong Induction",
+      "summary": "Strong induction assumes all earlier cases from the starting point through k, then uses them to prove P(k+1). It is useful when a case depends on several smaller cases, such as decompositions or recurrence rules.",
+      "videos": [
+        {
+          "id": 303,
+          "url": "https://www.youtube.com/watch?v=D6n13492oSU&t=1487s",
+          "title": "Mathematical Induction, Strong Induction & Recursion — Discrete Mathematics | 5",
+          "summary": "Book-based summary: assume the full range of prior cases when the next case may depend on more than its immediate predecessor. The lecture contrasts strong induction with ordinary induction and works a postage example.",
+          "questions": [
+            {
+              "prompt": "What is assumed in the strong-induction step for P(k+1)?",
+              "answer": "P(n) for every starting value n through k.",
+              "solution": "Strong induction provides the whole earlier interval as the hypothesis."
+            },
+            {
+              "prompt": "A proof needs a representation of n using smaller values. Why might strong induction help?",
+              "answer": "The decomposition may use any earlier case, not only k.",
+              "solution": "The hypothesis includes all smaller cases that could appear in the decomposition."
+            },
+            {
+              "prompt": "Does strong induction require checking its base cases?",
+              "answer": "Yes.",
+              "solution": "The chain still needs enough verified starting cases to support the recurrence or decomposition."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "section": "3.4",
+      "title": "Recursive Definitions",
+      "summary": "A recursive definition specifies initial objects and rules that build new objects from previously defined ones. Both parts are required to determine exactly which values or structures belong.",
+      "videos": [
+        {
+          "id": 304,
+          "url": "https://www.youtube.com/watch?v=D6n13492oSU&t=2216s",
+          "title": "Mathematical Induction, Strong Induction & Recursion — Discrete Mathematics | 5",
+          "summary": "Book-based summary: begin with the stated initial value(s), repeatedly apply the recurrence, and distinguish the recursive rule from a direct formula. The lecture covers recursive definitions and recursively defined structures.",
+          "questions": [
+            {
+              "prompt": "Given a₁=4 and aₙ=aₙ₋₁+3, find a₄.",
+              "answer": "13.",
+              "solution": "The terms are 4,7,10,13, so a₄=13."
+            },
+            {
+              "prompt": "What happens if a recursive definition omits all initial values?",
+              "answer": "It does not uniquely determine a sequence.",
+              "solution": "The recurrence can generate later terms only after a starting value is supplied."
+            },
+            {
+              "prompt": "For F₁=F₂=1 and Fₙ=Fₙ₋₁+Fₙ₋₂, find F₆.",
+              "answer": "8.",
+              "solution": "The sequence is 1,1,2,3,5,8; therefore F₆=8."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "section": "3.5",
+      "title": "Recursive Algorithms: Base Case and Recursive Case",
+      "summary": "A recursive algorithm solves a smaller instance of the same problem. Its base case stops recursion; its recursive case must reduce the input toward that base case and combine returned results correctly.",
+      "videos": [
+        {
+          "id": 305,
+          "url": "https://www.youtube.com/watch?v=D6n13492oSU&t=4068s",
+          "title": "Mathematical Induction, Strong Induction & Recursion — Discrete Mathematics | 5",
+          "summary": "Book-based summary: inspect the base case, the smaller recursive call, and the progress toward termination. The lecture demonstrates recursive algorithms and traces recursive exponentiation.",
+          "questions": [
+            {
+              "prompt": "What is the base case of factorial n when n is a nonnegative integer?",
+              "answer": "0! = 1.",
+              "solution": "The recursive computation stops at zero and returns 1."
+            },
+            {
+              "prompt": "If factorial(n)=n·factorial(n−1), how is the input reduced?",
+              "answer": "Each call decreases n by 1.",
+              "solution": "The calls move toward n=0, the stopping case."
+            },
+            {
+              "prompt": "Why is a recursive function with no reachable base case unsafe?",
+              "answer": "It may continue calling itself without terminating.",
+              "solution": "No call returns at a stopping point, so the recursion can continue indefinitely or exhaust resources."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "section": "3.6",
+      "title": "Recursion Trees and the Fibonacci Function",
+      "summary": "A recursion tree displays the calls spawned by a recursive computation. Fibonacci recursion repeats many subproblems, explaining its rapid call growth and why memoization or iteration can be more efficient.",
+      "videos": [
+        {
+          "id": 306,
+          "url": "https://www.youtube.com/watch?v=D6n13492oSU&t=2442s",
+          "title": "Mathematical Induction, Strong Induction & Recursion — Discrete Mathematics | 5",
+          "summary": "Book-based summary: draw one node per call and branch for each recursive subcall; repeated Fibonacci subproblems reveal duplicated work. The lecture traces Fibonacci numbers and recursion trees.",
+          "questions": [
+            {
+              "prompt": "Using F₁=F₂=1, what is F₇?",
+              "answer": "13.",
+              "solution": "Continue 1,1,2,3,5,8,13; the seventh term is 13."
+            },
+            {
+              "prompt": "Why does naïve recursive Fibonacci repeat work?",
+              "answer": "Different calls compute the same smaller Fibonacci values.",
+              "solution": "For example, F₅ and F₄ subcalls both require F₃ and F₂."
+            },
+            {
+              "prompt": "What does each level of a recursion tree represent?",
+              "answer": "Calls made at the corresponding depth of recursion.",
+              "solution": "The root is the initial call; child nodes are calls it makes, and later levels continue this pattern."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "section": "3.7",
+      "title": "Recursive Searching: Binary Search",
+      "summary": "Binary search compares the target with the middle item of a sorted list, then recursively searches only the half that could still contain it. Each step reduces the search interval substantially.",
+      "videos": [
+        {
+          "id": 307,
+          "url": "https://www.youtube.com/watch?v=D6n13492oSU&t=4266s",
+          "title": "Mathematical Induction, Strong Induction & Recursion — Discrete Mathematics | 5",
+          "summary": "Book-based summary: require sorted input, compare with the midpoint, and recurse into the appropriate smaller half until the target is found or the interval is empty. The lecture demonstrates recursive binary search.",
+          "questions": [
+            {
+              "prompt": "Can binary search be applied directly to an unsorted list?",
+              "answer": "No, the list must be sorted.",
+              "solution": "The midpoint comparison determines which half to discard only when order is known."
+            },
+            {
+              "prompt": "For sorted [2,4,6,8,10,12,14], what is the first middle value?",
+              "answer": "8.",
+              "solution": "The central item is the fourth value, 8."
+            },
+            {
+              "prompt": "What is a natural failure base case for binary search?",
+              "answer": "The search interval is empty.",
+              "solution": "If no elements remain, the target is not in the list."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "section": "3.8",
+      "title": "Recursive Sorting: Merge Sort",
+      "summary": "Merge sort recursively divides a list into smaller lists, sorts them, and merges sorted pieces. Splitting reaches single-item base cases, and merging preserves order while combining all items.",
+      "videos": [
+        {
+          "id": 308,
+          "url": "https://www.youtube.com/watch?v=D6n13492oSU&t=4508s",
+          "title": "Mathematical Induction, Strong Induction & Recursion — Discrete Mathematics | 5",
+          "summary": "Book-based summary: split until simple base cases, then merge sorted sublists by repeatedly taking the smaller front item. The lecture covers the split-and-merge tree and merging lists.",
+          "questions": [
+            {
+              "prompt": "What are the base cases in merge sort?",
+              "answer": "Lists of size 0 or 1 are already sorted.",
+              "solution": "No reordering is needed when at most one element exists."
+            },
+            {
+              "prompt": "Merge [1,4] and [2,3].",
+              "answer": "[1,2,3,4].",
+              "solution": "Compare the fronts in order: take 1, then 2, then 3, then 4."
+            },
+            {
+              "prompt": "Why must each merge step preserve sorted order?",
+              "answer": "Because the final list is built from sorted sublists in increasing order.",
+              "solution": "At each step choose the smaller available front value, so no smaller remaining item is skipped."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "section": "3.9",
+      "title": "Induction versus Recursion",
+      "summary": "Induction is a proof technique that establishes propositions over a sequence of cases. Recursion is a definition or algorithm that refers to smaller instances; their structures are related but their purposes differ.",
+      "videos": [
+        {
+          "id": 309,
+          "url": "https://www.youtube.com/watch?v=D6n13492oSU&t=1717s",
+          "title": "Mathematical Induction, Strong Induction & Recursion — Discrete Mathematics | 5",
+          "summary": "Book-based summary: distinguish proving that every case satisfies a property from computing values through smaller subproblems. The lecture explicitly compares induction and recursion.",
+          "questions": [
+            {
+              "prompt": "Is mathematical induction itself an algorithm for computing a value?",
+              "answer": "No; it is a proof method.",
+              "solution": "Induction proves a statement across integer cases rather than producing a computed sequence of outputs."
+            },
+            {
+              "prompt": "What does recursion do that induction does not necessarily do?",
+              "answer": "Defines or computes an object through smaller instances.",
+              "solution": "A recursive rule calls or refers to earlier/smaller cases to construct its result."
+            },
+            {
+              "prompt": "What common structure appears in both induction and recursion?",
+              "answer": "A starting/base case and a step involving smaller or succeeding cases.",
+              "solution": "Both use a base case and a rule that connects cases, though they serve proof and computation respectively."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "section": "4.1",
+      "title": "Proof Templates",
+      "summary": "The chapter’s proof templates organize ordinary induction and strong induction into explicit base and step phases. Stating the proposition and hypothesis clearly makes the logical dependency visible.",
+      "videos": [
+        {
+          "id": 310,
+          "url": "https://www.youtube.com/watch?v=D6n13492oSU&t=1442s",
+          "title": "Mathematical Induction, Strong Induction & Recursion — Discrete Mathematics | 5",
+          "summary": "Book-based summary: choose the correct induction template, identify required starting cases, and use only the allowed hypothesis in the step. The lecture presents guidelines for induction proofs.",
+          "questions": [
+            {
+              "prompt": "Which proof template uses only P(k) to establish P(k+1)?",
+              "answer": "Ordinary induction.",
+              "solution": "Its induction hypothesis assumes the single arbitrary case P(k)."
+            },
+            {
+              "prompt": "Which template assumes all cases from the base through k?",
+              "answer": "Strong induction.",
+              "solution": "That broader hypothesis supports proofs using multiple earlier cases."
+            },
+            {
+              "prompt": "Why should P(n) be written before the proof begins?",
+              "answer": "It fixes exactly what the base case and step must establish.",
+              "solution": "A clear proposition prevents changing the claim or proving a weaker statement mid-proof."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "section": "4.2",
+      "title": "Useful Facts to Recognize",
+      "summary": "Recognize factorial values, sequence recurrences, divisibility patterns, and standard identities that simplify induction proofs. The induction hypothesis should be applied only after the next case is written accurately.",
+      "videos": [
+        {
+          "id": 311,
+          "url": "https://www.youtube.com/watch?v=D6n13492oSU&t=2087s",
+          "title": "Mathematical Induction, Strong Induction & Recursion — Discrete Mathematics | 5",
+          "summary": "Book-based summary: identify standard recurrence, factorial, and divisibility structures before choosing a proof step. The lecture reviews well-ordering, recursive definitions, and Fibonacci facts used in these arguments.",
+          "questions": [
+            {
+              "prompt": "What is 5!?",
+              "answer": "120.",
+              "solution": "5!=5·4·3·2·1=120."
+            },
+            {
+              "prompt": "What is the base value of 0!?",
+              "answer": "1.",
+              "solution": "By definition, 0!=1; this also anchors the recursive factorial rule."
+            },
+            {
+              "prompt": "Is k³−k divisible by 3 for every integer k?",
+              "answer": "Yes.",
+              "solution": "k³−k=k(k−1)(k+1), the product of three consecutive integers, one of which is divisible by 3."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "section": "4.3",
+      "title": "Recursion Rules and Costs",
+      "summary": "A recursive procedure needs a valid base case, smaller recursive inputs, and a finite path to termination. Its call tree helps count work and identify repeated subproblems or costly branching.",
+      "videos": [
+        {
+          "id": 312,
+          "url": "https://www.youtube.com/watch?v=D6n13492oSU&t=4729s",
+          "title": "Mathematical Induction, Strong Induction & Recursion — Discrete Mathematics | 5",
+          "summary": "Book-based summary: inspect the branching and depth of recursive calls to reason about total work; merge sort’s balanced split gives far fewer levels than one-step recursion. The lecture discusses merge-sort complexity and recursive algorithms.",
+          "questions": [
+            {
+              "prompt": "A recurrence T(n)=T(n−1)+1 makes one smaller call. How many calls are made before n reaches 0, starting at n?",
+              "answer": "n+1 calls, including the initial call.",
+              "solution": "The inputs are n,n−1,…,1,0, which contains n+1 values."
+            },
+            {
+              "prompt": "Why is naïve Fibonacci recursion expensive?",
+              "answer": "It recomputes overlapping subproblems many times.",
+              "solution": "The recursion tree contains repeated calls for identical smaller indices."
+            },
+            {
+              "prompt": "What is one way to avoid repeated Fibonacci work?",
+              "answer": "Store computed values or use an iterative loop.",
+              "solution": "Memoization reuses previous results; iteration computes each term once in order."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -26,3 +26,7 @@ The workflow in `.github/workflows/pages.yml` publishes the contents of `static/
 4. Leave PowerShell open while studying. Press `Ctrl+C` there to stop the server.
 
 The server listens only on localhost.
+
+## Discrete Mathematics
+
+A separate study desk is available at [Discrete Mathematics](https://mohamedmahmoud0884-glitch.github.io/m/discrete-math/). Its source and local Windows instructions are in [discrete-math/README.md](discrete-math/README.md).

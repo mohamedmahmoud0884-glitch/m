@@ -1,0 +1,336 @@
+{
+  "title": "Chapter 6: Groups",
+  "summary": "Groups extend monoids by requiring inverses. The chapter studies finite group tables and properties, subgroups, cyclic structures, cosets, permutations, and operation-preserving maps.",
+  "topics": [
+    {
+      "section": "3.1",
+      "title": "Groups and Abelian Groups",
+      "summary": "A group has a closed associative operation, an identity, and an inverse for every element. If the operation is also commutative, the group is Abelian.",
+      "videos": [
+        {
+          "id": 601,
+          "url": "https://www.youtube.com/watch?v=ewQL4U9Tfr4",
+          "title": "Definition of Group and examples",
+          "summary": "Book-based summary: verify closure, associativity, identity, and inverses to establish a group; then test commutativity for an Abelian group. The lesson is explicitly about group definitions and examples.",
+          "questions": [
+            {
+              "prompt": "What is the identity in (ℤ,+)?",
+              "answer": "0.",
+              "solution": "For every integer a, a+0=0+a=a."
+            },
+            {
+              "prompt": "What is the additive inverse of 5 in (ℤ,+)?",
+              "answer": "−5.",
+              "solution": "5+(−5)=0, the identity for addition."
+            },
+            {
+              "prompt": "What extra property defines an Abelian group?",
+              "answer": "Commutativity.",
+              "solution": "An Abelian group satisfies a*b=b*a for every pair in addition to the group axioms."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "section": "3.2",
+      "title": "Cayley Tables of Groups",
+      "summary": "A Cayley table lists every group product. Each row and column contains all group elements once, and the table can reveal identity, inverses, commutativity, and group order.",
+      "videos": [
+        {
+          "id": 602,
+          "url": "https://www.youtube.com/watch?v=BwHspSCXFNM",
+          "title": "Group Multiplication Tables | Cayley Tables  (Abstract Algebra)",
+          "summary": "Book-based summary: read products from the row and column labels, locate the identity row and column, and find inverses where products equal identity. The lesson explains how Cayley tables encode small groups.",
+          "questions": [
+            {
+              "prompt": "How many entries does a Cayley table for a group of order 5 contain?",
+              "answer": "25.",
+              "solution": "There is one product entry for each ordered pair, so 5²=25."
+            },
+            {
+              "prompt": "How do you find the inverse of a in a Cayley table?",
+              "answer": "Find b such that a*b=e (and b*a=e).",
+              "solution": "The inverse is the element whose product with a gives the identity."
+            },
+            {
+              "prompt": "What table property indicates that a group is Abelian?",
+              "answer": "The table is symmetric across its main diagonal.",
+              "solution": "Symmetry means a*b=b*a for all pairs."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "section": "3.3",
+      "title": "Basic Properties of Groups",
+      "summary": "Group axioms imply cancellation, uniqueness of identity and inverses, and familiar inverse rules. These properties can be proved from the axioms rather than added as separate assumptions.",
+      "videos": [
+        {
+          "id": 603,
+          "url": "https://www.youtube.com/watch?v=93fFc3Zi-SQ",
+          "title": "Properties of Group",
+          "summary": "Book-based summary: apply associativity, identity, and inverses to derive cancellation and uniqueness results. The linked lesson focuses on standard properties of groups.",
+          "questions": [
+            {
+              "prompt": "In a group, can an element have two different inverses?",
+              "answer": "No; its inverse is unique.",
+              "solution": "If b and c are both inverses of a, associativity gives b=b(ac)=(ba)c=c."
+            },
+            {
+              "prompt": "What is (ab)⁻¹ in a group?",
+              "answer": "b⁻¹a⁻¹.",
+              "solution": "Reverse the order: (ab)(b⁻¹a⁻¹)=a(bb⁻¹)a⁻¹=e."
+            },
+            {
+              "prompt": "Does every group operation permit cancellation?",
+              "answer": "Yes.",
+              "solution": "Multiply both sides by the inverse of the common factor and use associativity and identity."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "section": "3.4",
+      "title": "Subgroups",
+      "summary": "A subgroup is a subset that is itself a group under the inherited operation. It contains the identity and is closed under the operation and inverses; a standard subgroup test can combine these checks.",
+      "videos": [
+        {
+          "id": 604,
+          "url": "https://www.youtube.com/watch?v=EcChWXejZq0",
+          "title": "Subgroups",
+          "summary": "Book-based summary: check a candidate subset for identity, closure, and inverses (or use an equivalent subgroup test). The linked lesson is dedicated to subgroups.",
+          "questions": [
+            {
+              "prompt": "Is {0,3,6,9} a subgroup of (ℤ₁₂,+₁₂)?",
+              "answer": "Yes.",
+              "solution": "It contains 0 and is closed under addition modulo 12 and additive inverses."
+            },
+            {
+              "prompt": "Must every subgroup contain the group identity?",
+              "answer": "Yes.",
+              "solution": "The identity is required by the group axioms for the subset under its inherited operation."
+            },
+            {
+              "prompt": "Is {1,2} a subgroup of (ℤ,+)?",
+              "answer": "No.",
+              "solution": "It is not closed under addition, since 1+2=3 is absent."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "section": "3.5",
+      "title": "Order of an Element and Cyclic Groups",
+      "summary": "The order of an element is the smallest positive power that yields identity. A cyclic group is generated by one element, whose repeated powers or multiples produce every group element.",
+      "videos": [
+        {
+          "id": 605,
+          "url": "https://www.youtube.com/watch?v=8A84sA1YuPw",
+          "title": "Cyclic Groups  (Abstract Algebra)",
+          "summary": "Book-based summary: generate a group by repeatedly applying one element, and determine its order by finding the first positive exponent that returns identity. The lesson defines cyclic groups and discusses generators.",
+          "questions": [
+            {
+              "prompt": "Find the order of 3 in (ℤ₁₂,+₁₂).",
+              "answer": "4.",
+              "solution": "The multiples are 3,6,9,0; the first positive k with 3k≡0 mod 12 is k=4."
+            },
+            {
+              "prompt": "How many elements are in the cyclic group generated by an element of order 6?",
+              "answer": "6.",
+              "solution": "Its distinct powers repeat at the first positive exponent 6, giving six elements."
+            },
+            {
+              "prompt": "What does it mean for a group to be cyclic?",
+              "answer": "One element generates the entire group.",
+              "solution": "Every group element is a power or integer multiple of that generator."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "section": "3.6",
+      "title": "Cosets and Lagrange’s Theorem",
+      "summary": "A coset translates a subgroup by a fixed group element. Cosets partition a finite group into equal-sized sets, so Lagrange’s theorem says the subgroup order divides the group order.",
+      "videos": [
+        {
+          "id": 606,
+          "url": "https://www.youtube.com/watch?v=qE21jKGrbFM",
+          "title": "Cosets and Lagranges Theorem",
+          "summary": "Book-based summary: form cosets by combining a fixed group element with every subgroup element, then use their equal sizes to divide the group. The lesson covers cosets and Lagrange’s theorem.",
+          "questions": [
+            {
+              "prompt": "If |G|=12 and H is a subgroup, which values can |H| have?",
+              "answer": "1, 2, 3, 4, 6, or 12.",
+              "solution": "Lagrange’s theorem requires the subgroup order to be a positive divisor of 12."
+            },
+            {
+              "prompt": "How many left cosets does a subgroup H of size 3 have in a group of size 12?",
+              "answer": "4.",
+              "solution": "The index is |G|/|H|=12/3=4."
+            },
+            {
+              "prompt": "Do distinct left cosets of H overlap?",
+              "answer": "No; they are disjoint.",
+              "solution": "Cosets either coincide or are disjoint, and together partition G."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "section": "3.7",
+      "title": "Permutation Groups",
+      "summary": "Permutations are bijections from a set to itself, and compose to form groups. The symmetric group Sₙ contains all n! permutations, with composition as its operation.",
+      "videos": [
+        {
+          "id": 607,
+          "url": "https://www.youtube.com/watch?v=YPNiTKAvizY",
+          "title": "Permutation Groups",
+          "summary": "Book-based summary: represent permutations as bijections, compose them in the stated order, and identify identity and inverse permutations. The lesson introduces permutation groups.",
+          "questions": [
+            {
+              "prompt": "How many elements are in S₃?",
+              "answer": "6.",
+              "solution": "There are 3!=3·2·1=6 permutations of three objects."
+            },
+            {
+              "prompt": "What is the identity permutation?",
+              "answer": "The permutation that leaves every element fixed.",
+              "solution": "Composing it with any permutation changes nothing."
+            },
+            {
+              "prompt": "Are permutations under composition generally commutative?",
+              "answer": "No.",
+              "solution": "The order of applying two rearrangements can change the resulting mapping."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "section": "3.8",
+      "title": "Homomorphisms and Isomorphisms of Groups",
+      "summary": "A group homomorphism preserves the operation and therefore maps identity and inverses consistently. A group isomorphism is a bijective homomorphism, identifying two groups with the same structure.",
+      "videos": [
+        {
+          "id": 608,
+          "url": "https://www.youtube.com/watch?v=4YNteXyGCX8",
+          "title": "Group Theory 1 - Isomorphisms Part 1",
+          "summary": "Book-based summary: verify operation preservation for a homomorphism and add bijectivity to obtain an isomorphism. The lecture series explicitly covers group homomorphisms and isomorphisms.",
+          "questions": [
+            {
+              "prompt": "What does φ(ab)=φ(a)φ(b) express?",
+              "answer": "φ preserves the group operation; it is a homomorphism.",
+              "solution": "The image of the product equals the product of the images for all a,b."
+            },
+            {
+              "prompt": "What extra property makes a group homomorphism an isomorphism?",
+              "answer": "Bijectivity.",
+              "solution": "A bijection preserving the operation matches all elements of the two group structures."
+            },
+            {
+              "prompt": "If φ is a group homomorphism, what is φ(e)?",
+              "answer": "The identity in the target group.",
+              "solution": "φ(e)=φ(e·e)=φ(e)·φ(e), so φ(e) must be idempotent in the target group, whose only idempotent is its identity."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "section": "4.1",
+      "title": "Standard Examples of Groups",
+      "summary": "Integers under addition, modular addition, nonzero residues under multiplication, and permutation groups illustrate different group operations. Check each example against closure, associativity, identity, and inverses.",
+      "videos": [
+        {
+          "id": 609,
+          "url": "https://www.youtube.com/watch?v=ewQL4U9Tfr4&t=400s",
+          "title": "Definition of Group and examples",
+          "summary": "Book-based summary: compare standard groups by their underlying set and operation, then identify their identity, inverses, and whether they are Abelian. The lesson gives group examples.",
+          "questions": [
+            {
+              "prompt": "Is (ℤ₇,+₇) a group?",
+              "answer": "Yes.",
+              "solution": "Modular addition is closed and associative, has identity 0, and each residue has an additive inverse."
+            },
+            {
+              "prompt": "What is the identity in (ℤ₅\\{0}, multiplication mod 5)?",
+              "answer": "1.",
+              "solution": "Multiplying any nonzero residue by 1 leaves it unchanged."
+            },
+            {
+              "prompt": "Is (ℤ,−) a group?",
+              "answer": "No.",
+              "solution": "Subtraction is not associative, and there is no two-sided identity for all integers."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "section": "4.2",
+      "title": "Theorems and Rules",
+      "summary": "Lagrange’s theorem restricts subgroup and element orders in finite groups. Inverse, cancellation, and homomorphism rules follow from the group axioms and simplify calculations and proofs.",
+      "videos": [
+        {
+          "id": 610,
+          "url": "https://www.youtube.com/watch?v=qE21jKGrbFM&t=400s",
+          "title": "Cosets and Lagranges Theorem",
+          "summary": "Book-based summary: apply divisibility of subgroup order and element order by the finite group order, and use the inverse and cancellation identities derived from the axioms. The lesson develops Lagrange’s theorem.",
+          "questions": [
+            {
+              "prompt": "If a finite group has order 10, can it have a subgroup of order 4?",
+              "answer": "No.",
+              "solution": "4 does not divide 10, so this contradicts Lagrange’s theorem."
+            },
+            {
+              "prompt": "If an element has order 6, what must the group order be divisible by?",
+              "answer": "6.",
+              "solution": "The element generates a cyclic subgroup of order 6, which must divide the finite group order."
+            },
+            {
+              "prompt": "In any group, simplify (ab)⁻¹.",
+              "answer": "b⁻¹a⁻¹.",
+              "solution": "Check by multiplying ab by b⁻¹a⁻¹ and using associativity and inverses."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "section": "4.3",
+      "title": "Counting Facts",
+      "summary": "A finite group of order n has n elements, its subgroups have divisor orders, and Sₙ has n! elements. Counting these structures uses factorials, divisibility, and element orders.",
+      "videos": [
+        {
+          "id": 611,
+          "url": "https://www.youtube.com/watch?v=YPNiTKAvizY&t=300s",
+          "title": "Permutation Groups",
+          "summary": "Book-based summary: use factorial counts for permutations and divisibility constraints from Lagrange’s theorem to check possible subgroup or element orders. The lesson connects permutation groups with their finite sizes.",
+          "questions": [
+            {
+              "prompt": "How many permutations are there of 4 distinct objects?",
+              "answer": "24.",
+              "solution": "There are 4!=4·3·2·1=24 bijections."
+            },
+            {
+              "prompt": "Can a group of order 15 have a subgroup of order 6?",
+              "answer": "No.",
+              "solution": "6 is not a divisor of 15."
+            },
+            {
+              "prompt": "If |G|=8, what are the possible orders of an element in G?",
+              "answer": "1, 2, 4, or 8.",
+              "solution": "Each element order divides |G| by Lagrange’s theorem."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

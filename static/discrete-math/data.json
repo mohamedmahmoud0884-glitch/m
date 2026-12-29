@@ -1,0 +1,2394 @@
+[
+  {
+    "title": "Chapter 1: Sets",
+    "summary": "Study how sets are represented, compared, combined, counted, and used to organize discrete mathematical objects. This chapter follows the book’s order from membership and notation through set laws and counting rules.",
+    "topics": [
+      {
+        "section": "3.1",
+        "title": "Sets, Elements, and Membership",
+        "summary": "A set is a well-defined collection of distinct objects. Membership is written x ∈ A, and non-membership x ∉ A. The book uses this language to describe and compare collections.",
+        "videos": [
+          {
+            "id": 101,
+            "url": "https://www.youtube.com/watch?v=3nH-YS8Es_U",
+            "title": "Set Operations, Identities, and Properties | Set Theory | Discrete Math",
+            "summary": "Book-based summary: define a set by its elements, distinguish membership from subset notation, and identify the universe used in a discussion. The video description says it also introduces these set basics before operations.",
+            "done": false,
+            "questions": [
+              {
+                "prompt": "If A={1,2,3}, is 2 an element of A?",
+                "answer": "Yes: 2 ∈ A.",
+                "solution": "Compare 2 with the listed members 1, 2, and 3. It appears in the set, so it is a member."
+              },
+              {
+                "prompt": "If A={1,2,3}, is {2} an element of A?",
+                "answer": "No: {2} ∉ A.",
+                "solution": "The elements of A are numbers. {2} is a set containing 2, which is a different object from the number 2."
+              },
+              {
+                "prompt": "What does x ∉ A state?",
+                "answer": "x is not an element of A.",
+                "solution": "The membership symbol ∈ means “is an element of”; adding the slash negates membership."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "section": "3.2",
+        "title": "Roster Notation and Set-Builder Notation",
+        "summary": "Roster notation lists the elements, while set-builder notation specifies the condition that members satisfy. Use the form {x ∈ S | condition} to state both the source set and the rule.",
+        "videos": [
+          {
+            "id": 102,
+            "url": "https://www.youtube.com/watch?v=n4Kn6Bm41ak",
+            "title": "How to Use Set Builder Notation | Discrete Math",
+            "summary": "Book-based summary: set-builder notation describes membership through a rule and can express sets whose elements are cumbersome to list. The linked lesson focuses on reading and writing this notation.",
+            "done": false,
+            "questions": [
+              {
+                "prompt": "Write the positive odd integers less than 10 in roster notation.",
+                "answer": "{1,3,5,7,9}.",
+                "solution": "List the positive integers below 10 that are odd: 1, 3, 5, 7, and 9. Check that each meets both conditions."
+              },
+              {
+                "prompt": "Write {2,4,6,8} in set-builder notation.",
+                "answer": "{x ∈ ℤ | x is even and 2 ≤ x ≤ 8}.",
+                "solution": "Use the integers as the source set and state the evenness and bound conditions. Listing the qualifying values returns 2, 4, 6, and 8."
+              },
+              {
+                "prompt": "What information does a set-builder condition provide?",
+                "answer": "The property an object must satisfy to be a member.",
+                "solution": "Read the condition after the vertical bar; values satisfying it belong to the described set."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "section": "3.3",
+        "title": "Empty, Universal, Finite, and Infinite Sets",
+        "summary": "The empty set has no elements. A finite set has a fixed count of elements; an infinite set does not. The universal set contains the objects under consideration and depends on the context.",
+        "videos": [
+          {
+            "id": 103,
+            "url": "https://www.youtube.com/watch?v=y9jsodWD5fc",
+            "title": "Empty, Finite, and Infinite sets | Sets | Grade 11 | Math | Khan Academy",
+            "summary": "Book-based summary: classify a set by whether it has no elements, a finite number, or infinitely many. The video title and description match the empty, finite, and infinite cases in this section.",
+            "done": false,
+            "questions": [
+              {
+                "prompt": "How many elements does the empty set contain?",
+                "answer": "Zero.",
+                "solution": "The empty set is defined as having no elements, so its cardinality is 0."
+              },
+              {
+                "prompt": "Is the set of even integers finite or infinite?",
+                "answer": "Infinite.",
+                "solution": "There is no last even integer; for any even integer, adding 2 produces another even integer."
+              },
+              {
+                "prompt": "What determines the universal set in a problem?",
+                "answer": "The objects being considered in that context.",
+                "solution": "A universal set is the chosen collection containing all relevant objects for the current discussion; it is not fixed for every problem."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "section": "3.4",
+        "title": "Cardinality",
+        "summary": "The cardinality |A| is the number of distinct elements in a finite set A. Repeated listings do not create additional members, and |∅|=0.",
+        "videos": [
+          {
+            "id": 104,
+            "url": "https://www.youtube.com/watch?v=SY0ixs-_IGc",
+            "title": "What is the Cardinality of a Set? | Set Theory, Empty Set",
+            "summary": "Book-based summary: cardinality counts distinct members, including the special case |∅|=0. The linked lesson works through the cardinality notation and examples.",
+            "done": false,
+            "questions": [
+              {
+                "prompt": "Find |{a,b,c}|.",
+                "answer": "3.",
+                "solution": "Count the distinct elements a, b, and c. There are three."
+              },
+              {
+                "prompt": "Find |{1,1,2,3}|.",
+                "answer": "3.",
+                "solution": "A set contains each element only once. Its distinct members are 1, 2, and 3."
+              },
+              {
+                "prompt": "Find |∅|.",
+                "answer": "0.",
+                "solution": "The empty set contains no elements, so its cardinality is zero."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "section": "3.5",
+        "title": "Subsets, Proper Subsets, and Set Equality",
+        "summary": "A ⊆ B means every element of A is also in B. A is a proper subset when A ⊆ B and A ≠ B. Two sets are equal exactly when they contain the same elements.",
+        "videos": [
+          {
+            "id": 105,
+            "url": "https://www.youtube.com/watch?v=FySFFWUU0OQ",
+            "title": "Set Relationships (2.1.2)",
+            "summary": "Book-based summary: compare sets through containment, proper containment, and equality. The linked lesson is explicitly about set relationships and includes subset and proper-subset examples.",
+            "done": false,
+            "questions": [
+              {
+                "prompt": "Is {1,2} a subset of {1,2,3}?",
+                "answer": "Yes: {1,2} ⊆ {1,2,3}.",
+                "solution": "Check each member of the first set: both 1 and 2 occur in the second set."
+              },
+              {
+                "prompt": "Is {1,2} a proper subset of {1,2}?",
+                "answer": "No.",
+                "solution": "The sets are equal. A proper subset must be contained in the other set and must not equal it."
+              },
+              {
+                "prompt": "When are two sets equal?",
+                "answer": "When they contain exactly the same elements.",
+                "solution": "Show containment in both directions: A ⊆ B and B ⊆ A. Element order does not matter."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "section": "3.6",
+        "title": "Power Sets",
+        "summary": "The power set P(A) is the set of every subset of A, including ∅ and A. If A is finite and |A|=n, then |P(A)|=2ⁿ.",
+        "videos": [
+          {
+            "id": 106,
+            "url": "https://www.youtube.com/watch?v=0XNSBoqG-1s",
+            "title": "What is a Power Set? | Set Theory, Subsets, Cardinality",
+            "summary": "Book-based summary: a power set collects all subsets, and a finite n-element set has 2ⁿ subsets. The video description directly covers both ideas with an example.",
+            "done": false,
+            "questions": [
+              {
+                "prompt": "List P({a,b}).",
+                "answer": "{∅,{a},{b},{a,b}}.",
+                "solution": "The subsets are the empty set, each one-element set, and the whole set. There are four in total."
+              },
+              {
+                "prompt": "If |A|=4, find |P(A)|.",
+                "answer": "16.",
+                "solution": "A set with n elements has 2ⁿ subsets. Substitute n=4: 2⁴=16."
+              },
+              {
+                "prompt": "Is A itself an element of P(A)?",
+                "answer": "Yes.",
+                "solution": "A is a subset of itself, and P(A) contains every subset of A."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "section": "3.7",
+        "title": "Union, Intersection, Difference, Complement, and Disjoint Sets",
+        "summary": "Union collects elements in either set, intersection collects those in both, difference keeps elements in the first but not the second, and complement is relative to a universal set. Sets are disjoint when their intersection is empty.",
+        "videos": [
+          {
+            "id": 107,
+            "url": "https://www.youtube.com/watch?v=4TlCToZZ5gA",
+            "title": "SET OPERATIONS - DISCRETE MATHEMATICS",
+            "summary": "Book-based summary: compute union, intersection, difference, and complement by checking membership in the relevant sets. The lesson covers these basic set operations.",
+            "done": false,
+            "questions": [
+              {
+                "prompt": "For A={1,2,3} and B={3,4}, find A∪B.",
+                "answer": "{1,2,3,4}.",
+                "solution": "Combine all members of A and B, listing the shared element 3 only once."
+              },
+              {
+                "prompt": "For the same A and B, find A∩B.",
+                "answer": "{3}.",
+                "solution": "The only element appearing in both sets is 3."
+              },
+              {
+                "prompt": "For the same A and B, find A−B.",
+                "answer": "{1,2}.",
+                "solution": "Keep elements of A that are not in B. Element 3 is removed because it belongs to B."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "section": "3.8",
+        "title": "Cartesian Product",
+        "summary": "A × B contains all ordered pairs (a,b) with a ∈ A and b ∈ B. Order matters, so in general A × B and B × A are different.",
+        "videos": [
+          {
+            "id": 108,
+            "url": "https://www.youtube.com/watch?v=woPMZkMyVVI",
+            "title": "Cartesian product (Set operations) | Relations and Functions | Grade 11 | Math | Khan Academy",
+            "summary": "Book-based summary: form every ordered pair by taking its first entry from A and second entry from B. The linked Khan Academy example specifically works with Cartesian products.",
+            "done": false,
+            "questions": [
+              {
+                "prompt": "Find {1,2} × {a}.",
+                "answer": "{(1,a),(2,a)}.",
+                "solution": "Pair each member of the first set with the only member a of the second set."
+              },
+              {
+                "prompt": "If |A|=2 and |B|=3, find |A×B|.",
+                "answer": "6.",
+                "solution": "There is one ordered pair for each choice of an A-member and a B-member, giving 2·3=6 pairs."
+              },
+              {
+                "prompt": "Are (a,1) and (1,a) the same ordered pair?",
+                "answer": "No.",
+                "solution": "Ordered pairs are equal only when both corresponding positions match. Their first entries differ."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "section": "3.9",
+        "title": "Venn Diagrams",
+        "summary": "Venn diagrams represent sets as regions inside a universal-set rectangle. Overlap shows shared members and helps visualize unions, intersections, complements, and counting relationships.",
+        "videos": [
+          {
+            "id": 109,
+            "url": "https://www.youtube.com/watch?v=yhTBE8L3pro",
+            "title": "Venn diagrams and the Principle of Inclusion-Exclusion",
+            "summary": "Book-based summary: represent set membership by regions and avoid counting the overlap twice when combining sets. The lesson uses Venn diagrams to explain inclusion–exclusion.",
+            "done": false,
+            "questions": [
+              {
+                "prompt": "In a two-set Venn diagram, what does the overlapping region represent?",
+                "answer": "A∩B, the elements in both A and B.",
+                "solution": "The overlap lies inside both circles, so its members belong to both sets."
+              },
+              {
+                "prompt": "If |A|=8, |B|=6, and |A∩B|=2, find |A∪B|.",
+                "answer": "12.",
+                "solution": "Use |A∪B|=|A|+|B|−|A∩B|=8+6−2=12. Subtract the overlap because it was counted twice."
+              },
+              {
+                "prompt": "Where is A′ shown in a Venn diagram?",
+                "answer": "Inside the universal-set rectangle but outside A.",
+                "solution": "The complement consists of all elements of the universal set that are not in A."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "section": "4.1",
+        "title": "Laws of Sets",
+        "summary": "Set operations obey identity, domination, idempotent, complement, commutative, associative, distributive, and absorption laws. These identities simplify expressions and support proofs.",
+        "videos": [
+          {
+            "id": 110,
+            "url": "https://www.youtube.com/watch?v=D6wYohXuisc",
+            "title": "6. Laws of Algebra of Sets: Idempotent, Identity, Commutative, Associative and Distributive.",
+            "summary": "Book-based summary: use standard set identities to rewrite and simplify unions and intersections. The lesson title and description match the set-law properties in this section.",
+            "done": false,
+            "questions": [
+              {
+                "prompt": "State the commutative law for union.",
+                "answer": "A∪B=B∪A.",
+                "solution": "Changing the order of the sets does not change which elements belong to the union."
+              },
+              {
+                "prompt": "Simplify A∩A.",
+                "answer": "A.",
+                "solution": "The idempotent law states that intersecting a set with itself returns the same set."
+              },
+              {
+                "prompt": "Complete the distributive law: A∩(B∪C)=?",
+                "answer": "(A∩B)∪(A∩C).",
+                "solution": "Intersection distributes over union, just as multiplication distributes over addition in algebra."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "section": "4.2",
+        "title": "De Morgan’s Laws",
+        "summary": "Taking the complement of a union gives the intersection of the complements; taking the complement of an intersection gives the union of the complements: (A∪B)′=A′∩B′ and (A∩B)′=A′∪B′.",
+        "videos": [
+          {
+            "id": 111,
+            "url": "https://www.youtube.com/watch?v=ReV1lwBw_lc",
+            "title": "Set Identities (2.2.2)",
+            "summary": "Book-based summary: De Morgan’s laws exchange union and intersection when taking a complement. The linked set-identities lesson explicitly includes De Morgan’s laws among the set identities.",
+            "done": false,
+            "questions": [
+              {
+                "prompt": "Rewrite (A∪B)′ using De Morgan’s law.",
+                "answer": "A′∩B′.",
+                "solution": "Complementing a union changes the operation to intersection and complements each set."
+              },
+              {
+                "prompt": "Rewrite (A∩B)′ using De Morgan’s law.",
+                "answer": "A′∪B′.",
+                "solution": "Complementing an intersection changes the operation to union and complements each set."
+              },
+              {
+                "prompt": "If x is not in A∪B, what can you conclude?",
+                "answer": "x∉A and x∉B.",
+                "solution": "Not belonging to the union means x is in neither set. Equivalently, x belongs to both complements."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "section": "4.3",
+        "title": "Counting Rules",
+        "summary": "For finite sets, count a union by adding the set sizes and subtracting shared elements. For two sets, |A∪B|=|A|+|B|−|A∩B|; Venn regions help organize the count.",
+        "videos": [
+          {
+            "id": 112,
+            "url": "https://www.youtube.com/watch?v=yopPwGxM5lc",
+            "title": "Venn Diagram Concept | Principle of Inclusion & Exclusion | Discrete Mathematics English by GP Sir",
+            "summary": "Book-based summary: count a union by adding the sizes of the sets and correcting for overlap. This lesson presents Venn-diagram counting and inclusion–exclusion; it offers English audio.",
+            "done": false,
+            "questions": [
+              {
+                "prompt": "If |A|=10, |B|=7, and |A∩B|=3, find |A∪B|.",
+                "answer": "14.",
+                "solution": "Apply the two-set rule: 10+7−3=14."
+              },
+              {
+                "prompt": "Why subtract |A∩B| when counting |A∪B|?",
+                "answer": "The shared elements were counted once in |A| and again in |B|.",
+                "solution": "Adding |A| and |B| counts each overlap element twice. Subtracting the intersection leaves one count."
+              },
+              {
+                "prompt": "If two sets are disjoint, what is |A∪B|?",
+                "answer": "|A|+|B|.",
+                "solution": "Disjoint sets have an empty intersection, whose cardinality is 0; the overlap correction is therefore zero."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "section": "4.4",
+        "title": "Subset Rules",
+        "summary": "Subset rules include A⊆A, ∅⊆A, and transitivity: if A⊆B and B⊆C, then A⊆C. Equality can be proved by showing containment in both directions.",
+        "videos": [
+          {
+            "id": 113,
+            "url": "https://www.youtube.com/watch?v=4e58-bVRsUM",
+            "title": "Inclusion and Equality",
+            "summary": "Book-based summary: reason about containment one element at a time; transitivity and two-way inclusion establish subset and equality results. The linked lesson focuses on inclusion properties and equality.",
+            "done": false,
+            "questions": [
+              {
+                "prompt": "If A⊆B and B⊆C, what follows?",
+                "answer": "A⊆C.",
+                "solution": "Every element of A is in B, and every element of B is in C. Therefore every element of A is in C."
+              },
+              {
+                "prompt": "Is ∅ a subset of every set A?",
+                "answer": "Yes: ∅⊆A.",
+                "solution": "There is no element of ∅ that could fail to belong to A, so the subset condition holds."
+              },
+              {
+                "prompt": "How can you prove A=B using subsets?",
+                "answer": "Prove A⊆B and B⊆A.",
+                "solution": "Show an arbitrary element of A belongs to B, then show an arbitrary element of B belongs to A."
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "title": "Chapter 2: Sequences, Algorithms, and Pseudocode",
+    "summary": "Follow the book from ordered numeric sequences and summation through algorithm design, pseudocode, conditions, loops, and small procedures. The chapter connects mathematical patterns to precise computational steps.",
+    "topics": [
+      {
+        "section": "3.1",
+        "title": "Sequences",
+        "summary": "A sequence is an ordered list whose positions are indexed. Order and repeated terms matter, unlike in a set; finite and infinite sequences can be described by explicit rules.",
+        "videos": [
+          {
+            "id": 201,
+            "url": "https://www.youtube.com/watch?v=m15RlT47lNg",
+            "title": "Introduction to Sequences in Discrete Math",
+            "summary": "Book-based summary: define a sequence by its ordered terms and index, distinguish finite from infinite sequences, and use a rule to find a requested term. The lesson introduces sequences and arithmetic and geometric patterns.",
+            "done": false,
+            "questions": [
+              {
+                "prompt": "For aₙ=2n+1, find a₄.",
+                "answer": "9.",
+                "solution": "Substitute n=4: a₄=2(4)+1=9."
+              },
+              {
+                "prompt": "Is (2,2,5) the same sequence as (2,5,2)?",
+                "answer": "No.",
+                "solution": "A sequence is ordered; the terms at positions 2 and 3 differ."
+              },
+              {
+                "prompt": "Give the next term: 4, 7, 10, 13, …",
+                "answer": "16.",
+                "solution": "Each term increases by 3, so 13+3=16."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "section": "3.2",
+        "title": "Arithmetic Sequences",
+        "summary": "An arithmetic sequence has a constant difference d between consecutive terms. Its nth term is aₙ=a₁+(n−1)d, so the starting value and step determine the sequence.",
+        "videos": [
+          {
+            "id": 202,
+            "url": "https://www.youtube.com/watch?v=x2Ul4NtyoHw",
+            "title": "Introduction to Sequences (2.4.1)",
+            "summary": "Book-based summary: find the common difference, use the first term and index to calculate a term, and check the formula by generating early terms. The lesson covers arithmetic sequences within discrete mathematics.",
+            "done": false,
+            "questions": [
+              {
+                "prompt": "Find a₁₂ for an arithmetic sequence with a₁=5 and d=3.",
+                "answer": "38.",
+                "solution": "a₁₂=5+(12−1)3=5+33=38."
+              },
+              {
+                "prompt": "What is d for 20, 17, 14, 11, …?",
+                "answer": "−3.",
+                "solution": "Subtract consecutive terms: 17−20=−3, and the same difference continues."
+              },
+              {
+                "prompt": "Write an explicit formula for 8, 13, 18, 23, …",
+                "answer": "aₙ=8+5(n−1), equivalently 5n+3.",
+                "solution": "The first term is 8 and the common difference is 5; substitute them into aₙ=a₁+(n−1)d."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "section": "3.3",
+        "title": "Geometric Sequences",
+        "summary": "A geometric sequence multiplies each term by a constant ratio r. The explicit rule aₙ=a₁rⁿ⁻¹ supports direct calculation and distinguishes multiplicative growth from constant-difference growth.",
+        "videos": [
+          {
+            "id": 203,
+            "url": "https://www.youtube.com/watch?v=8a1a5A3CfdQ",
+            "title": "Explicit & recursive formulas for geometric sequences | High School Math | Khan Academy",
+            "summary": "Book-based summary: identify the common ratio and use it to form explicit or recursive rules. The linked Khan Academy lesson demonstrates both forms for geometric sequences.",
+            "done": false,
+            "questions": [
+              {
+                "prompt": "Find a₆ when a₁=3 and r=2.",
+                "answer": "96.",
+                "solution": "a₆=3·2⁵=3·32=96."
+              },
+              {
+                "prompt": "Find the common ratio of 81, 27, 9, 3, …",
+                "answer": "1/3.",
+                "solution": "Divide a term by the preceding term: 27/81=1/3."
+              },
+              {
+                "prompt": "Is 4, 8, 12, 16, … geometric with a fixed ratio?",
+                "answer": "No; it is arithmetic.",
+                "solution": "The differences are all 4, while consecutive ratios are not constant."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "section": "3.4",
+        "title": "Recursive Sequences and Explicit Formulas",
+        "summary": "A recursive definition gives initial term(s) and a rule for obtaining later terms. An explicit formula calculates a term directly from its index; each representation is useful for a different task.",
+        "videos": [
+          {
+            "id": 204,
+            "url": "https://www.youtube.com/watch?v=QaAQ-bKCUME",
+            "title": "Recurrence Relations (2.4.2)",
+            "summary": "Book-based summary: start from the supplied initial values and apply the recurrence carefully; compare this step-by-step process with a closed formula when available. The lesson explains recurrence relations and iteration.",
+            "done": false,
+            "questions": [
+              {
+                "prompt": "Given a₁=2 and aₙ=3aₙ₋₁−1, find a₃.",
+                "answer": "14.",
+                "solution": "a₂=3(2)−1=5; then a₃=3(5)−1=14."
+              },
+              {
+                "prompt": "What two ingredients are needed to define a sequence recursively?",
+                "answer": "Initial value(s) and a recurrence rule.",
+                "solution": "The initial values start the process, and the rule determines each later term from earlier terms."
+              },
+              {
+                "prompt": "For F₁=F₂=1 and Fₙ=Fₙ₋₁+Fₙ₋₂, find F₅.",
+                "answer": "5.",
+                "solution": "The sequence begins 1,1,2,3,5, so F₅=5."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "section": "3.5",
+        "title": "Summation Notation",
+        "summary": "Sigma notation compactly represents a sum over indexed terms. The lower and upper limits specify which indices are included, and the expression after sigma is evaluated for each one.",
+        "videos": [
+          {
+            "id": 205,
+            "url": "https://youtu.be/w9zIex42wnY",
+            "title": "Summations and Sigma Notation (2.4.3)",
+            "summary": "Book-based summary: expand the sigma expression by substituting every integer index from the lower limit through the upper limit, then add the resulting terms. The video covers writing sequence sums in sigma notation and evaluating them.",
+            "done": false,
+            "questions": [
+              {
+                "prompt": "Evaluate Σ(k=1 to 4) k².",
+                "answer": "30.",
+                "solution": "Substitute k=1,2,3,4: 1²+2²+3²+4²=1+4+9+16=30."
+              },
+              {
+                "prompt": "How many terms are in Σ(k=3 to 8) aₖ?",
+                "answer": "6.",
+                "solution": "Count inclusively: 8−3+1=6 indices."
+              },
+              {
+                "prompt": "Evaluate Σ(k=1 to 5) (2k+1).",
+                "answer": "35.",
+                "solution": "The terms are 3,5,7,9,11; their sum is 35."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "section": "3.6",
+        "title": "What Is an Algorithm?",
+        "summary": "An algorithm is a finite, unambiguous sequence of effective instructions that maps valid input to the intended output. The book emphasizes input, output, definiteness, finiteness, effectiveness, and correctness.",
+        "videos": [
+          {
+            "id": 206,
+            "url": "https://www.youtube.com/watch?v=oAEjrhiOK_o",
+            "title": "What is an Algorithm - Algorithms in Discrete Mathematics & Java, C++, Using Flowchart & Pseudocode",
+            "summary": "Book-based summary: an algorithm describes exact steps from input to output and must terminate with a correct result. The video introduces algorithms and their representation with flowcharts and pseudocode.",
+            "done": false,
+            "questions": [
+              {
+                "prompt": "Which algorithm property requires that execution eventually stops?",
+                "answer": "Finiteness.",
+                "solution": "Finiteness means the procedure completes after a finite number of steps."
+              },
+              {
+                "prompt": "An algorithm returns the wrong maximum for one valid list. Which property fails?",
+                "answer": "Correctness.",
+                "solution": "Correctness requires the intended output for every valid input."
+              },
+              {
+                "prompt": "Why is “repeat forever” not a valid terminating algorithm?",
+                "answer": "It violates finiteness.",
+                "solution": "The steps do not end after a finite number of operations."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "section": "3.7",
+        "title": "Pseudocode: Variables, Assignment, Input, and Output",
+        "summary": "Pseudocode records algorithm logic in a language-independent, structured form. Variables store values, assignment updates them, and INPUT and OUTPUT make the data flow explicit.",
+        "videos": [
+          {
+            "id": 207,
+            "url": "https://www.youtube.com/watch?v=lhELGQAV4gg&t=700s",
+            "title": "Flow of Program - Flowcharts & Pseudocode",
+            "summary": "Book-based summary: read an assignment arrow as storing a newly computed value, then trace updates in order. Input, processing, and output blocks make a procedure’s data flow explicit; the linked lesson explains flowcharts and pseudocode.",
+            "done": false,
+            "questions": [
+              {
+                "prompt": "Trace x←4; y←x+3; x←y×2. What are the final values?",
+                "answer": "x=14 and y=7.",
+                "solution": "After the first line x=4; then y=7; finally x is overwritten with 7×2=14."
+              },
+              {
+                "prompt": "What does x←x+1 mean in pseudocode?",
+                "answer": "Increase the current value of x by 1 and store it back.",
+                "solution": "Evaluate the right side using the old x, then assign the result to x."
+              },
+              {
+                "prompt": "What does OUTPUT total do?",
+                "answer": "Displays or returns the value stored in total as output.",
+                "solution": "OUTPUT sends the computed value out of the algorithm rather than changing the variable."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "section": "3.8",
+        "title": "Conditions: IF, IF–ELSE, and Nested Conditions",
+        "summary": "A condition chooses which instructions run. IF can skip a block, IF–ELSE selects one of two paths, and nested conditions place a decision inside another branch.",
+        "videos": [
+          {
+            "id": 208,
+            "url": "https://www.youtube.com/watch?v=lhELGQAV4gg&t=80s",
+            "title": "Flow of Program - Flowcharts & Pseudocode",
+            "summary": "Book-based summary: a decision tests a Boolean condition and follows the matching branch; nested tests must be ordered so earlier cases do not capture later ones. The lesson illustrates conditions in flowcharts and pseudocode.",
+            "done": false,
+            "questions": [
+              {
+                "prompt": "If n=9, what does IF n MOD 2=0 THEN output?",
+                "answer": "The ELSE branch outputs “odd”.",
+                "solution": "9 MOD 2=1, so the equality to zero is false and execution takes ELSE."
+              },
+              {
+                "prompt": "A grade rule checks score≥80 before score≥90. What can go wrong for score 95?",
+                "answer": "It may be assigned the lower grade first.",
+                "solution": "The broad condition score≥80 is already true, so the more specific ≥90 branch is never reached."
+              },
+              {
+                "prompt": "What is the purpose of ELSE?",
+                "answer": "It provides the alternate branch when the IF condition is false.",
+                "solution": "Only one of the true and false paths is selected based on the condition."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "section": "3.9",
+        "title": "FOR Loops",
+        "summary": "A FOR loop repeats a known number of times across a specified index range. When both endpoints are included, the body runs end−start+1 times.",
+        "videos": [
+          {
+            "id": 209,
+            "url": "https://www.youtube.com/watch?v=eSYeHlwDCNA",
+            "title": "Computer Science Basics: Sequences, Selections, and Loops",
+            "summary": "Book-based summary: use a FOR loop when the iteration range or count is known, and check whether the endpoint is included to avoid off-by-one errors. The video introduces selection and loop structures.",
+            "done": false,
+            "questions": [
+              {
+                "prompt": "How many times does FOR i←3 TO 9 run when both endpoints are included?",
+                "answer": "7 times.",
+                "solution": "Count the integers 3,4,5,6,7,8,9, or compute 9−3+1=7."
+              },
+              {
+                "prompt": "What values does FOR i←2 TO 5 take?",
+                "answer": "2, 3, 4, and 5.",
+                "solution": "The loop visits each integer in the inclusive range from 2 through 5."
+              },
+              {
+                "prompt": "A loop must process n items indexed 1 through n. What is the proper inclusive upper bound?",
+                "answer": "n.",
+                "solution": "Using n−1 would omit the final item; including n gives exactly n iterations."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "section": "3.10",
+        "title": "WHILE Loops",
+        "summary": "A WHILE loop checks a condition before each pass and repeats while it remains true. Its body must update relevant state so the condition can eventually become false.",
+        "videos": [
+          {
+            "id": 210,
+            "url": "https://www.youtube.com/watch?v=lhELGQAV4gg&t=500s",
+            "title": "Flow of Program - Flowcharts & Pseudocode",
+            "summary": "Book-based summary: a WHILE loop may execute zero times if its condition starts false, and it must make progress toward termination. The linked lesson covers loop logic in flowcharts and pseudocode.",
+            "done": false,
+            "questions": [
+              {
+                "prompt": "If a WHILE condition is false before the first check, how many times does the body run?",
+                "answer": "Zero times.",
+                "solution": "WHILE tests its condition before entering the body."
+              },
+              {
+                "prompt": "Starting with n=40, repeatedly set n←n DIV 2 while n>1. How many passes occur?",
+                "answer": "5 passes.",
+                "solution": "The values after each pass are 20,10,5,2,1; then n>1 is false."
+              },
+              {
+                "prompt": "What causes an infinite WHILE loop when its condition stays true?",
+                "answer": "The loop body never changes state in a way that makes the condition false.",
+                "solution": "Without a terminating state change, the precondition remains true on every check."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "section": "3.11",
+        "title": "Counters and Accumulators",
+        "summary": "A counter tracks how many events occur, often by adding one. An accumulator builds a running total or product; initialize it before the loop and update it only at the intended points.",
+        "videos": [
+          {
+            "id": 211,
+            "url": "https://www.youtube.com/watch?v=eSYeHlwDCNA&t=900s",
+            "title": "Computer Science Basics: Sequences, Selections, and Loops",
+            "summary": "Book-based summary: initialize counters and totals before iteration, update them under the correct condition, and trace their values after each pass. The video provides loop and algorithm examples that use this pattern.",
+            "done": false,
+            "questions": [
+              {
+                "prompt": "For L=[4,−2,7,0,5], count positive values and sum them. What are the results?",
+                "answer": "Count=3 and total=16.",
+                "solution": "Positive values are 4,7,5. There are three, and 4+7+5=16."
+              },
+              {
+                "prompt": "What is the usual initial value for a sum accumulator?",
+                "answer": "0.",
+                "solution": "Adding values to zero preserves the sum of the items seen so far."
+              },
+              {
+                "prompt": "Why should total←0 be outside the loop?",
+                "answer": "Otherwise it resets on each pass and loses the running total.",
+                "solution": "Initialize once before iteration, then update the same stored total during each pass."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "section": "3.12",
+        "title": "Functions and Procedures",
+        "summary": "A function or procedure packages named steps and may accept parameters. A function can return a result; a procedure may perform an action without returning a value.",
+        "videos": [
+          {
+            "id": 212,
+            "url": "https://www.youtube.com/watch?v=nLRL_NcnK-4",
+            "title": "Harvard CS50’s Introduction to Programming with Python – Full University Course",
+            "summary": "Book-based summary: define a named block, pass inputs through parameters, call it with arguments, and use a returned value when needed. The linked CS50 lesson covers functions, parameters, and return values.",
+            "done": false,
+            "questions": [
+              {
+                "prompt": "A function receives x and returns x². What is its result for x=5?",
+                "answer": "25.",
+                "solution": "Substitute 5 into the function rule: 5²=25."
+              },
+              {
+                "prompt": "What is a parameter?",
+                "answer": "A named input used by a function or procedure.",
+                "solution": "The caller supplies an argument, which is available inside the named block through its parameter."
+              },
+              {
+                "prompt": "What does RETURN 12 do in a function?",
+                "answer": "Sends the value 12 back to the caller.",
+                "solution": "The caller can use the returned result in a later expression or assignment."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "section": "4.1",
+        "title": "Sequence and Summation Formulas",
+        "summary": "Arithmetic and geometric nth-term rules provide direct access to terms, while finite-sum formulas compute totals efficiently. Sigma notation also expresses these totals compactly.",
+        "videos": [
+          {
+            "id": 213,
+            "url": "https://www.youtube.com/watch?v=lj_X9JVSF8k",
+            "title": "Arithmetic Sequences: A Formula for the ' n - th ' Term",
+            "summary": "Book-based summary: use the arithmetic rule aₙ=a₁+(n−1)d and the appropriate finite-sum identity after identifying the first term, last term, and number of terms. The linked lesson focuses on the nth-term formula.",
+            "done": false,
+            "questions": [
+              {
+                "prompt": "Find the 10th term of 3,7,11,…",
+                "answer": "39.",
+                "solution": "Here a₁=3 and d=4, so a₁₀=3+9·4=39."
+              },
+              {
+                "prompt": "Find the sum of the first 10 positive integers.",
+                "answer": "55.",
+                "solution": "Use n(n+1)/2: 10·11/2=55."
+              },
+              {
+                "prompt": "What is the sum of the first n terms of an arithmetic sequence?",
+                "answer": "Sₙ=n(a₁+aₙ)/2.",
+                "solution": "Pairing the first and last terms gives equal endpoint sums; there are n terms, so halve n times their endpoint sum."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "section": "4.2",
+        "title": "Pseudocode Constructs",
+        "summary": "The chapter’s pseudocode rules standardize assignment, comparison, arithmetic, input/output, conditions, iteration, and named procedures so an algorithm can be traced consistently.",
+        "videos": [
+          {
+            "id": 214,
+            "url": "https://www.youtube.com/watch?v=lhELGQAV4gg&t=1200s",
+            "title": "Flow of Program - Flowcharts & Pseudocode",
+            "summary": "Book-based summary: identify each construct by its job—assignment stores a value, a condition selects a path, a loop repeats steps, and input/output exchanges data. The video demonstrates pseudocode constructs alongside flowcharts.",
+            "done": false,
+            "questions": [
+              {
+                "prompt": "Which construct stores a computed value in a variable?",
+                "answer": "Assignment.",
+                "solution": "An assignment evaluates its right-hand expression and stores the result under the variable on the left."
+              },
+              {
+                "prompt": "Which pseudocode construct chooses between two paths?",
+                "answer": "IF–ELSE.",
+                "solution": "The condition is tested; the true branch or the alternate branch executes."
+              },
+              {
+                "prompt": "What does MOD return?",
+                "answer": "The remainder after integer division.",
+                "solution": "For example, 17 MOD 5=2 because 17=3·5+2."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "section": "4.3",
+        "title": "Choosing the Right Loop",
+        "summary": "Choose FOR when the iteration count or index range is known in advance; choose WHILE when repetition depends on a condition and the number of passes is not known beforehand.",
+        "videos": [
+          {
+            "id": 215,
+            "url": "https://www.youtube.com/watch?v=eSYeHlwDCNA&t=1200s",
+            "title": "Computer Science Basics: Sequences, Selections, and Loops",
+            "summary": "Book-based summary: compare fixed-range repetition with condition-controlled repetition, then verify the loop’s stopping condition and endpoint behavior. The linked lesson introduces loop selection and control flow.",
+            "done": false,
+            "questions": [
+              {
+                "prompt": "Which loop is a natural choice for processing exactly 20 indexed items?",
+                "answer": "FOR.",
+                "solution": "The number of iterations is known, so a bounded FOR loop expresses it directly."
+              },
+              {
+                "prompt": "Which loop fits “keep reading until the user enters quit”?",
+                "answer": "WHILE.",
+                "solution": "The stopping point depends on input and is not known before the loop begins."
+              },
+              {
+                "prompt": "What should be checked when selecting a loop?",
+                "answer": "Whether the iteration count is known, how the condition changes, and whether the endpoint is included.",
+                "solution": "These checks determine the loop form and prevent infinite loops and off-by-one errors."
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "title": "Chapter 3: Mathematical Induction and Recursion",
+    "summary": "Build induction proofs from a base case and inductive step, then connect recursive definitions and algorithms to computation trees, searching, and sorting.",
+    "topics": [
+      {
+        "section": "3.1",
+        "title": "Mathematical Induction",
+        "summary": "To prove P(n) for all integers from a starting value, verify the base case and prove P(k) implies P(k+1). This is the domino-style logic that extends one case to every later case.",
+        "videos": [
+          {
+            "id": 301,
+            "url": "https://www.youtube.com/watch?v=D6n13492oSU&t=0s",
+            "title": "Mathematical Induction, Strong Induction & Recursion — Discrete Mathematics | 5",
+            "summary": "Book-based summary: identify the starting integer, establish its base case, assume the statement at k, and derive it at k+1. The lesson introduces ordinary and strong induction with worked examples.",
+            "done": false,
+            "questions": [
+              {
+                "prompt": "For an induction proof starting at n=1, what must the base case establish?",
+                "answer": "P(1) is true.",
+                "solution": "The base case anchors the chain at the first value in the claimed range."
+              },
+              {
+                "prompt": "In the inductive step, what is assumed and what is proved?",
+                "answer": "Assume P(k), then prove P(k+1).",
+                "solution": "The assumption is the induction hypothesis; the target is the next integer case."
+              },
+              {
+                "prompt": "Why do base case and inductive step prove all n≥1?",
+                "answer": "They establish the first case and connect every case to its successor.",
+                "solution": "Starting at 1, repeated application of the implication reaches each positive integer."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "section": "3.2",
+        "title": "The Structure of an Induction Proof",
+        "summary": "A reliable proof names the proposition P(n), states the base case, writes the induction hypothesis precisely, and derives the next case without assuming the conclusion.",
+        "videos": [
+          {
+            "id": 302,
+            "url": "https://www.youtube.com/watch?v=D6n13492oSU&t=1322s",
+            "title": "Mathematical Induction, Strong Induction & Recursion — Discrete Mathematics | 5",
+            "summary": "Book-based summary: use the proof checklist to separate the verified base case, the temporary hypothesis, and the algebra or logic that establishes the next case. The lecture discusses induction-proof guidelines.",
+            "done": false,
+            "questions": [
+              {
+                "prompt": "When proving 1+3+…+(2n−1)=n², what is the induction hypothesis?",
+                "answer": "Assume 1+3+…+(2k−1)=k².",
+                "solution": "The hypothesis is the statement for an arbitrary fixed k; it does not yet assert the k+1 case."
+              },
+              {
+                "prompt": "What is the new term when moving from the sum through k to the sum through k+1?",
+                "answer": "2k+1.",
+                "solution": "The (k+1)th odd number is 2(k+1)−1=2k+1."
+              },
+              {
+                "prompt": "What should the final line of the inductive step establish?",
+                "answer": "The formula for P(k+1).",
+                "solution": "After using the hypothesis, simplify until the expression equals the claimed right side for k+1."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "section": "3.3",
+        "title": "Strong Induction",
+        "summary": "Strong induction assumes all earlier cases from the starting point through k, then uses them to prove P(k+1). It is useful when a case depends on several smaller cases, such as decompositions or recurrence rules.",
+        "videos": [
+          {
+            "id": 303,
+            "url": "https://www.youtube.com/watch?v=D6n13492oSU&t=1487s",
+            "title": "Mathematical Induction, Strong Induction & Recursion — Discrete Mathematics | 5",
+            "summary": "Book-based summary: assume the full range of prior cases when the next case may depend on more than its immediate predecessor. The lecture contrasts strong induction with ordinary induction and works a postage example.",
+            "done": false,
+            "questions": [
+              {
+                "prompt": "What is assumed in the strong-induction step for P(k+1)?",
+                "answer": "P(n) for every starting value n through k.",
+                "solution": "Strong induction provides the whole earlier interval as the hypothesis."
+              },
+              {
+                "prompt": "A proof needs a representation of n using smaller values. Why might strong induction help?",
+                "answer": "The decomposition may use any earlier case, not only k.",
+                "solution": "The hypothesis includes all smaller cases that could appear in the decomposition."
+              },
+              {
+                "prompt": "Does strong induction require checking its base cases?",
+                "answer": "Yes.",
+                "solution": "The chain still needs enough verified starting cases to support the recurrence or decomposition."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "section": "3.4",
+        "title": "Recursive Definitions",
+        "summary": "A recursive definition specifies initial objects and rules that build new objects from previously defined ones. Both parts are required to determine exactly which values or structures belong.",
+        "videos": [
+          {
+            "id": 304,
+            "url": "https://www.youtube.com/watch?v=D6n13492oSU&t=2216s",
+            "title": "Mathematical Induction, Strong Induction & Recursion — Discrete Mathematics | 5",
+            "summary": "Book-based summary: begin with the stated initial value(s), repeatedly apply the recurrence, and distinguish the recursive rule from a direct formula. The lecture covers recursive definitions and recursively defined structures.",
+            "done": false,
+            "questions": [
+              {
+                "prompt": "Given a₁=4 and aₙ=aₙ₋₁+3, find a₄.",
+                "answer": "13.",
+                "solution": "The terms are 4,7,10,13, so a₄=13."
+              },
+              {
+                "prompt": "What happens if a recursive definition omits all initial values?",
+                "answer": "It does not uniquely determine a sequence.",
+                "solution": "The recurrence can generate later terms only after a starting value is supplied."
+              },
+              {
+                "prompt": "For F₁=F₂=1 and Fₙ=Fₙ₋₁+Fₙ₋₂, find F₆.",
+                "answer": "8.",
+                "solution": "The sequence is 1,1,2,3,5,8; therefore F₆=8."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "section": "3.5",
+        "title": "Recursive Algorithms: Base Case and Recursive Case",
+        "summary": "A recursive algorithm solves a smaller instance of the same problem. Its base case stops recursion; its recursive case must reduce the input toward that base case and combine returned results correctly.",
+        "videos": [
+          {
+            "id": 305,
+            "url": "https://www.youtube.com/watch?v=D6n13492oSU&t=4068s",
+            "title": "Mathematical Induction, Strong Induction & Recursion — Discrete Mathematics | 5",
+            "summary": "Book-based summary: inspect the base case, the smaller recursive call, and the progress toward termination. The lecture demonstrates recursive algorithms and traces recursive exponentiation.",
+            "done": false,
+            "questions": [
+              {
+                "prompt": "What is the base case of factorial n when n is a nonnegative integer?",
+                "answer": "0! = 1.",
+                "solution": "The recursive computation stops at zero and returns 1."
+              },
+              {
+                "prompt": "If factorial(n)=n·factorial(n−1), how is the input reduced?",
+                "answer": "Each call decreases n by 1.",
+                "solution": "The calls move toward n=0, the stopping case."
+              },
+              {
+                "prompt": "Why is a recursive function with no reachable base case unsafe?",
+                "answer": "It may continue calling itself without terminating.",
+                "solution": "No call returns at a stopping point, so the recursion can continue indefinitely or exhaust resources."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "section": "3.6",
+        "title": "Recursion Trees and the Fibonacci Function",
+        "summary": "A recursion tree displays the calls spawned by a recursive computation. Fibonacci recursion repeats many subproblems, explaining its rapid call growth and why memoization or iteration can be more efficient.",
+        "videos": [
+          {
+            "id": 306,
+            "url": "https://www.youtube.com/watch?v=D6n13492oSU&t=2442s",
+            "title": "Mathematical Induction, Strong Induction & Recursion — Discrete Mathematics | 5",
+            "summary": "Book-based summary: draw one node per call and branch for each recursive subcall; repeated Fibonacci subproblems reveal duplicated work. The lecture traces Fibonacci numbers and recursion trees.",
+            "done": false,
+            "questions": [
+              {
+                "prompt": "Using F₁=F₂=1, what is F₇?",
+                "answer": "13.",
+                "solution": "Continue 1,1,2,3,5,8,13; the seventh term is 13."
+              },
+              {
+                "prompt": "Why does naïve recursive Fibonacci repeat work?",
+                "answer": "Different calls compute the same smaller Fibonacci values.",
+                "solution": "For example, F₅ and F₄ subcalls both require F₃ and F₂."
+              },
+              {
+                "prompt": "What does each level of a recursion tree represent?",
+                "answer": "Calls made at the corresponding depth of recursion.",
+                "solution": "The root is the initial call; child nodes are calls it makes, and later levels continue this pattern."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "section": "3.7",
+        "title": "Recursive Searching: Binary Search",
+        "summary": "Binary search compares the target with the middle item of a sorted list, then recursively searches only the half that could still contain it. Each step reduces the search interval substantially.",
+        "videos": [
+          {
+            "id": 307,
+            "url": "https://www.youtube.com/watch?v=D6n13492oSU&t=4266s",
+            "title": "Mathematical Induction, Strong Induction & Recursion — Discrete Mathematics | 5",
+            "summary": "Book-based summary: require sorted input, compare with the midpoint, and recurse into the appropriate smaller half until the target is found or the interval is empty. The lecture demonstrates recursive binary search.",
+            "done": false,
+            "questions": [
+              {
+                "prompt": "Can binary search be applied directly to an unsorted list?",
+                "answer": "No, the list must be sorted.",
+                "solution": "The midpoint comparison determines which half to discard only when order is known."
+              },
+              {
+                "prompt": "For sorted [2,4,6,8,10,12,14], what is the first middle value?",
+                "answer": "8.",
+                "solution": "The central item is the fourth value, 8."
+              },
+              {
+                "prompt": "What is a natural failure base case for binary search?",
+                "answer": "The search interval is empty.",
+                "solution": "If no elements remain, the target is not in the list."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "section": "3.8",
+        "title": "Recursive Sorting: Merge Sort",
+        "summary": "Merge sort recursively divides a list into smaller lists, sorts them, and merges sorted pieces. Splitting reaches single-item base cases, and merging preserves order while combining all items.",
+        "videos": [
+          {
+            "id": 308,
+            "url": "https://www.youtube.com/watch?v=D6n13492oSU&t=4508s",
+            "title": "Mathematical Induction, Strong Induction & Recursion — Discrete Mathematics | 5",
+            "summary": "Book-based summary: split until simple base cases, then merge sorted sublists by repeatedly taking the smaller front item. The lecture covers the split-and-merge tree and merging lists.",
+            "done": false,
+            "questions": [
+              {
+                "prompt": "What are the base cases in merge sort?",
+                "answer": "Lists of size 0 or 1 are already sorted.",
+                "solution": "No reordering is needed when at most one element exists."
+              },
+              {
+                "prompt": "Merge [1,4] and [2,3].",
+                "answer": "[1,2,3,4].",
+                "solution": "Compare the fronts in order: take 1, then 2, then 3, then 4."
+              },
+              {
+                "prompt": "Why must each merge step preserve sorted order?",
+                "answer": "Because the final list is built from sorted sublists in increasing order.",
+                "solution": "At each step choose the smaller available front value, so no smaller remaining item is skipped."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "section": "3.9",
+        "title": "Induction versus Recursion",
+        "summary": "Induction is a proof technique that establishes propositions over a sequence of cases. Recursion is a definition or algorithm that refers to smaller instances; their structures are related but their purposes differ.",
+        "videos": [
+          {
+            "id": 309,
+            "url": "https://www.youtube.com/watch?v=D6n13492oSU&t=1717s",
+            "title": "Mathematical Induction, Strong Induction & Recursion — Discrete Mathematics | 5",
+            "summary": "Book-based summary: distinguish proving that every case satisfies a property from computing values through smaller subproblems. The lecture explicitly compares induction and recursion.",
+            "done": false,
+            "questions": [
+              {
+                "prompt": "Is mathematical induction itself an algorithm for computing a value?",
+                "answer": "No; it is a proof method.",
+                "solution": "Induction proves a statement across integer cases rather than producing a computed sequence of outputs."
+              },
+              {
+                "prompt": "What does recursion do that induction does not necessarily do?",
+                "answer": "Defines or computes an object through smaller instances.",
+                "solution": "A recursive rule calls or refers to earlier/smaller cases to construct its result."
+              },
+              {
+                "prompt": "What common structure appears in both induction and recursion?",
+                "answer": "A starting/base case and a step involving smaller or succeeding cases.",
+                "solution": "Both use a base case and a rule that connects cases, though they serve proof and computation respectively."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "section": "4.1",
+        "title": "Proof Templates",
+        "summary": "The chapter’s proof templates organize ordinary induction and strong induction into explicit base and step phases. Stating the proposition and hypothesis clearly makes the logical dependency visible.",
+        "videos": [
+          {
+            "id": 310,
+            "url": "https://www.youtube.com/watch?v=D6n13492oSU&t=1442s",
+            "title": "Mathematical Induction, Strong Induction & Recursion — Discrete Mathematics | 5",
+            "summary": "Book-based summary: choose the correct induction template, identify required starting cases, and use only the allowed hypothesis in the step. The lecture presents guidelines for induction proofs.",
+            "done": false,
+            "questions": [
+              {
+                "prompt": "Which proof template uses only P(k) to establish P(k+1)?",
+                "answer": "Ordinary induction.",
+                "solution": "Its induction hypothesis assumes the single arbitrary case P(k)."
+              },
+              {
+                "prompt": "Which template assumes all cases from the base through k?",
+                "answer": "Strong induction.",
+                "solution": "That broader hypothesis supports proofs using multiple earlier cases."
+              },
+              {
+                "prompt": "Why should P(n) be written before the proof begins?",
+                "answer": "It fixes exactly what the base case and step must establish.",
+                "solution": "A clear proposition prevents changing the claim or proving a weaker statement mid-proof."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "section": "4.2",
+        "title": "Useful Facts to Recognize",
+        "summary": "Recognize factorial values, sequence recurrences, divisibility patterns, and standard identities that simplify induction proofs. The induction hypothesis should be applied only after the next case is written accurately.",
+        "videos": [
+          {
+            "id": 311,
+            "url": "https://www.youtube.com/watch?v=D6n13492oSU&t=2087s",
+            "title": "Mathematical Induction, Strong Induction & Recursion — Discrete Mathematics | 5",
+            "summary": "Book-based summary: identify standard recurrence, factorial, and divisibility structures before choosing a proof step. The lecture reviews well-ordering, recursive definitions, and Fibonacci facts used in these arguments.",
+            "done": false,
+            "questions": [
+              {
+                "prompt": "What is 5!?",
+                "answer": "120.",
+                "solution": "5!=5·4·3·2·1=120."
+              },
+              {
+                "prompt": "What is the base value of 0!?",
+                "answer": "1.",
+                "solution": "By definition, 0!=1; this also anchors the recursive factorial rule."
+              },
+              {
+                "prompt": "Is k³−k divisible by 3 for every integer k?",
+                "answer": "Yes.",
+                "solution": "k³−k=k(k−1)(k+1), the product of three consecutive integers, one of which is divisible by 3."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "section": "4.3",
+        "title": "Recursion Rules and Costs",
+        "summary": "A recursive procedure needs a valid base case, smaller recursive inputs, and a finite path to termination. Its call tree helps count work and identify repeated subproblems or costly branching.",
+        "videos": [
+          {
+            "id": 312,
+            "url": "https://www.youtube.com/watch?v=D6n13492oSU&t=4729s",
+            "title": "Mathematical Induction, Strong Induction & Recursion — Discrete Mathematics | 5",
+            "summary": "Book-based summary: inspect the branching and depth of recursive calls to reason about total work; merge sort’s balanced split gives far fewer levels than one-step recursion. The lecture discusses merge-sort complexity and recursive algorithms.",
+            "done": false,
+            "questions": [
+              {
+                "prompt": "A recurrence T(n)=T(n−1)+1 makes one smaller call. How many calls are made before n reaches 0, starting at n?",
+                "answer": "n+1 calls, including the initial call.",
+                "solution": "The inputs are n,n−1,…,1,0, which contains n+1 values."
+              },
+              {
+                "prompt": "Why is naïve Fibonacci recursion expensive?",
+                "answer": "It recomputes overlapping subproblems many times.",
+                "solution": "The recursion tree contains repeated calls for identical smaller indices."
+              },
+              {
+                "prompt": "What is one way to avoid repeated Fibonacci work?",
+                "answer": "Store computed values or use an iterative loop.",
+                "solution": "Memoization reuses previous results; iteration computes each term once in order."
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "title": "Chapter 4: Relations and Functions",
+    "summary": "Represent relations as sets of ordered pairs, matrices, and digraphs; classify their properties; then study partial orders and functions, including composition, inverses, and special integer functions.",
+    "topics": [
+      {
+        "section": "3.1",
+        "title": "Relations, Ordered Pairs, and Cartesian Products",
+        "summary": "A binary relation from A to B is a subset of A×B, so each related item is an ordered pair. Reversing an ordered pair generally changes it, and the relation’s source and target sets constrain its pairs.",
+        "videos": [
+          {
+            "id": 401,
+            "url": "https://www.youtube.com/watch?v=bmSQ8TGWqCU",
+            "title": "Introduction to Relations in Discrete Mathematics | Definition | Number of Relations | Examples",
+            "summary": "Book-based summary: form a relation by selecting ordered pairs from a Cartesian product, and preserve pair order when interpreting membership. The linked lesson introduces relations through examples.",
+            "done": false,
+            "questions": [
+              {
+                "prompt": "If A={1,2} and B={x,y}, how many ordered pairs are in A×B?",
+                "answer": "4.",
+                "solution": "Pair each of the 2 elements of A with each of the 2 elements of B: 2·2=4."
+              },
+              {
+                "prompt": "Is (1,2) the same ordered pair as (2,1)?",
+                "answer": "No.",
+                "solution": "An ordered pair records a first and second coordinate, so reversing them changes the pair."
+              },
+              {
+                "prompt": "How many possible relations are there from a 2-element A to a 3-element B?",
+                "answer": "64.",
+                "solution": "A×B has 2·3=6 pairs; every subset is a relation, so there are 2⁶=64."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "section": "3.2",
+        "title": "Domain, Codomain, and Range",
+        "summary": "The domain contains possible first coordinates, the codomain is the declared target set, and the range contains outputs actually paired with a domain element. The range is always a subset of the codomain.",
+        "videos": [
+          {
+            "id": 402,
+            "url": "https://www.youtube.com/watch?v=BaaC0IOkfWI",
+            "title": "Introduction to Functions (2.3.1)",
+            "summary": "Book-based summary: read the first and second coordinates to identify domain and actual outputs, while keeping the declared codomain separate from the range. The lesson explains function terminology and finding these sets.",
+            "done": false,
+            "questions": [
+              {
+                "prompt": "For R={(1,a),(2,b),(2,c)}, find the domain.",
+                "answer": "{1,2}.",
+                "solution": "Collect the first coordinates and list each once."
+              },
+              {
+                "prompt": "For the same R, what is its range?",
+                "answer": "{a,b,c}.",
+                "solution": "Collect all second coordinates that actually occur."
+              },
+              {
+                "prompt": "Can the range contain an element outside the codomain?",
+                "answer": "No.",
+                "solution": "Every relation output is selected from the declared target set, so range⊆codomain."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "section": "3.3",
+        "title": "Representing Relations: Matrices and Directed Graphs",
+        "summary": "A zero-one matrix records whether each ordered pair belongs to a relation. A digraph uses vertices for elements and directed edges for related pairs; both representations expose structural properties.",
+        "videos": [
+          {
+            "id": 403,
+            "url": "https://www.youtube.com/watch?v=BVnpn_fo7m4",
+            "title": "Representation of Relations | Matrix, Arrow and Directed graph Representation| Discrete Mathematics ",
+            "summary": "Book-based summary: assign matrix rows and columns to set elements, place 1 exactly where a pair belongs, and draw an arrow for each related pair in a digraph. The lesson demonstrates all three representations.",
+            "done": false,
+            "questions": [
+              {
+                "prompt": "For R={(a,a),(a,b),(b,b)} on {a,b}, write its matrix in order a,b.",
+                "answer": "[[1,1],[0,1]].",
+                "solution": "Rows give the first coordinate and columns the second; mark the three listed pairs with 1."
+              },
+              {
+                "prompt": "What does a loop at vertex a represent?",
+                "answer": "The pair (a,a) belongs to the relation.",
+                "solution": "A directed edge from a back to itself is exactly a self-related ordered pair."
+              },
+              {
+                "prompt": "What does a matrix entry 0 indicate?",
+                "answer": "The corresponding ordered pair is not in the relation.",
+                "solution": "The zero-one encoding assigns 1 to present pairs and 0 to absent pairs."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "section": "3.4",
+        "title": "Properties of Relations on a Set",
+        "summary": "Reflexivity tests every self-pair; symmetry tests reversed pairs; antisymmetry restricts two-way pairs between distinct elements; transitivity requires a shortcut whenever two relation steps connect.",
+        "videos": [
+          {
+            "id": 404,
+            "url": "https://www.youtube.com/watch?v=uGxPGT6boYQ",
+            "title": "Properties of Relations (9.1.2)",
+            "summary": "Book-based summary: test each relation property against its definition and use a counterexample to disprove a universal property. The lesson covers reflexive, symmetric, antisymmetric, and transitive relations.",
+            "done": false,
+            "questions": [
+              {
+                "prompt": "Is ≤ on integers reflexive?",
+                "answer": "Yes.",
+                "solution": "For every integer a, a≤a."
+              },
+              {
+                "prompt": "If (a,b) and (b,a) are in an antisymmetric relation, what follows?",
+                "answer": "a=b.",
+                "solution": "Antisymmetry forbids two opposite pairs between distinct elements."
+              },
+              {
+                "prompt": "For transitivity, if (a,b) and (b,c) belong to R, what must belong?",
+                "answer": "(a,c).",
+                "solution": "That direct pair is required whenever the two-step chain exists."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "section": "3.5",
+        "title": "Equivalence Relations and Equivalence Classes",
+        "summary": "An equivalence relation is reflexive, symmetric, and transitive. It groups elements into equivalence classes; those classes are disjoint and together partition the underlying set.",
+        "videos": [
+          {
+            "id": 405,
+            "url": "https://www.youtube.com/watch?v=ZgcTX16borA",
+            "title": "Equivalence Relations (9.5.1)",
+            "summary": "Book-based summary: verify reflexivity, symmetry, and transitivity, then collect all elements equivalent to a chosen one into its class. The lesson includes classes and partitions, including congruence modulo 4.",
+            "done": false,
+            "questions": [
+              {
+                "prompt": "Under congruence modulo 4, what is the class of 1 in the integers?",
+                "answer": "[…,−7,−3,1,5,9,…], all integers congruent to 1 mod 4.",
+                "solution": "The class contains numbers with remainder 1 when divided by 4."
+              },
+              {
+                "prompt": "Can two distinct equivalence classes overlap?",
+                "answer": "No.",
+                "solution": "If they shared an element, symmetry and transitivity would make their representatives equivalent and the classes equal."
+              },
+              {
+                "prompt": "What three properties define an equivalence relation?",
+                "answer": "Reflexive, symmetric, and transitive.",
+                "solution": "An equivalence relation must satisfy all three properties on its set."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "section": "3.6",
+        "title": "Partial Orders and Hasse Diagrams",
+        "summary": "A partial order is reflexive, antisymmetric, and transitive. A Hasse diagram displays the cover relationships while omitting loops and edges implied by transitivity.",
+        "videos": [
+          {
+            "id": 406,
+            "url": "https://www.youtube.com/watch?v=XJQqDDTNvJA",
+            "title": "Partially Ordered Sets and Hasse Diagrams | Discrete Math",
+            "summary": "Book-based summary: check the three partial-order properties and draw only cover edges, placing larger elements above smaller ones. The lesson develops posets with examples and Hasse diagrams.",
+            "done": false,
+            "questions": [
+              {
+                "prompt": "Is divisibility on the positive integers antisymmetric?",
+                "answer": "Yes.",
+                "solution": "If a divides b and b divides a for positive integers, then a=b."
+              },
+              {
+                "prompt": "Which relation properties define a partial order?",
+                "answer": "Reflexive, antisymmetric, and transitive.",
+                "solution": "These are exactly the three required axioms for a partial order."
+              },
+              {
+                "prompt": "Why are transitive edges omitted from a Hasse diagram?",
+                "answer": "They are implied by paths of cover edges.",
+                "solution": "The diagram keeps only cover relations to avoid clutter."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "section": "3.7",
+        "title": "Composition and Inverse of Relations",
+        "summary": "The inverse relation reverses every ordered pair. Relation composition links a first element to a final element whenever an intermediate value connects them through both relations.",
+        "videos": [
+          {
+            "id": 407,
+            "url": "https://www.youtube.com/watch?v=1gkUKbrIssY",
+            "title": "Composition of Relations | Discrete Math",
+            "summary": "Book-based summary: reverse pairs to form an inverse, and compose relations by matching the intermediate coordinate. The lesson explains composition and its notation using examples.",
+            "done": false,
+            "questions": [
+              {
+                "prompt": "If R={(1,a),(2,b)}, what is R⁻¹?",
+                "answer": "{(a,1),(b,2)}.",
+                "solution": "Swap the first and second coordinates in every pair."
+              },
+              {
+                "prompt": "Let R={(1,a),(2,b)} and S={(a,x),(b,y),(b,z)}. How many pairs are in S∘R?",
+                "answer": "3.",
+                "solution": "Match each R output with S inputs: 1 connects to x, and 2 connects to y and z."
+              },
+              {
+                "prompt": "What coordinate must match when composing two relations?",
+                "answer": "The second coordinate of the first step with the first coordinate of the next step.",
+                "solution": "This shared intermediate element makes a two-step path from source to final target."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "section": "3.8",
+        "title": "Functions",
+        "summary": "A function assigns each domain element exactly one output in the codomain. Several domain elements may share an output, and some codomain elements may not occur in the range.",
+        "videos": [
+          {
+            "id": 408,
+            "url": "https://www.youtube.com/watch?v=BaaC0IOkfWI&t=220s",
+            "title": "Introduction to Functions (2.3.1)",
+            "summary": "Book-based summary: decide whether a relation is a function by checking that every domain input has one and only one output. The lesson introduces function notation and representations.",
+            "done": false,
+            "questions": [
+              {
+                "prompt": "Is {(1,a),(1,b),(2,c)} a function?",
+                "answer": "No.",
+                "solution": "Input 1 is paired with two different outputs, violating uniqueness."
+              },
+              {
+                "prompt": "Can two different inputs map to the same output in a function?",
+                "answer": "Yes.",
+                "solution": "A function requires one output per input, not distinct outputs for distinct inputs."
+              },
+              {
+                "prompt": "What does f(3)=7 state?",
+                "answer": "The function maps input 3 to output 7.",
+                "solution": "The value f(3) is the unique output assigned to domain element 3."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "section": "3.9",
+        "title": "One-to-One, Onto, and Bijective Functions",
+        "summary": "A function is injective when distinct inputs have distinct outputs, surjective when every codomain element is attained, and bijective when it is both. A bijection pairs the two sets exactly.",
+        "videos": [
+          {
+            "id": 409,
+            "url": "https://www.youtube.com/watch?v=plSzGYwo-ew",
+            "title": "One-to-One and Onto Functions (2.3.2)",
+            "summary": "Book-based summary: test injectivity by comparing outputs, test surjectivity against the entire codomain, and combine both conditions for bijectivity. The lesson works examples of all three.",
+            "done": false,
+            "questions": [
+              {
+                "prompt": "Is f:ℤ→ℤ, f(x)=x² injective?",
+                "answer": "No.",
+                "solution": "f(1)=1 and f(−1)=1 although 1≠−1."
+              },
+              {
+                "prompt": "When is a function onto?",
+                "answer": "When every codomain element is an output.",
+                "solution": "Onto means the range equals the codomain."
+              },
+              {
+                "prompt": "What two properties make a function bijective?",
+                "answer": "Injective and surjective.",
+                "solution": "A bijection is both one-to-one and onto."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "section": "3.10",
+        "title": "Composition and Inverse of Functions",
+        "summary": "Function composition applies one function and then another in the specified order. A function has an inverse function exactly when it is bijective between its domain and codomain.",
+        "videos": [
+          {
+            "id": 410,
+            "url": "https://www.youtube.com/watch?v=aQefXelCN5Y",
+            "title": "Inverse Functions and Composition of Functions (2.3.3)",
+            "summary": "Book-based summary: evaluate compositions from the inside outward and find an inverse by undoing the original mapping. The lesson explains inverse functions, composition, and invertibility.",
+            "done": false,
+            "questions": [
+              {
+                "prompt": "If f(x)=2x+1 and g(x)=x², find (g∘f)(2).",
+                "answer": "25.",
+                "solution": "First f(2)=5, then g(5)=25."
+              },
+              {
+                "prompt": "Find the inverse of f(x)=3x−6 over the reals.",
+                "answer": "f⁻¹(x)=(x+6)/3.",
+                "solution": "Set y=3x−6, solve x=(y+6)/3, then exchange variable names."
+              },
+              {
+                "prompt": "What condition guarantees an inverse function from the codomain back to the domain?",
+                "answer": "The original function is bijective.",
+                "solution": "Injectivity prevents conflicting inverse outputs; surjectivity ensures every codomain value has a preimage."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "section": "3.11",
+        "title": "Special Functions: Floor, Ceiling, and Modulo",
+        "summary": "The floor function rounds down to the greatest integer not exceeding x; ceiling rounds up to the least integer at least x. Modulo gives the remainder in integer division and supports congruence classes.",
+        "videos": [
+          {
+            "id": 411,
+            "url": "https://www.youtube.com/watch?v=oRn-usD9fX8",
+            "title": "L16: Composition of Functions, Inverse, Floor, Ceiling, MOD Function | SET Theory | Discrete Math's",
+            "summary": "Book-based summary: distinguish floor from ceiling around nonintegers and interpret modulo as a remainder. These definitions are useful in indexing, grouping integers, and arithmetic on residues. The linked lesson covers all three special functions.",
+            "done": false,
+            "questions": [
+              {
+                "prompt": "Evaluate ⌊−1.2⌋.",
+                "answer": "−2.",
+                "solution": "Floor is the greatest integer less than or equal to −1.2; that integer is −2."
+              },
+              {
+                "prompt": "Evaluate ⌈3.1⌉.",
+                "answer": "4.",
+                "solution": "Ceiling is the least integer greater than or equal to 3.1."
+              },
+              {
+                "prompt": "Find 17 MOD 5.",
+                "answer": "2.",
+                "solution": "17=3·5+2, so the remainder is 2."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "section": "4.1",
+        "title": "Properties of Relations",
+        "summary": "Representations make relation tests concrete: diagonal entries encode reflexivity, mirrored pairs encode symmetry, and two-step paths test transitivity. Counterexamples efficiently disprove properties.",
+        "videos": [
+          {
+            "id": 412,
+            "url": "https://www.youtube.com/watch?v=uGxPGT6boYQ&t=895s",
+            "title": "Properties of Relations (9.1.2)",
+            "summary": "Book-based summary: use ordered pairs, matrices, or digraphs to test reflexivity, symmetry, antisymmetry, and transitivity. The linked lesson gives a sequence of worked property checks.",
+            "done": false,
+            "questions": [
+              {
+                "prompt": "What must every diagonal entry of a relation matrix be for reflexivity?",
+                "answer": "1.",
+                "solution": "Every pair (a,a) must be present, and diagonal entries encode those self-pairs."
+              },
+              {
+                "prompt": "How can one disprove symmetry?",
+                "answer": "Find (a,b) in R while (b,a) is absent.",
+                "solution": "A single missing reverse pair is a counterexample to the universal symmetry condition."
+              },
+              {
+                "prompt": "What graph pattern can disprove transitivity?",
+                "answer": "A→B and B→C with no A→C edge.",
+                "solution": "Those two edges trigger the required shortcut edge under transitivity."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "section": "4.2",
+        "title": "Properties of Functions and Counting Rules",
+        "summary": "For finite sets, injective and surjective mappings constrain set sizes; equal-sized finite sets make injection, surjection, and bijection closely related. The number of functions from an m-element set to an n-element set is nᵐ.",
+        "videos": [
+          {
+            "id": 413,
+            "url": "https://www.youtube.com/watch?v=plSzGYwo-ew&t=350s",
+            "title": "One-to-One and Onto Functions (2.3.2)",
+            "summary": "Book-based summary: use injectivity, surjectivity, and finite cardinalities to count or classify functions. The lesson demonstrates how these properties distinguish mappings.",
+            "done": false,
+            "questions": [
+              {
+                "prompt": "How many functions are there from a 3-element set to a 2-element set?",
+                "answer": "8.",
+                "solution": "Each of 3 inputs has 2 independent output choices, so 2³=8."
+              },
+              {
+                "prompt": "How many bijections are there from a 4-element set to itself?",
+                "answer": "24.",
+                "solution": "Choose distinct images in order: 4·3·2·1=4!."
+              },
+              {
+                "prompt": "If two finite sets have the same size, what does an injective map between them imply?",
+                "answer": "It is also surjective and therefore bijective.",
+                "solution": "Distinct images already use as many codomain elements as the set contains, leaving none unused."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "section": "4.3",
+        "title": "Composition and Inverse Rules",
+        "summary": "Composition is associative but generally not commutative; inverse composition reverses order. Composing a bijection with its inverse returns the identity function on the corresponding set.",
+        "videos": [
+          {
+            "id": 414,
+            "url": "https://www.youtube.com/watch?v=aQefXelCN5Y&t=400s",
+            "title": "Inverse Functions and Composition of Functions (2.3.3)",
+            "summary": "Book-based summary: track the order of function application, use identity functions to verify inverse pairs, and remember that inverting a composition reverses the factors. The lesson demonstrates composition and inverse calculations.",
+            "done": false,
+            "questions": [
+              {
+                "prompt": "If f and g are functions, is g∘f generally equal to f∘g?",
+                "answer": "No.",
+                "solution": "Composition order can change the intermediate input and therefore the final output."
+              },
+              {
+                "prompt": "If g=f⁻¹, what is g∘f on the domain of f?",
+                "answer": "The identity function.",
+                "solution": "Apply f and then undo it with its inverse, returning each input unchanged."
+              },
+              {
+                "prompt": "What is the inverse of f∘g when both are invertible?",
+                "answer": "g⁻¹∘f⁻¹.",
+                "solution": "Undo the last-applied function first, so the inverse factors appear in reverse order."
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "title": "Chapter 5: Semigroups",
+    "summary": "Study binary operations and their algebraic laws, then build semigroups and monoids, including strings under concatenation. Substructures, structure-preserving maps, powers, and idempotents complete the chapter.",
+    "topics": [
+      {
+        "section": "3.1",
+        "title": "Binary Operations and Closure",
+        "summary": "A binary operation on S combines every ordered pair of elements of S and returns an element of S. Closure is essential: an operation that sometimes leaves S is not a binary operation on S.",
+        "videos": [
+          {
+            "id": 501,
+            "url": "https://www.youtube.com/watch?v=rx3vupXQZ3U",
+            "title": "Semi group & Monoid | Algebraic System (Part 1) KTU S3 DCS",
+            "summary": "Book-based summary: check that each pair of inputs has a defined output and that the output remains in the set. The lesson introduces algebraic systems, operations, semigroups, and monoids.",
+            "done": false,
+            "questions": [
+              {
+                "prompt": "Is subtraction closed on the positive integers?",
+                "answer": "No.",
+                "solution": "For example, 2−5=−3 is not a positive integer."
+              },
+              {
+                "prompt": "What makes an operation binary on S?",
+                "answer": "It maps every pair in S×S to one element of S.",
+                "solution": "The operation must be defined for every ordered input pair and remain within S."
+              },
+              {
+                "prompt": "Is addition closed on the integers?",
+                "answer": "Yes.",
+                "solution": "The sum of any two integers is an integer."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "section": "3.2",
+        "title": "Operation Tables",
+        "summary": "An operation table records the result for each ordered pair of elements. Row and column labels show how to evaluate products and inspect identity, commutativity, or other properties.",
+        "videos": [
+          {
+            "id": 502,
+            "url": "https://www.youtube.com/watch?v=OI0ZPMF1y2Q&t=80s",
+            "title": "Binary Operation & Group Theory | Semigroup, Monoid, Group | Discrete Mathematics | MAKAUT",
+            "summary": "Book-based summary: locate the row and column for the input pair, read the output, and use the table’s symmetry or special rows to test algebraic properties. The lesson introduces operations with examples.",
+            "done": false,
+            "questions": [
+              {
+                "prompt": "In an operation table, how do you find a*b?",
+                "answer": "Read the entry in row a and column b.",
+                "solution": "The row gives the first operand and the column the second operand."
+              },
+              {
+                "prompt": "What table pattern indicates commutativity?",
+                "answer": "The table is symmetric across its main diagonal.",
+                "solution": "a*b and b*a appear in mirrored cells and must be equal for every pair."
+              },
+              {
+                "prompt": "What does a row of unchanged labels indicate for candidate e?",
+                "answer": "It may show e is a left or right identity, depending on its row/column position.",
+                "solution": "Check whether combining e with every element returns that element in both operand orders."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "section": "3.3",
+        "title": "Associativity, Commutativity, Identity, and Idempotents",
+        "summary": "Associativity changes grouping without changing order; commutativity swaps the operands; an identity leaves each element unchanged; an idempotent element satisfies a*a=a.",
+        "videos": [
+          {
+            "id": 503,
+            "url": "https://www.youtube.com/watch?v=OI0ZPMF1y2Q&t=240s",
+            "title": "Binary Operation & Group Theory | Semigroup, Monoid, Group | Discrete Mathematics | MAKAUT",
+            "summary": "Book-based summary: test each law with its exact quantifiers and distinguish regrouping from swapping. The lesson develops the standard operation properties used to define algebraic structures.",
+            "done": false,
+            "questions": [
+              {
+                "prompt": "Is integer addition associative?",
+                "answer": "Yes.",
+                "solution": "For all integers a,b,c, (a+b)+c=a+(b+c)."
+              },
+              {
+                "prompt": "Is integer subtraction commutative?",
+                "answer": "No.",
+                "solution": "For example, 7−2=5 while 2−7=−5."
+              },
+              {
+                "prompt": "In (ℤ₆, multiplication mod 6), is 3 idempotent?",
+                "answer": "Yes.",
+                "solution": "3×3=9, and 9 mod 6=3."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "section": "3.4",
+        "title": "Semigroups and Monoids",
+        "summary": "A semigroup is a set with a closed associative binary operation. A monoid is a semigroup that also has an identity element, which must work on both sides.",
+        "videos": [
+          {
+            "id": 504,
+            "url": "https://www.youtube.com/watch?v=rx3vupXQZ3U&t=500s",
+            "title": "Semi group & Monoid | Algebraic System (Part 1) KTU S3 DCS",
+            "summary": "Book-based summary: establish closure and associativity for a semigroup, then check for a two-sided identity to obtain a monoid. The linked lecture explicitly covers semigroups and monoids.",
+            "done": false,
+            "questions": [
+              {
+                "prompt": "Is (ℤ,+) a monoid?",
+                "answer": "Yes, with identity 0.",
+                "solution": "Integer addition is closed and associative, and 0+a=a+0=a."
+              },
+              {
+                "prompt": "Why is (positive integers, +) not a monoid?",
+                "answer": "It has no additive identity in the set.",
+                "solution": "The required identity is 0, which is not a positive integer."
+              },
+              {
+                "prompt": "What extra property does a monoid have beyond a semigroup?",
+                "answer": "A two-sided identity element.",
+                "solution": "Both structures require a closed associative operation; only a monoid requires identity."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "section": "3.5",
+        "title": "The Free Monoid of Strings",
+        "summary": "All finite strings over an alphabet form a monoid under concatenation. Concatenation is associative, and the empty string is its identity; generally it is not commutative.",
+        "videos": [
+          {
+            "id": 505,
+            "url": "https://www.youtube.com/watch?v=rx3vupXQZ3U&t=900s",
+            "title": "Semi group & Monoid | Algebraic System (Part 1) KTU S3 DCS",
+            "summary": "Book-based summary: concatenate strings by placing one after another, use the empty string as identity, and preserve order because concatenation is generally noncommutative. This applies the monoid definition to strings.",
+            "done": false,
+            "questions": [
+              {
+                "prompt": "What is the identity string for concatenation?",
+                "answer": "The empty string ε.",
+                "solution": "For every string w, εw=wε=w."
+              },
+              {
+                "prompt": "Compute “ab” concatenated with “c”.",
+                "answer": "“abc”.",
+                "solution": "Concatenation appends the second string after the first."
+              },
+              {
+                "prompt": "Is string concatenation commutative?",
+                "answer": "No, in general.",
+                "solution": "For example, “ab”·“c”=“abc”, while “c”·“ab”=“cab”."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "section": "3.6",
+        "title": "Subsemigroups and Submonoids",
+        "summary": "A subsemigroup is a nonempty subset closed under the inherited operation. A submonoid is a subsemigroup that contains the ambient monoid’s identity and uses it as its identity.",
+        "videos": [
+          {
+            "id": 506,
+            "url": "https://www.youtube.com/watch?v=rx3vupXQZ3U&t=1200s",
+            "title": "Semi group & Monoid | Algebraic System (Part 1) KTU S3 DCS",
+            "summary": "Book-based summary: test closure inside the subset, and for a submonoid also verify that the required identity is included. The lesson discusses algebraic substructures alongside semigroups and monoids.",
+            "done": false,
+            "questions": [
+              {
+                "prompt": "Is the even integers a subsemigroup of (ℤ,+)?",
+                "answer": "Yes.",
+                "solution": "The sum of two even integers is even, so the subset is closed under addition."
+              },
+              {
+                "prompt": "Is the positive integers a submonoid of (ℤ,+)?",
+                "answer": "No.",
+                "solution": "They omit the identity 0, so they cannot be a submonoid under addition."
+              },
+              {
+                "prompt": "What must be checked first for a candidate subsemigroup?",
+                "answer": "Closure under the inherited operation.",
+                "solution": "For every two members of the subset, their operation result must also belong to it."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "section": "3.7",
+        "title": "Homomorphisms and Isomorphisms",
+        "summary": "A homomorphism preserves the operation: mapping a product gives the product of mapped elements. An isomorphism is a bijective homomorphism, showing that two structures have the same algebraic form.",
+        "videos": [
+          {
+            "id": 507,
+            "url": "https://www.youtube.com/watch?v=rx3vupXQZ3U&t=1500s",
+            "title": "Semi group & Monoid | Algebraic System (Part 1) KTU S3 DCS",
+            "summary": "Book-based summary: test a map by checking operation preservation for every pair; add bijectivity to identify an isomorphism. The linked lesson introduces homomorphisms in algebraic systems.",
+            "done": false,
+            "questions": [
+              {
+                "prompt": "For φ(n)=2n from (ℤ,+) to (ℤ,+), does φ preserve addition?",
+                "answer": "Yes.",
+                "solution": "φ(a+b)=2(a+b)=2a+2b=φ(a)+φ(b)."
+              },
+              {
+                "prompt": "What extra condition turns a homomorphism into an isomorphism?",
+                "answer": "It must be bijective.",
+                "solution": "A bijective operation-preserving map pairs the structures exactly while preserving their operation."
+              },
+              {
+                "prompt": "If φ(a*b)=φ(a)*φ(b) for all a,b, what property does φ have?",
+                "answer": "It is a homomorphism.",
+                "solution": "Preserving the binary operation is the defining homomorphism condition."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "section": "3.8",
+        "title": "Powers and Idempotents",
+        "summary": "Powers repeat an element under an associative operation, with aⁿ formed from n copies of a. Idempotents satisfy a²=a, so repeated positive powers remain equal to that element.",
+        "videos": [
+          {
+            "id": 508,
+            "url": "https://www.youtube.com/watch?v=OI0ZPMF1y2Q&t=720s",
+            "title": "Binary Operation & Group Theory | Semigroup, Monoid, Group | Discrete Mathematics | MAKAUT",
+            "summary": "Book-based summary: define powers by repeated operation, use associativity to regroup them, and check idempotence by comparing a² with a. These are recurring tools in finite algebraic structures.",
+            "done": false,
+            "questions": [
+              {
+                "prompt": "If a²=a in a semigroup, what is a³?",
+                "answer": "a.",
+                "solution": "a³=a²*a=a*a=a."
+              },
+              {
+                "prompt": "In (ℤ₅,+₅), what is 3+₅3?",
+                "answer": "1.",
+                "solution": "3+3=6, and 6 mod 5=1."
+              },
+              {
+                "prompt": "What equation defines an idempotent element?",
+                "answer": "a*a=a.",
+                "solution": "Applying the operation to the element with itself leaves it unchanged."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "section": "4.1",
+        "title": "Properties of Operations",
+        "summary": "Closure, associativity, commutativity, identities, and idempotence are independent properties. Identify each directly from its definition instead of inferring one law from another.",
+        "videos": [
+          {
+            "id": 509,
+            "url": "https://www.youtube.com/watch?v=OI0ZPMF1y2Q&t=960s",
+            "title": "Binary Operation & Group Theory | Semigroup, Monoid, Group | Discrete Mathematics | MAKAUT",
+            "summary": "Book-based summary: test each operation law separately using a definition or counterexample. The lecture surveys the properties that organize semigroups, monoids, and groups.",
+            "done": false,
+            "questions": [
+              {
+                "prompt": "Does associativity imply commutativity?",
+                "answer": "No.",
+                "solution": "String concatenation is associative but not commutative."
+              },
+              {
+                "prompt": "Is multiplication on ℤ closed?",
+                "answer": "Yes.",
+                "solution": "The product of any two integers is an integer."
+              },
+              {
+                "prompt": "What must be true of identity e?",
+                "answer": "e*a=a and a*e=a for every a.",
+                "solution": "Identity must leave each element unchanged from both sides."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "section": "4.2",
+        "title": "The Hierarchy of Structures",
+        "summary": "Algebraic structures add axioms in stages: a semigroup requires an associative operation, a monoid adds identity, and a group adds inverses. Extra commutativity gives an Abelian group.",
+        "videos": [
+          {
+            "id": 510,
+            "url": "https://www.youtube.com/watch?v=OI0ZPMF1y2Q&t=1500s",
+            "title": "Binary Operation & Group Theory | Semigroup, Monoid, Group | Discrete Mathematics | MAKAUT",
+            "summary": "Book-based summary: compare structures by the additional properties each one requires and verify all earlier axioms remain in force. The lesson presents the hierarchy from operations to groups.",
+            "done": false,
+            "questions": [
+              {
+                "prompt": "What property distinguishes a monoid from a semigroup?",
+                "answer": "A monoid has an identity.",
+                "solution": "Both require closure and associativity; identity is the additional monoid axiom."
+              },
+              {
+                "prompt": "What extra axiom turns a monoid into a group?",
+                "answer": "Every element has an inverse.",
+                "solution": "A group is a monoid in which each element can combine with an inverse to yield identity."
+              },
+              {
+                "prompt": "What is an Abelian group?",
+                "answer": "A group whose operation is commutative.",
+                "solution": "It satisfies all group axioms plus a*b=b*a for all elements."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "section": "4.3",
+        "title": "Basic Theorems and Counting Facts",
+        "summary": "An operation on a finite n-element set is determined by one of n outputs for each of n² input pairs, giving nⁿ² binary operations. Identities are unique, and structure-preserving maps obey their defining laws.",
+        "videos": [
+          {
+            "id": 511,
+            "url": "https://www.youtube.com/watch?v=OI0ZPMF1y2Q&t=1800s",
+            "title": "Binary Operation & Group Theory | Semigroup, Monoid, Group | Discrete Mathematics | MAKAUT",
+            "summary": "Book-based summary: count operation tables by choosing an output independently for each ordered input pair, and use the operation laws to prove uniqueness and preservation facts. The linked lesson reviews core algebraic structure results.",
+            "done": false,
+            "questions": [
+              {
+                "prompt": "How many binary operations exist on a 2-element set?",
+                "answer": "16.",
+                "solution": "There are 2²=4 ordered input pairs, with 2 output choices each: 2⁴=16."
+              },
+              {
+                "prompt": "Can a monoid have two distinct identity elements?",
+                "answer": "No.",
+                "solution": "If e and f are identities, e=e*f=f, so they must be equal."
+              },
+              {
+                "prompt": "How many entries are in an operation table for an n-element set?",
+                "answer": "n².",
+                "solution": "There is one cell for each ordered pair from S×S."
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "title": "Chapter 6: Groups",
+    "summary": "Groups extend monoids by requiring inverses. The chapter studies finite group tables and properties, subgroups, cyclic structures, cosets, permutations, and operation-preserving maps.",
+    "topics": [
+      {
+        "section": "3.1",
+        "title": "Groups and Abelian Groups",
+        "summary": "A group has a closed associative operation, an identity, and an inverse for every element. If the operation is also commutative, the group is Abelian.",
+        "videos": [
+          {
+            "id": 601,
+            "url": "https://www.youtube.com/watch?v=ewQL4U9Tfr4",
+            "title": "Definition of Group and examples",
+            "summary": "Book-based summary: verify closure, associativity, identity, and inverses to establish a group; then test commutativity for an Abelian group. The lesson is explicitly about group definitions and examples.",
+            "done": false,
+            "questions": [
+              {
+                "prompt": "What is the identity in (ℤ,+)?",
+                "answer": "0.",
+                "solution": "For every integer a, a+0=0+a=a."
+              },
+              {
+                "prompt": "What is the additive inverse of 5 in (ℤ,+)?",
+                "answer": "−5.",
+                "solution": "5+(−5)=0, the identity for addition."
+              },
+              {
+                "prompt": "What extra property defines an Abelian group?",
+                "answer": "Commutativity.",
+                "solution": "An Abelian group satisfies a*b=b*a for every pair in addition to the group axioms."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "section": "3.2",
+        "title": "Cayley Tables of Groups",
+        "summary": "A Cayley table lists every group product. Each row and column contains all group elements once, and the table can reveal identity, inverses, commutativity, and group order.",
+        "videos": [
+          {
+            "id": 602,
+            "url": "https://www.youtube.com/watch?v=BwHspSCXFNM",
+            "title": "Group Multiplication Tables | Cayley Tables  (Abstract Algebra)",
+            "summary": "Book-based summary: read products from the row and column labels, locate the identity row and column, and find inverses where products equal identity. The lesson explains how Cayley tables encode small groups.",
+            "done": false,
+            "questions": [
+              {
+                "prompt": "How many entries does a Cayley table for a group of order 5 contain?",
+                "answer": "25.",
+                "solution": "There is one product entry for each ordered pair, so 5²=25."
+              },
+              {
+                "prompt": "How do you find the inverse of a in a Cayley table?",
+                "answer": "Find b such that a*b=e (and b*a=e).",
+                "solution": "The inverse is the element whose product with a gives the identity."
+              },
+              {
+                "prompt": "What table property indicates that a group is Abelian?",
+                "answer": "The table is symmetric across its main diagonal.",
+                "solution": "Symmetry means a*b=b*a for all pairs."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "section": "3.3",
+        "title": "Basic Properties of Groups",
+        "summary": "Group axioms imply cancellation, uniqueness of identity and inverses, and familiar inverse rules. These properties can be proved from the axioms rather than added as separate assumptions.",
+        "videos": [
+          {
+            "id": 603,
+            "url": "https://www.youtube.com/watch?v=93fFc3Zi-SQ",
+            "title": "Properties of Group",
+            "summary": "Book-based summary: apply associativity, identity, and inverses to derive cancellation and uniqueness results. The linked lesson focuses on standard properties of groups.",
+            "done": false,
+            "questions": [
+              {
+                "prompt": "In a group, can an element have two different inverses?",
+                "answer": "No; its inverse is unique.",
+                "solution": "If b and c are both inverses of a, associativity gives b=b(ac)=(ba)c=c."
+              },
+              {
+                "prompt": "What is (ab)⁻¹ in a group?",
+                "answer": "b⁻¹a⁻¹.",
+                "solution": "Reverse the order: (ab)(b⁻¹a⁻¹)=a(bb⁻¹)a⁻¹=e."
+              },
+              {
+                "prompt": "Does every group operation permit cancellation?",
+                "answer": "Yes.",
+                "solution": "Multiply both sides by the inverse of the common factor and use associativity and identity."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "section": "3.4",
+        "title": "Subgroups",
+        "summary": "A subgroup is a subset that is itself a group under the inherited operation. It contains the identity and is closed under the operation and inverses; a standard subgroup test can combine these checks.",
+        "videos": [
+          {
+            "id": 604,
+            "url": "https://www.youtube.com/watch?v=EcChWXejZq0",
+            "title": "Subgroups",
+            "summary": "Book-based summary: check a candidate subset for identity, closure, and inverses (or use an equivalent subgroup test). The linked lesson is dedicated to subgroups.",
+            "done": false,
+            "questions": [
+              {
+                "prompt": "Is {0,3,6,9} a subgroup of (ℤ₁₂,+₁₂)?",
+                "answer": "Yes.",
+                "solution": "It contains 0 and is closed under addition modulo 12 and additive inverses."
+              },
+              {
+                "prompt": "Must every subgroup contain the group identity?",
+                "answer": "Yes.",
+                "solution": "The identity is required by the group axioms for the subset under its inherited operation."
+              },
+              {
+                "prompt": "Is {1,2} a subgroup of (ℤ,+)?",
+                "answer": "No.",
+                "solution": "It is not closed under addition, since 1+2=3 is absent."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "section": "3.5",
+        "title": "Order of an Element and Cyclic Groups",
+        "summary": "The order of an element is the smallest positive power that yields identity. A cyclic group is generated by one element, whose repeated powers or multiples produce every group element.",
+        "videos": [
+          {
+            "id": 605,
+            "url": "https://www.youtube.com/watch?v=8A84sA1YuPw",
+            "title": "Cyclic Groups  (Abstract Algebra)",
+            "summary": "Book-based summary: generate a group by repeatedly applying one element, and determine its order by finding the first positive exponent that returns identity. The lesson defines cyclic groups and discusses generators.",
+            "done": false,
+            "questions": [
+              {
+                "prompt": "Find the order of 3 in (ℤ₁₂,+₁₂).",
+                "answer": "4.",
+                "solution": "The multiples are 3,6,9,0; the first positive k with 3k≡0 mod 12 is k=4."
+              },
+              {
+                "prompt": "How many elements are in the cyclic group generated by an element of order 6?",
+                "answer": "6.",
+                "solution": "Its distinct powers repeat at the first positive exponent 6, giving six elements."
+              },
+              {
+                "prompt": "What does it mean for a group to be cyclic?",
+                "answer": "One element generates the entire group.",
+                "solution": "Every group element is a power or integer multiple of that generator."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "section": "3.6",
+        "title": "Cosets and Lagrange’s Theorem",
+        "summary": "A coset translates a subgroup by a fixed group element. Cosets partition a finite group into equal-sized sets, so Lagrange’s theorem says the subgroup order divides the group order.",
+        "videos": [
+          {
+            "id": 606,
+            "url": "https://www.youtube.com/watch?v=qE21jKGrbFM",
+            "title": "Cosets and Lagranges Theorem",
+            "summary": "Book-based summary: form cosets by combining a fixed group element with every subgroup element, then use their equal sizes to divide the group. The lesson covers cosets and Lagrange’s theorem.",
+            "done": false,
+            "questions": [
+              {
+                "prompt": "If |G|=12 and H is a subgroup, which values can |H| have?",
+                "answer": "1, 2, 3, 4, 6, or 12.",
+                "solution": "Lagrange’s theorem requires the subgroup order to be a positive divisor of 12."
+              },
+              {
+                "prompt": "How many left cosets does a subgroup H of size 3 have in a group of size 12?",
+                "answer": "4.",
+                "solution": "The index is |G|/|H|=12/3=4."
+              },
+              {
+                "prompt": "Do distinct left cosets of H overlap?",
+                "answer": "No; they are disjoint.",
+                "solution": "Cosets either coincide or are disjoint, and together partition G."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "section": "3.7",
+        "title": "Permutation Groups",
+        "summary": "Permutations are bijections from a set to itself, and compose to form groups. The symmetric group Sₙ contains all n! permutations, with composition as its operation.",
+        "videos": [
+          {
+            "id": 607,
+            "url": "https://www.youtube.com/watch?v=YPNiTKAvizY",
+            "title": "Permutation Groups",
+            "summary": "Book-based summary: represent permutations as bijections, compose them in the stated order, and identify identity and inverse permutations. The lesson introduces permutation groups.",
+            "done": false,
+            "questions": [
+              {
+                "prompt": "How many elements are in S₃?",
+                "answer": "6.",
+                "solution": "There are 3!=3·2·1=6 permutations of three objects."
+              },
+              {
+                "prompt": "What is the identity permutation?",
+                "answer": "The permutation that leaves every element fixed.",
+                "solution": "Composing it with any permutation changes nothing."
+              },
+              {
+                "prompt": "Are permutations under composition generally commutative?",
+                "answer": "No.",
+                "solution": "The order of applying two rearrangements can change the resulting mapping."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "section": "3.8",
+        "title": "Homomorphisms and Isomorphisms of Groups",
+        "summary": "A group homomorphism preserves the operation and therefore maps identity and inverses consistently. A group isomorphism is a bijective homomorphism, identifying two groups with the same structure.",
+        "videos": [
+          {
+            "id": 608,
+            "url": "https://www.youtube.com/watch?v=4YNteXyGCX8",
+            "title": "Group Theory 1 - Isomorphisms Part 1",
+            "summary": "Book-based summary: verify operation preservation for a homomorphism and add bijectivity to obtain an isomorphism. The lecture series explicitly covers group homomorphisms and isomorphisms.",
+            "done": false,
+            "questions": [
+              {
+                "prompt": "What does φ(ab)=φ(a)φ(b) express?",
+                "answer": "φ preserves the group operation; it is a homomorphism.",
+                "solution": "The image of the product equals the product of the images for all a,b."
+              },
+              {
+                "prompt": "What extra property makes a group homomorphism an isomorphism?",
+                "answer": "Bijectivity.",
+                "solution": "A bijection preserving the operation matches all elements of the two group structures."
+              },
+              {
+                "prompt": "If φ is a group homomorphism, what is φ(e)?",
+                "answer": "The identity in the target group.",
+                "solution": "φ(e)=φ(e·e)=φ(e)·φ(e), so φ(e) must be idempotent in the target group, whose only idempotent is its identity."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "section": "4.1",
+        "title": "Standard Examples of Groups",
+        "summary": "Integers under addition, modular addition, nonzero residues under multiplication, and permutation groups illustrate different group operations. Check each example against closure, associativity, identity, and inverses.",
+        "videos": [
+          {
+            "id": 609,
+            "url": "https://www.youtube.com/watch?v=ewQL4U9Tfr4&t=400s",
+            "title": "Definition of Group and examples",
+            "summary": "Book-based summary: compare standard groups by their underlying set and operation, then identify their identity, inverses, and whether they are Abelian. The lesson gives group examples.",
+            "done": false,
+            "questions": [
+              {
+                "prompt": "Is (ℤ₇,+₇) a group?",
+                "answer": "Yes.",
+                "solution": "Modular addition is closed and associative, has identity 0, and each residue has an additive inverse."
+              },
+              {
+                "prompt": "What is the identity in (ℤ₅\\{0}, multiplication mod 5)?",
+                "answer": "1.",
+                "solution": "Multiplying any nonzero residue by 1 leaves it unchanged."
+              },
+              {
+                "prompt": "Is (ℤ,−) a group?",
+                "answer": "No.",
+                "solution": "Subtraction is not associative, and there is no two-sided identity for all integers."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "section": "4.2",
+        "title": "Theorems and Rules",
+        "summary": "Lagrange’s theorem restricts subgroup and element orders in finite groups. Inverse, cancellation, and homomorphism rules follow from the group axioms and simplify calculations and proofs.",
+        "videos": [
+          {
+            "id": 610,
+            "url": "https://www.youtube.com/watch?v=qE21jKGrbFM&t=400s",
+            "title": "Cosets and Lagranges Theorem",
+            "summary": "Book-based summary: apply divisibility of subgroup order and element order by the finite group order, and use the inverse and cancellation identities derived from the axioms. The lesson develops Lagrange’s theorem.",
+            "done": false,
+            "questions": [
+              {
+                "prompt": "If a finite group has order 10, can it have a subgroup of order 4?",
+                "answer": "No.",
+                "solution": "4 does not divide 10, so this contradicts Lagrange’s theorem."
+              },
+              {
+                "prompt": "If an element has order 6, what must the group order be divisible by?",
+                "answer": "6.",
+                "solution": "The element generates a cyclic subgroup of order 6, which must divide the finite group order."
+              },
+              {
+                "prompt": "In any group, simplify (ab)⁻¹.",
+                "answer": "b⁻¹a⁻¹.",
+                "solution": "Check by multiplying ab by b⁻¹a⁻¹ and using associativity and inverses."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "section": "4.3",
+        "title": "Counting Facts",
+        "summary": "A finite group of order n has n elements, its subgroups have divisor orders, and Sₙ has n! elements. Counting these structures uses factorials, divisibility, and element orders.",
+        "videos": [
+          {
+            "id": 611,
+            "url": "https://www.youtube.com/watch?v=YPNiTKAvizY&t=300s",
+            "title": "Permutation Groups",
+            "summary": "Book-based summary: use factorial counts for permutations and divisibility constraints from Lagrange’s theorem to check possible subgroup or element orders. The lesson connects permutation groups with their finite sizes.",
+            "done": false,
+            "questions": [
+              {
+                "prompt": "How many permutations are there of 4 distinct objects?",
+                "answer": "24.",
+                "solution": "There are 4!=4·3·2·1=24 bijections."
+              },
+              {
+                "prompt": "Can a group of order 15 have a subgroup of order 6?",
+                "answer": "No.",
+                "solution": "6 is not a divisor of 15."
+              },
+              {
+                "prompt": "If |G|=8, what are the possible orders of an element in G?",
+                "answer": "1, 2, 4, or 8.",
+                "solution": "Each element order divides |G| by Lagrange’s theorem."
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  }
+]

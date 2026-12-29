@@ -1,0 +1,396 @@
+{
+  "title": "Chapter 1: Sets",
+  "summary": "Study how sets are represented, compared, combined, counted, and used to organize discrete mathematical objects. This chapter follows the book’s order from membership and notation through set laws and counting rules.",
+  "topics": [
+    {
+      "section": "3.1",
+      "title": "Sets, Elements, and Membership",
+      "summary": "A set is a well-defined collection of distinct objects. Membership is written x ∈ A, and non-membership x ∉ A. The book uses this language to describe and compare collections.",
+      "videos": [
+        {
+          "id": 101,
+          "url": "https://www.youtube.com/watch?v=3nH-YS8Es_U",
+          "title": "Set Operations, Identities, and Properties | Set Theory | Discrete Math",
+          "summary": "Book-based summary: define a set by its elements, distinguish membership from subset notation, and identify the universe used in a discussion. The video description says it also introduces these set basics before operations.",
+          "questions": [
+            {
+              "prompt": "If A={1,2,3}, is 2 an element of A?",
+              "answer": "Yes: 2 ∈ A.",
+              "solution": "Compare 2 with the listed members 1, 2, and 3. It appears in the set, so it is a member."
+            },
+            {
+              "prompt": "If A={1,2,3}, is {2} an element of A?",
+              "answer": "No: {2} ∉ A.",
+              "solution": "The elements of A are numbers. {2} is a set containing 2, which is a different object from the number 2."
+            },
+            {
+              "prompt": "What does x ∉ A state?",
+              "answer": "x is not an element of A.",
+              "solution": "The membership symbol ∈ means “is an element of”; adding the slash negates membership."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "section": "3.2",
+      "title": "Roster Notation and Set-Builder Notation",
+      "summary": "Roster notation lists the elements, while set-builder notation specifies the condition that members satisfy. Use the form {x ∈ S | condition} to state both the source set and the rule.",
+      "videos": [
+        {
+          "id": 102,
+          "url": "https://www.youtube.com/watch?v=n4Kn6Bm41ak",
+          "title": "How to Use Set Builder Notation | Discrete Math",
+          "summary": "Book-based summary: set-builder notation describes membership through a rule and can express sets whose elements are cumbersome to list. The linked lesson focuses on reading and writing this notation.",
+          "questions": [
+            {
+              "prompt": "Write the positive odd integers less than 10 in roster notation.",
+              "answer": "{1,3,5,7,9}.",
+              "solution": "List the positive integers below 10 that are odd: 1, 3, 5, 7, and 9. Check that each meets both conditions."
+            },
+            {
+              "prompt": "Write {2,4,6,8} in set-builder notation.",
+              "answer": "{x ∈ ℤ | x is even and 2 ≤ x ≤ 8}.",
+              "solution": "Use the integers as the source set and state the evenness and bound conditions. Listing the qualifying values returns 2, 4, 6, and 8."
+            },
+            {
+              "prompt": "What information does a set-builder condition provide?",
+              "answer": "The property an object must satisfy to be a member.",
+              "solution": "Read the condition after the vertical bar; values satisfying it belong to the described set."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "section": "3.3",
+      "title": "Empty, Universal, Finite, and Infinite Sets",
+      "summary": "The empty set has no elements. A finite set has a fixed count of elements; an infinite set does not. The universal set contains the objects under consideration and depends on the context.",
+      "videos": [
+        {
+          "id": 103,
+          "url": "https://www.youtube.com/watch?v=y9jsodWD5fc",
+          "title": "Empty, Finite, and Infinite sets | Sets | Grade 11 | Math | Khan Academy",
+          "summary": "Book-based summary: classify a set by whether it has no elements, a finite number, or infinitely many. The video title and description match the empty, finite, and infinite cases in this section.",
+          "questions": [
+            {
+              "prompt": "How many elements does the empty set contain?",
+              "answer": "Zero.",
+              "solution": "The empty set is defined as having no elements, so its cardinality is 0."
+            },
+            {
+              "prompt": "Is the set of even integers finite or infinite?",
+              "answer": "Infinite.",
+              "solution": "There is no last even integer; for any even integer, adding 2 produces another even integer."
+            },
+            {
+              "prompt": "What determines the universal set in a problem?",
+              "answer": "The objects being considered in that context.",
+              "solution": "A universal set is the chosen collection containing all relevant objects for the current discussion; it is not fixed for every problem."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "section": "3.4",
+      "title": "Cardinality",
+      "summary": "The cardinality |A| is the number of distinct elements in a finite set A. Repeated listings do not create additional members, and |∅|=0.",
+      "videos": [
+        {
+          "id": 104,
+          "url": "https://www.youtube.com/watch?v=SY0ixs-_IGc",
+          "title": "What is the Cardinality of a Set? | Set Theory, Empty Set",
+          "summary": "Book-based summary: cardinality counts distinct members, including the special case |∅|=0. The linked lesson works through the cardinality notation and examples.",
+          "questions": [
+            {
+              "prompt": "Find |{a,b,c}|.",
+              "answer": "3.",
+              "solution": "Count the distinct elements a, b, and c. There are three."
+            },
+            {
+              "prompt": "Find |{1,1,2,3}|.",
+              "answer": "3.",
+              "solution": "A set contains each element only once. Its distinct members are 1, 2, and 3."
+            },
+            {
+              "prompt": "Find |∅|.",
+              "answer": "0.",
+              "solution": "The empty set contains no elements, so its cardinality is zero."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "section": "3.5",
+      "title": "Subsets, Proper Subsets, and Set Equality",
+      "summary": "A ⊆ B means every element of A is also in B. A is a proper subset when A ⊆ B and A ≠ B. Two sets are equal exactly when they contain the same elements.",
+      "videos": [
+        {
+          "id": 105,
+          "url": "https://www.youtube.com/watch?v=FySFFWUU0OQ",
+          "title": "Set Relationships (2.1.2)",
+          "summary": "Book-based summary: compare sets through containment, proper containment, and equality. The linked lesson is explicitly about set relationships and includes subset and proper-subset examples.",
+          "questions": [
+            {
+              "prompt": "Is {1,2} a subset of {1,2,3}?",
+              "answer": "Yes: {1,2} ⊆ {1,2,3}.",
+              "solution": "Check each member of the first set: both 1 and 2 occur in the second set."
+            },
+            {
+              "prompt": "Is {1,2} a proper subset of {1,2}?",
+              "answer": "No.",
+              "solution": "The sets are equal. A proper subset must be contained in the other set and must not equal it."
+            },
+            {
+              "prompt": "When are two sets equal?",
+              "answer": "When they contain exactly the same elements.",
+              "solution": "Show containment in both directions: A ⊆ B and B ⊆ A. Element order does not matter."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "section": "3.6",
+      "title": "Power Sets",
+      "summary": "The power set P(A) is the set of every subset of A, including ∅ and A. If A is finite and |A|=n, then |P(A)|=2ⁿ.",
+      "videos": [
+        {
+          "id": 106,
+          "url": "https://www.youtube.com/watch?v=0XNSBoqG-1s",
+          "title": "What is a Power Set? | Set Theory, Subsets, Cardinality",
+          "summary": "Book-based summary: a power set collects all subsets, and a finite n-element set has 2ⁿ subsets. The video description directly covers both ideas with an example.",
+          "questions": [
+            {
+              "prompt": "List P({a,b}).",
+              "answer": "{∅,{a},{b},{a,b}}.",
+              "solution": "The subsets are the empty set, each one-element set, and the whole set. There are four in total."
+            },
+            {
+              "prompt": "If |A|=4, find |P(A)|.",
+              "answer": "16.",
+              "solution": "A set with n elements has 2ⁿ subsets. Substitute n=4: 2⁴=16."
+            },
+            {
+              "prompt": "Is A itself an element of P(A)?",
+              "answer": "Yes.",
+              "solution": "A is a subset of itself, and P(A) contains every subset of A."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "section": "3.7",
+      "title": "Union, Intersection, Difference, Complement, and Disjoint Sets",
+      "summary": "Union collects elements in either set, intersection collects those in both, difference keeps elements in the first but not the second, and complement is relative to a universal set. Sets are disjoint when their intersection is empty.",
+      "videos": [
+        {
+          "id": 107,
+          "url": "https://www.youtube.com/watch?v=4TlCToZZ5gA",
+          "title": "SET OPERATIONS - DISCRETE MATHEMATICS",
+          "summary": "Book-based summary: compute union, intersection, difference, and complement by checking membership in the relevant sets. The lesson covers these basic set operations.",
+          "questions": [
+            {
+              "prompt": "For A={1,2,3} and B={3,4}, find A∪B.",
+              "answer": "{1,2,3,4}.",
+              "solution": "Combine all members of A and B, listing the shared element 3 only once."
+            },
+            {
+              "prompt": "For the same A and B, find A∩B.",
+              "answer": "{3}.",
+              "solution": "The only element appearing in both sets is 3."
+            },
+            {
+              "prompt": "For the same A and B, find A−B.",
+              "answer": "{1,2}.",
+              "solution": "Keep elements of A that are not in B. Element 3 is removed because it belongs to B."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "section": "3.8",
+      "title": "Cartesian Product",
+      "summary": "A × B contains all ordered pairs (a,b) with a ∈ A and b ∈ B. Order matters, so in general A × B and B × A are different.",
+      "videos": [
+        {
+          "id": 108,
+          "url": "https://www.youtube.com/watch?v=woPMZkMyVVI",
+          "title": "Cartesian product (Set operations) | Relations and Functions | Grade 11 | Math | Khan Academy",
+          "summary": "Book-based summary: form every ordered pair by taking its first entry from A and second entry from B. The linked Khan Academy example specifically works with Cartesian products.",
+          "questions": [
+            {
+              "prompt": "Find {1,2} × {a}.",
+              "answer": "{(1,a),(2,a)}.",
+              "solution": "Pair each member of the first set with the only member a of the second set."
+            },
+            {
+              "prompt": "If |A|=2 and |B|=3, find |A×B|.",
+              "answer": "6.",
+              "solution": "There is one ordered pair for each choice of an A-member and a B-member, giving 2·3=6 pairs."
+            },
+            {
+              "prompt": "Are (a,1) and (1,a) the same ordered pair?",
+              "answer": "No.",
+              "solution": "Ordered pairs are equal only when both corresponding positions match. Their first entries differ."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "section": "3.9",
+      "title": "Venn Diagrams",
+      "summary": "Venn diagrams represent sets as regions inside a universal-set rectangle. Overlap shows shared members and helps visualize unions, intersections, complements, and counting relationships.",
+      "videos": [
+        {
+          "id": 109,
+          "url": "https://www.youtube.com/watch?v=yhTBE8L3pro",
+          "title": "Venn diagrams and the Principle of Inclusion-Exclusion",
+          "summary": "Book-based summary: represent set membership by regions and avoid counting the overlap twice when combining sets. The lesson uses Venn diagrams to explain inclusion–exclusion.",
+          "questions": [
+            {
+              "prompt": "In a two-set Venn diagram, what does the overlapping region represent?",
+              "answer": "A∩B, the elements in both A and B.",
+              "solution": "The overlap lies inside both circles, so its members belong to both sets."
+            },
+            {
+              "prompt": "If |A|=8, |B|=6, and |A∩B|=2, find |A∪B|.",
+              "answer": "12.",
+              "solution": "Use |A∪B|=|A|+|B|−|A∩B|=8+6−2=12. Subtract the overlap because it was counted twice."
+            },
+            {
+              "prompt": "Where is A′ shown in a Venn diagram?",
+              "answer": "Inside the universal-set rectangle but outside A.",
+              "solution": "The complement consists of all elements of the universal set that are not in A."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "section": "4.1",
+      "title": "Laws of Sets",
+      "summary": "Set operations obey identity, domination, idempotent, complement, commutative, associative, distributive, and absorption laws. These identities simplify expressions and support proofs.",
+      "videos": [
+        {
+          "id": 110,
+          "url": "https://www.youtube.com/watch?v=D6wYohXuisc",
+          "title": "6. Laws of Algebra of Sets: Idempotent, Identity, Commutative, Associative and Distributive.",
+          "summary": "Book-based summary: use standard set identities to rewrite and simplify unions and intersections. The lesson title and description match the set-law properties in this section.",
+          "questions": [
+            {
+              "prompt": "State the commutative law for union.",
+              "answer": "A∪B=B∪A.",
+              "solution": "Changing the order of the sets does not change which elements belong to the union."
+            },
+            {
+              "prompt": "Simplify A∩A.",
+              "answer": "A.",
+              "solution": "The idempotent law states that intersecting a set with itself returns the same set."
+            },
+            {
+              "prompt": "Complete the distributive law: A∩(B∪C)=?",
+              "answer": "(A∩B)∪(A∩C).",
+              "solution": "Intersection distributes over union, just as multiplication distributes over addition in algebra."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "section": "4.2",
+      "title": "De Morgan’s Laws",
+      "summary": "Taking the complement of a union gives the intersection of the complements; taking the complement of an intersection gives the union of the complements: (A∪B)′=A′∩B′ and (A∩B)′=A′∪B′.",
+      "videos": [
+        {
+          "id": 111,
+          "url": "https://www.youtube.com/watch?v=ReV1lwBw_lc",
+          "title": "Set Identities (2.2.2)",
+          "summary": "Book-based summary: De Morgan’s laws exchange union and intersection when taking a complement. The linked set-identities lesson explicitly includes De Morgan’s laws among the set identities.",
+          "questions": [
+            {
+              "prompt": "Rewrite (A∪B)′ using De Morgan’s law.",
+              "answer": "A′∩B′.",
+              "solution": "Complementing a union changes the operation to intersection and complements each set."
+            },
+            {
+              "prompt": "Rewrite (A∩B)′ using De Morgan’s law.",
+              "answer": "A′∪B′.",
+              "solution": "Complementing an intersection changes the operation to union and complements each set."
+            },
+            {
+              "prompt": "If x is not in A∪B, what can you conclude?",
+              "answer": "x∉A and x∉B.",
+              "solution": "Not belonging to the union means x is in neither set. Equivalently, x belongs to both complements."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "section": "4.3",
+      "title": "Counting Rules",
+      "summary": "For finite sets, count a union by adding the set sizes and subtracting shared elements. For two sets, |A∪B|=|A|+|B|−|A∩B|; Venn regions help organize the count.",
+      "videos": [
+        {
+          "id": 112,
+          "url": "https://www.youtube.com/watch?v=yopPwGxM5lc",
+          "title": "Venn Diagram Concept | Principle of Inclusion & Exclusion | Discrete Mathematics English by GP Sir",
+          "summary": "Book-based summary: count a union by adding the sizes of the sets and correcting for overlap. This lesson presents Venn-diagram counting and inclusion–exclusion; it offers English audio.",
+          "questions": [
+            {
+              "prompt": "If |A|=10, |B|=7, and |A∩B|=3, find |A∪B|.",
+              "answer": "14.",
+              "solution": "Apply the two-set rule: 10+7−3=14."
+            },
+            {
+              "prompt": "Why subtract |A∩B| when counting |A∪B|?",
+              "answer": "The shared elements were counted once in |A| and again in |B|.",
+              "solution": "Adding |A| and |B| counts each overlap element twice. Subtracting the intersection leaves one count."
+            },
+            {
+              "prompt": "If two sets are disjoint, what is |A∪B|?",
+              "answer": "|A|+|B|.",
+              "solution": "Disjoint sets have an empty intersection, whose cardinality is 0; the overlap correction is therefore zero."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "section": "4.4",
+      "title": "Subset Rules",
+      "summary": "Subset rules include A⊆A, ∅⊆A, and transitivity: if A⊆B and B⊆C, then A⊆C. Equality can be proved by showing containment in both directions.",
+      "videos": [
+        {
+          "id": 113,
+          "url": "https://www.youtube.com/watch?v=4e58-bVRsUM",
+          "title": "Inclusion and Equality",
+          "summary": "Book-based summary: reason about containment one element at a time; transitivity and two-way inclusion establish subset and equality results. The linked lesson focuses on inclusion properties and equality.",
+          "questions": [
+            {
+              "prompt": "If A⊆B and B⊆C, what follows?",
+              "answer": "A⊆C.",
+              "solution": "Every element of A is in B, and every element of B is in C. Therefore every element of A is in C."
+            },
+            {
+              "prompt": "Is ∅ a subset of every set A?",
+              "answer": "Yes: ∅⊆A.",
+              "solution": "There is no element of ∅ that could fail to belong to A, so the subset condition holds."
+            },
+            {
+              "prompt": "How can you prove A=B using subsets?",
+              "answer": "Prove A⊆B and B⊆A.",
+              "solution": "Show an arbitrary element of A belongs to B, then show an arbitrary element of B belongs to A."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

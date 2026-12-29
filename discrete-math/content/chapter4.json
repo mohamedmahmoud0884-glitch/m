@@ -1,0 +1,426 @@
+{
+  "title": "Chapter 4: Relations and Functions",
+  "summary": "Represent relations as sets of ordered pairs, matrices, and digraphs; classify their properties; then study partial orders and functions, including composition, inverses, and special integer functions.",
+  "topics": [
+    {
+      "section": "3.1",
+      "title": "Relations, Ordered Pairs, and Cartesian Products",
+      "summary": "A binary relation from A to B is a subset of A×B, so each related item is an ordered pair. Reversing an ordered pair generally changes it, and the relation’s source and target sets constrain its pairs.",
+      "videos": [
+        {
+          "id": 401,
+          "url": "https://www.youtube.com/watch?v=bmSQ8TGWqCU",
+          "title": "Introduction to Relations in Discrete Mathematics | Definition | Number of Relations | Examples",
+          "summary": "Book-based summary: form a relation by selecting ordered pairs from a Cartesian product, and preserve pair order when interpreting membership. The linked lesson introduces relations through examples.",
+          "questions": [
+            {
+              "prompt": "If A={1,2} and B={x,y}, how many ordered pairs are in A×B?",
+              "answer": "4.",
+              "solution": "Pair each of the 2 elements of A with each of the 2 elements of B: 2·2=4."
+            },
+            {
+              "prompt": "Is (1,2) the same ordered pair as (2,1)?",
+              "answer": "No.",
+              "solution": "An ordered pair records a first and second coordinate, so reversing them changes the pair."
+            },
+            {
+              "prompt": "How many possible relations are there from a 2-element A to a 3-element B?",
+              "answer": "64.",
+              "solution": "A×B has 2·3=6 pairs; every subset is a relation, so there are 2⁶=64."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "section": "3.2",
+      "title": "Domain, Codomain, and Range",
+      "summary": "The domain contains possible first coordinates, the codomain is the declared target set, and the range contains outputs actually paired with a domain element. The range is always a subset of the codomain.",
+      "videos": [
+        {
+          "id": 402,
+          "url": "https://www.youtube.com/watch?v=BaaC0IOkfWI",
+          "title": "Introduction to Functions (2.3.1)",
+          "summary": "Book-based summary: read the first and second coordinates to identify domain and actual outputs, while keeping the declared codomain separate from the range. The lesson explains function terminology and finding these sets.",
+          "questions": [
+            {
+              "prompt": "For R={(1,a),(2,b),(2,c)}, find the domain.",
+              "answer": "{1,2}.",
+              "solution": "Collect the first coordinates and list each once."
+            },
+            {
+              "prompt": "For the same R, what is its range?",
+              "answer": "{a,b,c}.",
+              "solution": "Collect all second coordinates that actually occur."
+            },
+            {
+              "prompt": "Can the range contain an element outside the codomain?",
+              "answer": "No.",
+              "solution": "Every relation output is selected from the declared target set, so range⊆codomain."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "section": "3.3",
+      "title": "Representing Relations: Matrices and Directed Graphs",
+      "summary": "A zero-one matrix records whether each ordered pair belongs to a relation. A digraph uses vertices for elements and directed edges for related pairs; both representations expose structural properties.",
+      "videos": [
+        {
+          "id": 403,
+          "url": "https://www.youtube.com/watch?v=BVnpn_fo7m4",
+          "title": "Representation of Relations | Matrix, Arrow and Directed graph Representation| Discrete Mathematics ",
+          "summary": "Book-based summary: assign matrix rows and columns to set elements, place 1 exactly where a pair belongs, and draw an arrow for each related pair in a digraph. The lesson demonstrates all three representations.",
+          "questions": [
+            {
+              "prompt": "For R={(a,a),(a,b),(b,b)} on {a,b}, write its matrix in order a,b.",
+              "answer": "[[1,1],[0,1]].",
+              "solution": "Rows give the first coordinate and columns the second; mark the three listed pairs with 1."
+            },
+            {
+              "prompt": "What does a loop at vertex a represent?",
+              "answer": "The pair (a,a) belongs to the relation.",
+              "solution": "A directed edge from a back to itself is exactly a self-related ordered pair."
+            },
+            {
+              "prompt": "What does a matrix entry 0 indicate?",
+              "answer": "The corresponding ordered pair is not in the relation.",
+              "solution": "The zero-one encoding assigns 1 to present pairs and 0 to absent pairs."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "section": "3.4",
+      "title": "Properties of Relations on a Set",
+      "summary": "Reflexivity tests every self-pair; symmetry tests reversed pairs; antisymmetry restricts two-way pairs between distinct elements; transitivity requires a shortcut whenever two relation steps connect.",
+      "videos": [
+        {
+          "id": 404,
+          "url": "https://www.youtube.com/watch?v=uGxPGT6boYQ",
+          "title": "Properties of Relations (9.1.2)",
+          "summary": "Book-based summary: test each relation property against its definition and use a counterexample to disprove a universal property. The lesson covers reflexive, symmetric, antisymmetric, and transitive relations.",
+          "questions": [
+            {
+              "prompt": "Is ≤ on integers reflexive?",
+              "answer": "Yes.",
+              "solution": "For every integer a, a≤a."
+            },
+            {
+              "prompt": "If (a,b) and (b,a) are in an antisymmetric relation, what follows?",
+              "answer": "a=b.",
+              "solution": "Antisymmetry forbids two opposite pairs between distinct elements."
+            },
+            {
+              "prompt": "For transitivity, if (a,b) and (b,c) belong to R, what must belong?",
+              "answer": "(a,c).",
+              "solution": "That direct pair is required whenever the two-step chain exists."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "section": "3.5",
+      "title": "Equivalence Relations and Equivalence Classes",
+      "summary": "An equivalence relation is reflexive, symmetric, and transitive. It groups elements into equivalence classes; those classes are disjoint and together partition the underlying set.",
+      "videos": [
+        {
+          "id": 405,
+          "url": "https://www.youtube.com/watch?v=ZgcTX16borA",
+          "title": "Equivalence Relations (9.5.1)",
+          "summary": "Book-based summary: verify reflexivity, symmetry, and transitivity, then collect all elements equivalent to a chosen one into its class. The lesson includes classes and partitions, including congruence modulo 4.",
+          "questions": [
+            {
+              "prompt": "Under congruence modulo 4, what is the class of 1 in the integers?",
+              "answer": "[…,−7,−3,1,5,9,…], all integers congruent to 1 mod 4.",
+              "solution": "The class contains numbers with remainder 1 when divided by 4."
+            },
+            {
+              "prompt": "Can two distinct equivalence classes overlap?",
+              "answer": "No.",
+              "solution": "If they shared an element, symmetry and transitivity would make their representatives equivalent and the classes equal."
+            },
+            {
+              "prompt": "What three properties define an equivalence relation?",
+              "answer": "Reflexive, symmetric, and transitive.",
+              "solution": "An equivalence relation must satisfy all three properties on its set."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "section": "3.6",
+      "title": "Partial Orders and Hasse Diagrams",
+      "summary": "A partial order is reflexive, antisymmetric, and transitive. A Hasse diagram displays the cover relationships while omitting loops and edges implied by transitivity.",
+      "videos": [
+        {
+          "id": 406,
+          "url": "https://www.youtube.com/watch?v=XJQqDDTNvJA",
+          "title": "Partially Ordered Sets and Hasse Diagrams | Discrete Math",
+          "summary": "Book-based summary: check the three partial-order properties and draw only cover edges, placing larger elements above smaller ones. The lesson develops posets with examples and Hasse diagrams.",
+          "questions": [
+            {
+              "prompt": "Is divisibility on the positive integers antisymmetric?",
+              "answer": "Yes.",
+              "solution": "If a divides b and b divides a for positive integers, then a=b."
+            },
+            {
+              "prompt": "Which relation properties define a partial order?",
+              "answer": "Reflexive, antisymmetric, and transitive.",
+              "solution": "These are exactly the three required axioms for a partial order."
+            },
+            {
+              "prompt": "Why are transitive edges omitted from a Hasse diagram?",
+              "answer": "They are implied by paths of cover edges.",
+              "solution": "The diagram keeps only cover relations to avoid clutter."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "section": "3.7",
+      "title": "Composition and Inverse of Relations",
+      "summary": "The inverse relation reverses every ordered pair. Relation composition links a first element to a final element whenever an intermediate value connects them through both relations.",
+      "videos": [
+        {
+          "id": 407,
+          "url": "https://www.youtube.com/watch?v=1gkUKbrIssY",
+          "title": "Composition of Relations | Discrete Math",
+          "summary": "Book-based summary: reverse pairs to form an inverse, and compose relations by matching the intermediate coordinate. The lesson explains composition and its notation using examples.",
+          "questions": [
+            {
+              "prompt": "If R={(1,a),(2,b)}, what is R⁻¹?",
+              "answer": "{(a,1),(b,2)}.",
+              "solution": "Swap the first and second coordinates in every pair."
+            },
+            {
+              "prompt": "Let R={(1,a),(2,b)} and S={(a,x),(b,y),(b,z)}. How many pairs are in S∘R?",
+              "answer": "3.",
+              "solution": "Match each R output with S inputs: 1 connects to x, and 2 connects to y and z."
+            },
+            {
+              "prompt": "What coordinate must match when composing two relations?",
+              "answer": "The second coordinate of the first step with the first coordinate of the next step.",
+              "solution": "This shared intermediate element makes a two-step path from source to final target."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "section": "3.8",
+      "title": "Functions",
+      "summary": "A function assigns each domain element exactly one output in the codomain. Several domain elements may share an output, and some codomain elements may not occur in the range.",
+      "videos": [
+        {
+          "id": 408,
+          "url": "https://www.youtube.com/watch?v=BaaC0IOkfWI&t=220s",
+          "title": "Introduction to Functions (2.3.1)",
+          "summary": "Book-based summary: decide whether a relation is a function by checking that every domain input has one and only one output. The lesson introduces function notation and representations.",
+          "questions": [
+            {
+              "prompt": "Is {(1,a),(1,b),(2,c)} a function?",
+              "answer": "No.",
+              "solution": "Input 1 is paired with two different outputs, violating uniqueness."
+            },
+            {
+              "prompt": "Can two different inputs map to the same output in a function?",
+              "answer": "Yes.",
+              "solution": "A function requires one output per input, not distinct outputs for distinct inputs."
+            },
+            {
+              "prompt": "What does f(3)=7 state?",
+              "answer": "The function maps input 3 to output 7.",
+              "solution": "The value f(3) is the unique output assigned to domain element 3."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "section": "3.9",
+      "title": "One-to-One, Onto, and Bijective Functions",
+      "summary": "A function is injective when distinct inputs have distinct outputs, surjective when every codomain element is attained, and bijective when it is both. A bijection pairs the two sets exactly.",
+      "videos": [
+        {
+          "id": 409,
+          "url": "https://www.youtube.com/watch?v=plSzGYwo-ew",
+          "title": "One-to-One and Onto Functions (2.3.2)",
+          "summary": "Book-based summary: test injectivity by comparing outputs, test surjectivity against the entire codomain, and combine both conditions for bijectivity. The lesson works examples of all three.",
+          "questions": [
+            {
+              "prompt": "Is f:ℤ→ℤ, f(x)=x² injective?",
+              "answer": "No.",
+              "solution": "f(1)=1 and f(−1)=1 although 1≠−1."
+            },
+            {
+              "prompt": "When is a function onto?",
+              "answer": "When every codomain element is an output.",
+              "solution": "Onto means the range equals the codomain."
+            },
+            {
+              "prompt": "What two properties make a function bijective?",
+              "answer": "Injective and surjective.",
+              "solution": "A bijection is both one-to-one and onto."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "section": "3.10",
+      "title": "Composition and Inverse of Functions",
+      "summary": "Function composition applies one function and then another in the specified order. A function has an inverse function exactly when it is bijective between its domain and codomain.",
+      "videos": [
+        {
+          "id": 410,
+          "url": "https://www.youtube.com/watch?v=aQefXelCN5Y",
+          "title": "Inverse Functions and Composition of Functions (2.3.3)",
+          "summary": "Book-based summary: evaluate compositions from the inside outward and find an inverse by undoing the original mapping. The lesson explains inverse functions, composition, and invertibility.",
+          "questions": [
+            {
+              "prompt": "If f(x)=2x+1 and g(x)=x², find (g∘f)(2).",
+              "answer": "25.",
+              "solution": "First f(2)=5, then g(5)=25."
+            },
+            {
+              "prompt": "Find the inverse of f(x)=3x−6 over the reals.",
+              "answer": "f⁻¹(x)=(x+6)/3.",
+              "solution": "Set y=3x−6, solve x=(y+6)/3, then exchange variable names."
+            },
+            {
+              "prompt": "What condition guarantees an inverse function from the codomain back to the domain?",
+              "answer": "The original function is bijective.",
+              "solution": "Injectivity prevents conflicting inverse outputs; surjectivity ensures every codomain value has a preimage."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "section": "3.11",
+      "title": "Special Functions: Floor, Ceiling, and Modulo",
+      "summary": "The floor function rounds down to the greatest integer not exceeding x; ceiling rounds up to the least integer at least x. Modulo gives the remainder in integer division and supports congruence classes.",
+      "videos": [
+        {
+          "id": 411,
+          "url": "https://www.youtube.com/watch?v=oRn-usD9fX8",
+          "title": "L16: Composition of Functions, Inverse, Floor, Ceiling, MOD Function | SET Theory | Discrete Math's",
+          "summary": "Book-based summary: distinguish floor from ceiling around nonintegers and interpret modulo as a remainder. These definitions are useful in indexing, grouping integers, and arithmetic on residues. The linked lesson covers all three special functions.",
+          "questions": [
+            {
+              "prompt": "Evaluate ⌊−1.2⌋.",
+              "answer": "−2.",
+              "solution": "Floor is the greatest integer less than or equal to −1.2; that integer is −2."
+            },
+            {
+              "prompt": "Evaluate ⌈3.1⌉.",
+              "answer": "4.",
+              "solution": "Ceiling is the least integer greater than or equal to 3.1."
+            },
+            {
+              "prompt": "Find 17 MOD 5.",
+              "answer": "2.",
+              "solution": "17=3·5+2, so the remainder is 2."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "section": "4.1",
+      "title": "Properties of Relations",
+      "summary": "Representations make relation tests concrete: diagonal entries encode reflexivity, mirrored pairs encode symmetry, and two-step paths test transitivity. Counterexamples efficiently disprove properties.",
+      "videos": [
+        {
+          "id": 412,
+          "url": "https://www.youtube.com/watch?v=uGxPGT6boYQ&t=895s",
+          "title": "Properties of Relations (9.1.2)",
+          "summary": "Book-based summary: use ordered pairs, matrices, or digraphs to test reflexivity, symmetry, antisymmetry, and transitivity. The linked lesson gives a sequence of worked property checks.",
+          "questions": [
+            {
+              "prompt": "What must every diagonal entry of a relation matrix be for reflexivity?",
+              "answer": "1.",
+              "solution": "Every pair (a,a) must be present, and diagonal entries encode those self-pairs."
+            },
+            {
+              "prompt": "How can one disprove symmetry?",
+              "answer": "Find (a,b) in R while (b,a) is absent.",
+              "solution": "A single missing reverse pair is a counterexample to the universal symmetry condition."
+            },
+            {
+              "prompt": "What graph pattern can disprove transitivity?",
+              "answer": "A→B and B→C with no A→C edge.",
+              "solution": "Those two edges trigger the required shortcut edge under transitivity."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "section": "4.2",
+      "title": "Properties of Functions and Counting Rules",
+      "summary": "For finite sets, injective and surjective mappings constrain set sizes; equal-sized finite sets make injection, surjection, and bijection closely related. The number of functions from an m-element set to an n-element set is nᵐ.",
+      "videos": [
+        {
+          "id": 413,
+          "url": "https://www.youtube.com/watch?v=plSzGYwo-ew&t=350s",
+          "title": "One-to-One and Onto Functions (2.3.2)",
+          "summary": "Book-based summary: use injectivity, surjectivity, and finite cardinalities to count or classify functions. The lesson demonstrates how these properties distinguish mappings.",
+          "questions": [
+            {
+              "prompt": "How many functions are there from a 3-element set to a 2-element set?",
+              "answer": "8.",
+              "solution": "Each of 3 inputs has 2 independent output choices, so 2³=8."
+            },
+            {
+              "prompt": "How many bijections are there from a 4-element set to itself?",
+              "answer": "24.",
+              "solution": "Choose distinct images in order: 4·3·2·1=4!."
+            },
+            {
+              "prompt": "If two finite sets have the same size, what does an injective map between them imply?",
+              "answer": "It is also surjective and therefore bijective.",
+              "solution": "Distinct images already use as many codomain elements as the set contains, leaving none unused."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "section": "4.3",
+      "title": "Composition and Inverse Rules",
+      "summary": "Composition is associative but generally not commutative; inverse composition reverses order. Composing a bijection with its inverse returns the identity function on the corresponding set.",
+      "videos": [
+        {
+          "id": 414,
+          "url": "https://www.youtube.com/watch?v=aQefXelCN5Y&t=400s",
+          "title": "Inverse Functions and Composition of Functions (2.3.3)",
+          "summary": "Book-based summary: track the order of function application, use identity functions to verify inverse pairs, and remember that inverting a composition reverses the factors. The lesson demonstrates composition and inverse calculations.",
+          "questions": [
+            {
+              "prompt": "If f and g are functions, is g∘f generally equal to f∘g?",
+              "answer": "No.",
+              "solution": "Composition order can change the intermediate input and therefore the final output."
+            },
+            {
+              "prompt": "If g=f⁻¹, what is g∘f on the domain of f?",
+              "answer": "The identity function.",
+              "solution": "Apply f and then undo it with its inverse, returning each input unchanged."
+            },
+            {
+              "prompt": "What is the inverse of f∘g when both are invertible?",
+              "answer": "g⁻¹∘f⁻¹.",
+              "solution": "Undo the last-applied function first, so the inverse factors appear in reverse order."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

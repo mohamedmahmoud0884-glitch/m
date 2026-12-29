@@ -1,0 +1,456 @@
+{
+  "title": "Chapter 2: Sequences, Algorithms, and Pseudocode",
+  "summary": "Follow the book from ordered numeric sequences and summation through algorithm design, pseudocode, conditions, loops, and small procedures. The chapter connects mathematical patterns to precise computational steps.",
+  "topics": [
+    {
+      "section": "3.1",
+      "title": "Sequences",
+      "summary": "A sequence is an ordered list whose positions are indexed. Order and repeated terms matter, unlike in a set; finite and infinite sequences can be described by explicit rules.",
+      "videos": [
+        {
+          "id": 201,
+          "url": "https://www.youtube.com/watch?v=m15RlT47lNg",
+          "title": "Introduction to Sequences in Discrete Math",
+          "summary": "Book-based summary: define a sequence by its ordered terms and index, distinguish finite from infinite sequences, and use a rule to find a requested term. The lesson introduces sequences and arithmetic and geometric patterns.",
+          "questions": [
+            {
+              "prompt": "For aₙ=2n+1, find a₄.",
+              "answer": "9.",
+              "solution": "Substitute n=4: a₄=2(4)+1=9."
+            },
+            {
+              "prompt": "Is (2,2,5) the same sequence as (2,5,2)?",
+              "answer": "No.",
+              "solution": "A sequence is ordered; the terms at positions 2 and 3 differ."
+            },
+            {
+              "prompt": "Give the next term: 4, 7, 10, 13, …",
+              "answer": "16.",
+              "solution": "Each term increases by 3, so 13+3=16."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "section": "3.2",
+      "title": "Arithmetic Sequences",
+      "summary": "An arithmetic sequence has a constant difference d between consecutive terms. Its nth term is aₙ=a₁+(n−1)d, so the starting value and step determine the sequence.",
+      "videos": [
+        {
+          "id": 202,
+          "url": "https://www.youtube.com/watch?v=x2Ul4NtyoHw",
+          "title": "Introduction to Sequences (2.4.1)",
+          "summary": "Book-based summary: find the common difference, use the first term and index to calculate a term, and check the formula by generating early terms. The lesson covers arithmetic sequences within discrete mathematics.",
+          "questions": [
+            {
+              "prompt": "Find a₁₂ for an arithmetic sequence with a₁=5 and d=3.",
+              "answer": "38.",
+              "solution": "a₁₂=5+(12−1)3=5+33=38."
+            },
+            {
+              "prompt": "What is d for 20, 17, 14, 11, …?",
+              "answer": "−3.",
+              "solution": "Subtract consecutive terms: 17−20=−3, and the same difference continues."
+            },
+            {
+              "prompt": "Write an explicit formula for 8, 13, 18, 23, …",
+              "answer": "aₙ=8+5(n−1), equivalently 5n+3.",
+              "solution": "The first term is 8 and the common difference is 5; substitute them into aₙ=a₁+(n−1)d."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "section": "3.3",
+      "title": "Geometric Sequences",
+      "summary": "A geometric sequence multiplies each term by a constant ratio r. The explicit rule aₙ=a₁rⁿ⁻¹ supports direct calculation and distinguishes multiplicative growth from constant-difference growth.",
+      "videos": [
+        {
+          "id": 203,
+          "url": "https://www.youtube.com/watch?v=8a1a5A3CfdQ",
+          "title": "Explicit & recursive formulas for geometric sequences | High School Math | Khan Academy",
+          "summary": "Book-based summary: identify the common ratio and use it to form explicit or recursive rules. The linked Khan Academy lesson demonstrates both forms for geometric sequences.",
+          "questions": [
+            {
+              "prompt": "Find a₆ when a₁=3 and r=2.",
+              "answer": "96.",
+              "solution": "a₆=3·2⁵=3·32=96."
+            },
+            {
+              "prompt": "Find the common ratio of 81, 27, 9, 3, …",
+              "answer": "1/3.",
+              "solution": "Divide a term by the preceding term: 27/81=1/3."
+            },
+            {
+              "prompt": "Is 4, 8, 12, 16, … geometric with a fixed ratio?",
+              "answer": "No; it is arithmetic.",
+              "solution": "The differences are all 4, while consecutive ratios are not constant."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "section": "3.4",
+      "title": "Recursive Sequences and Explicit Formulas",
+      "summary": "A recursive definition gives initial term(s) and a rule for obtaining later terms. An explicit formula calculates a term directly from its index; each representation is useful for a different task.",
+      "videos": [
+        {
+          "id": 204,
+          "url": "https://www.youtube.com/watch?v=QaAQ-bKCUME",
+          "title": "Recurrence Relations (2.4.2)",
+          "summary": "Book-based summary: start from the supplied initial values and apply the recurrence carefully; compare this step-by-step process with a closed formula when available. The lesson explains recurrence relations and iteration.",
+          "questions": [
+            {
+              "prompt": "Given a₁=2 and aₙ=3aₙ₋₁−1, find a₃.",
+              "answer": "14.",
+              "solution": "a₂=3(2)−1=5; then a₃=3(5)−1=14."
+            },
+            {
+              "prompt": "What two ingredients are needed to define a sequence recursively?",
+              "answer": "Initial value(s) and a recurrence rule.",
+              "solution": "The initial values start the process, and the rule determines each later term from earlier terms."
+            },
+            {
+              "prompt": "For F₁=F₂=1 and Fₙ=Fₙ₋₁+Fₙ₋₂, find F₅.",
+              "answer": "5.",
+              "solution": "The sequence begins 1,1,2,3,5, so F₅=5."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "section": "3.5",
+      "title": "Summation Notation",
+      "summary": "Sigma notation compactly represents a sum over indexed terms. The lower and upper limits specify which indices are included, and the expression after sigma is evaluated for each one.",
+      "videos": [
+        {
+          "id": 205,
+          "url": "https://youtu.be/w9zIex42wnY",
+          "title": "Summations and Sigma Notation (2.4.3)",
+          "summary": "Book-based summary: expand the sigma expression by substituting every integer index from the lower limit through the upper limit, then add the resulting terms. The video covers writing sequence sums in sigma notation and evaluating them.",
+          "questions": [
+            {
+              "prompt": "Evaluate Σ(k=1 to 4) k².",
+              "answer": "30.",
+              "solution": "Substitute k=1,2,3,4: 1²+2²+3²+4²=1+4+9+16=30."
+            },
+            {
+              "prompt": "How many terms are in Σ(k=3 to 8) aₖ?",
+              "answer": "6.",
+              "solution": "Count inclusively: 8−3+1=6 indices."
+            },
+            {
+              "prompt": "Evaluate Σ(k=1 to 5) (2k+1).",
+              "answer": "35.",
+              "solution": "The terms are 3,5,7,9,11; their sum is 35."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "section": "3.6",
+      "title": "What Is an Algorithm?",
+      "summary": "An algorithm is a finite, unambiguous sequence of effective instructions that maps valid input to the intended output. The book emphasizes input, output, definiteness, finiteness, effectiveness, and correctness.",
+      "videos": [
+        {
+          "id": 206,
+          "url": "https://www.youtube.com/watch?v=oAEjrhiOK_o",
+          "title": "What is an Algorithm - Algorithms in Discrete Mathematics & Java, C++, Using Flowchart & Pseudocode",
+          "summary": "Book-based summary: an algorithm describes exact steps from input to output and must terminate with a correct result. The video introduces algorithms and their representation with flowcharts and pseudocode.",
+          "questions": [
+            {
+              "prompt": "Which algorithm property requires that execution eventually stops?",
+              "answer": "Finiteness.",
+              "solution": "Finiteness means the procedure completes after a finite number of steps."
+            },
+            {
+              "prompt": "An algorithm returns the wrong maximum for one valid list. Which property fails?",
+              "answer": "Correctness.",
+              "solution": "Correctness requires the intended output for every valid input."
+            },
+            {
+              "prompt": "Why is “repeat forever” not a valid terminating algorithm?",
+              "answer": "It violates finiteness.",
+              "solution": "The steps do not end after a finite number of operations."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "section": "3.7",
+      "title": "Pseudocode: Variables, Assignment, Input, and Output",
+      "summary": "Pseudocode records algorithm logic in a language-independent, structured form. Variables store values, assignment updates them, and INPUT and OUTPUT make the data flow explicit.",
+      "videos": [
+        {
+          "id": 207,
+          "url": "https://www.youtube.com/watch?v=lhELGQAV4gg&t=700s",
+          "title": "Flow of Program - Flowcharts & Pseudocode",
+          "summary": "Book-based summary: read an assignment arrow as storing a newly computed value, then trace updates in order. Input, processing, and output blocks make a procedure’s data flow explicit; the linked lesson explains flowcharts and pseudocode.",
+          "questions": [
+            {
+              "prompt": "Trace x←4; y←x+3; x←y×2. What are the final values?",
+              "answer": "x=14 and y=7.",
+              "solution": "After the first line x=4; then y=7; finally x is overwritten with 7×2=14."
+            },
+            {
+              "prompt": "What does x←x+1 mean in pseudocode?",
+              "answer": "Increase the current value of x by 1 and store it back.",
+              "solution": "Evaluate the right side using the old x, then assign the result to x."
+            },
+            {
+              "prompt": "What does OUTPUT total do?",
+              "answer": "Displays or returns the value stored in total as output.",
+              "solution": "OUTPUT sends the computed value out of the algorithm rather than changing the variable."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "section": "3.8",
+      "title": "Conditions: IF, IF–ELSE, and Nested Conditions",
+      "summary": "A condition chooses which instructions run. IF can skip a block, IF–ELSE selects one of two paths, and nested conditions place a decision inside another branch.",
+      "videos": [
+        {
+          "id": 208,
+          "url": "https://www.youtube.com/watch?v=lhELGQAV4gg&t=80s",
+          "title": "Flow of Program - Flowcharts & Pseudocode",
+          "summary": "Book-based summary: a decision tests a Boolean condition and follows the matching branch; nested tests must be ordered so earlier cases do not capture later ones. The lesson illustrates conditions in flowcharts and pseudocode.",
+          "questions": [
+            {
+              "prompt": "If n=9, what does IF n MOD 2=0 THEN output?",
+              "answer": "The ELSE branch outputs “odd”.",
+              "solution": "9 MOD 2=1, so the equality to zero is false and execution takes ELSE."
+            },
+            {
+              "prompt": "A grade rule checks score≥80 before score≥90. What can go wrong for score 95?",
+              "answer": "It may be assigned the lower grade first.",
+              "solution": "The broad condition score≥80 is already true, so the more specific ≥90 branch is never reached."
+            },
+            {
+              "prompt": "What is the purpose of ELSE?",
+              "answer": "It provides the alternate branch when the IF condition is false.",
+              "solution": "Only one of the true and false paths is selected based on the condition."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "section": "3.9",
+      "title": "FOR Loops",
+      "summary": "A FOR loop repeats a known number of times across a specified index range. When both endpoints are included, the body runs end−start+1 times.",
+      "videos": [
+        {
+          "id": 209,
+          "url": "https://www.youtube.com/watch?v=eSYeHlwDCNA",
+          "title": "Computer Science Basics: Sequences, Selections, and Loops",
+          "summary": "Book-based summary: use a FOR loop when the iteration range or count is known, and check whether the endpoint is included to avoid off-by-one errors. The video introduces selection and loop structures.",
+          "questions": [
+            {
+              "prompt": "How many times does FOR i←3 TO 9 run when both endpoints are included?",
+              "answer": "7 times.",
+              "solution": "Count the integers 3,4,5,6,7,8,9, or compute 9−3+1=7."
+            },
+            {
+              "prompt": "What values does FOR i←2 TO 5 take?",
+              "answer": "2, 3, 4, and 5.",
+              "solution": "The loop visits each integer in the inclusive range from 2 through 5."
+            },
+            {
+              "prompt": "A loop must process n items indexed 1 through n. What is the proper inclusive upper bound?",
+              "answer": "n.",
+              "solution": "Using n−1 would omit the final item; including n gives exactly n iterations."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "section": "3.10",
+      "title": "WHILE Loops",
+      "summary": "A WHILE loop checks a condition before each pass and repeats while it remains true. Its body must update relevant state so the condition can eventually become false.",
+      "videos": [
+        {
+          "id": 210,
+          "url": "https://www.youtube.com/watch?v=lhELGQAV4gg&t=500s",
+          "title": "Flow of Program - Flowcharts & Pseudocode",
+          "summary": "Book-based summary: a WHILE loop may execute zero times if its condition starts false, and it must make progress toward termination. The linked lesson covers loop logic in flowcharts and pseudocode.",
+          "questions": [
+            {
+              "prompt": "If a WHILE condition is false before the first check, how many times does the body run?",
+              "answer": "Zero times.",
+              "solution": "WHILE tests its condition before entering the body."
+            },
+            {
+              "prompt": "Starting with n=40, repeatedly set n←n DIV 2 while n>1. How many passes occur?",
+              "answer": "5 passes.",
+              "solution": "The values after each pass are 20,10,5,2,1; then n>1 is false."
+            },
+            {
+              "prompt": "What causes an infinite WHILE loop when its condition stays true?",
+              "answer": "The loop body never changes state in a way that makes the condition false.",
+              "solution": "Without a terminating state change, the precondition remains true on every check."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "section": "3.11",
+      "title": "Counters and Accumulators",
+      "summary": "A counter tracks how many events occur, often by adding one. An accumulator builds a running total or product; initialize it before the loop and update it only at the intended points.",
+      "videos": [
+        {
+          "id": 211,
+          "url": "https://www.youtube.com/watch?v=eSYeHlwDCNA&t=900s",
+          "title": "Computer Science Basics: Sequences, Selections, and Loops",
+          "summary": "Book-based summary: initialize counters and totals before iteration, update them under the correct condition, and trace their values after each pass. The video provides loop and algorithm examples that use this pattern.",
+          "questions": [
+            {
+              "prompt": "For L=[4,−2,7,0,5], count positive values and sum them. What are the results?",
+              "answer": "Count=3 and total=16.",
+              "solution": "Positive values are 4,7,5. There are three, and 4+7+5=16."
+            },
+            {
+              "prompt": "What is the usual initial value for a sum accumulator?",
+              "answer": "0.",
+              "solution": "Adding values to zero preserves the sum of the items seen so far."
+            },
+            {
+              "prompt": "Why should total←0 be outside the loop?",
+              "answer": "Otherwise it resets on each pass and loses the running total.",
+              "solution": "Initialize once before iteration, then update the same stored total during each pass."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "section": "3.12",
+      "title": "Functions and Procedures",
+      "summary": "A function or procedure packages named steps and may accept parameters. A function can return a result; a procedure may perform an action without returning a value.",
+      "videos": [
+        {
+          "id": 212,
+          "url": "https://www.youtube.com/watch?v=nLRL_NcnK-4",
+          "title": "Harvard CS50’s Introduction to Programming with Python – Full University Course",
+          "summary": "Book-based summary: define a named block, pass inputs through parameters, call it with arguments, and use a returned value when needed. The linked CS50 lesson covers functions, parameters, and return values.",
+          "questions": [
+            {
+              "prompt": "A function receives x and returns x². What is its result for x=5?",
+              "answer": "25.",
+              "solution": "Substitute 5 into the function rule: 5²=25."
+            },
+            {
+              "prompt": "What is a parameter?",
+              "answer": "A named input used by a function or procedure.",
+              "solution": "The caller supplies an argument, which is available inside the named block through its parameter."
+            },
+            {
+              "prompt": "What does RETURN 12 do in a function?",
+              "answer": "Sends the value 12 back to the caller.",
+              "solution": "The caller can use the returned result in a later expression or assignment."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "section": "4.1",
+      "title": "Sequence and Summation Formulas",
+      "summary": "Arithmetic and geometric nth-term rules provide direct access to terms, while finite-sum formulas compute totals efficiently. Sigma notation also expresses these totals compactly.",
+      "videos": [
+        {
+          "id": 213,
+          "url": "https://www.youtube.com/watch?v=lj_X9JVSF8k",
+          "title": "Arithmetic Sequences: A Formula for the ' n - th ' Term",
+          "summary": "Book-based summary: use the arithmetic rule aₙ=a₁+(n−1)d and the appropriate finite-sum identity after identifying the first term, last term, and number of terms. The linked lesson focuses on the nth-term formula.",
+          "questions": [
+            {
+              "prompt": "Find the 10th term of 3,7,11,…",
+              "answer": "39.",
+              "solution": "Here a₁=3 and d=4, so a₁₀=3+9·4=39."
+            },
+            {
+              "prompt": "Find the sum of the first 10 positive integers.",
+              "answer": "55.",
+              "solution": "Use n(n+1)/2: 10·11/2=55."
+            },
+            {
+              "prompt": "What is the sum of the first n terms of an arithmetic sequence?",
+              "answer": "Sₙ=n(a₁+aₙ)/2.",
+              "solution": "Pairing the first and last terms gives equal endpoint sums; there are n terms, so halve n times their endpoint sum."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "section": "4.2",
+      "title": "Pseudocode Constructs",
+      "summary": "The chapter’s pseudocode rules standardize assignment, comparison, arithmetic, input/output, conditions, iteration, and named procedures so an algorithm can be traced consistently.",
+      "videos": [
+        {
+          "id": 214,
+          "url": "https://www.youtube.com/watch?v=lhELGQAV4gg&t=1200s",
+          "title": "Flow of Program - Flowcharts & Pseudocode",
+          "summary": "Book-based summary: identify each construct by its job—assignment stores a value, a condition selects a path, a loop repeats steps, and input/output exchanges data. The video demonstrates pseudocode constructs alongside flowcharts.",
+          "questions": [
+            {
+              "prompt": "Which construct stores a computed value in a variable?",
+              "answer": "Assignment.",
+              "solution": "An assignment evaluates its right-hand expression and stores the result under the variable on the left."
+            },
+            {
+              "prompt": "Which pseudocode construct chooses between two paths?",
+              "answer": "IF–ELSE.",
+              "solution": "The condition is tested; the true branch or the alternate branch executes."
+            },
+            {
+              "prompt": "What does MOD return?",
+              "answer": "The remainder after integer division.",
+              "solution": "For example, 17 MOD 5=2 because 17=3·5+2."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "section": "4.3",
+      "title": "Choosing the Right Loop",
+      "summary": "Choose FOR when the iteration count or index range is known in advance; choose WHILE when repetition depends on a condition and the number of passes is not known beforehand.",
+      "videos": [
+        {
+          "id": 215,
+          "url": "https://www.youtube.com/watch?v=eSYeHlwDCNA&t=1200s",
+          "title": "Computer Science Basics: Sequences, Selections, and Loops",
+          "summary": "Book-based summary: compare fixed-range repetition with condition-controlled repetition, then verify the loop’s stopping condition and endpoint behavior. The linked lesson introduces loop selection and control flow.",
+          "questions": [
+            {
+              "prompt": "Which loop is a natural choice for processing exactly 20 indexed items?",
+              "answer": "FOR.",
+              "solution": "The number of iterations is known, so a bounded FOR loop expresses it directly."
+            },
+            {
+              "prompt": "Which loop fits “keep reading until the user enters quit”?",
+              "answer": "WHILE.",
+              "solution": "The stopping point depends on input and is not known before the loop begins."
+            },
+            {
+              "prompt": "What should be checked when selecting a loop?",
+              "answer": "Whether the iteration count is known, how the condition changes, and whether the endpoint is included.",
+              "solution": "These checks determine the loop form and prevent infinite loops and off-by-one errors."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

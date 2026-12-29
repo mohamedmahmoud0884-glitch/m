@@ -1,0 +1,336 @@
+{
+  "title": "Chapter 5: Semigroups",
+  "summary": "Study binary operations and their algebraic laws, then build semigroups and monoids, including strings under concatenation. Substructures, structure-preserving maps, powers, and idempotents complete the chapter.",
+  "topics": [
+    {
+      "section": "3.1",
+      "title": "Binary Operations and Closure",
+      "summary": "A binary operation on S combines every ordered pair of elements of S and returns an element of S. Closure is essential: an operation that sometimes leaves S is not a binary operation on S.",
+      "videos": [
+        {
+          "id": 501,
+          "url": "https://www.youtube.com/watch?v=rx3vupXQZ3U",
+          "title": "Semi group & Monoid | Algebraic System (Part 1) KTU S3 DCS",
+          "summary": "Book-based summary: check that each pair of inputs has a defined output and that the output remains in the set. The lesson introduces algebraic systems, operations, semigroups, and monoids.",
+          "questions": [
+            {
+              "prompt": "Is subtraction closed on the positive integers?",
+              "answer": "No.",
+              "solution": "For example, 2−5=−3 is not a positive integer."
+            },
+            {
+              "prompt": "What makes an operation binary on S?",
+              "answer": "It maps every pair in S×S to one element of S.",
+              "solution": "The operation must be defined for every ordered input pair and remain within S."
+            },
+            {
+              "prompt": "Is addition closed on the integers?",
+              "answer": "Yes.",
+              "solution": "The sum of any two integers is an integer."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "section": "3.2",
+      "title": "Operation Tables",
+      "summary": "An operation table records the result for each ordered pair of elements. Row and column labels show how to evaluate products and inspect identity, commutativity, or other properties.",
+      "videos": [
+        {
+          "id": 502,
+          "url": "https://www.youtube.com/watch?v=OI0ZPMF1y2Q&t=80s",
+          "title": "Binary Operation & Group Theory | Semigroup, Monoid, Group | Discrete Mathematics | MAKAUT",
+          "summary": "Book-based summary: locate the row and column for the input pair, read the output, and use the table’s symmetry or special rows to test algebraic properties. The lesson introduces operations with examples.",
+          "questions": [
+            {
+              "prompt": "In an operation table, how do you find a*b?",
+              "answer": "Read the entry in row a and column b.",
+              "solution": "The row gives the first operand and the column the second operand."
+            },
+            {
+              "prompt": "What table pattern indicates commutativity?",
+              "answer": "The table is symmetric across its main diagonal.",
+              "solution": "a*b and b*a appear in mirrored cells and must be equal for every pair."
+            },
+            {
+              "prompt": "What does a row of unchanged labels indicate for candidate e?",
+              "answer": "It may show e is a left or right identity, depending on its row/column position.",
+              "solution": "Check whether combining e with every element returns that element in both operand orders."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "section": "3.3",
+      "title": "Associativity, Commutativity, Identity, and Idempotents",
+      "summary": "Associativity changes grouping without changing order; commutativity swaps the operands; an identity leaves each element unchanged; an idempotent element satisfies a*a=a.",
+      "videos": [
+        {
+          "id": 503,
+          "url": "https://www.youtube.com/watch?v=OI0ZPMF1y2Q&t=240s",
+          "title": "Binary Operation & Group Theory | Semigroup, Monoid, Group | Discrete Mathematics | MAKAUT",
+          "summary": "Book-based summary: test each law with its exact quantifiers and distinguish regrouping from swapping. The lesson develops the standard operation properties used to define algebraic structures.",
+          "questions": [
+            {
+              "prompt": "Is integer addition associative?",
+              "answer": "Yes.",
+              "solution": "For all integers a,b,c, (a+b)+c=a+(b+c)."
+            },
+            {
+              "prompt": "Is integer subtraction commutative?",
+              "answer": "No.",
+              "solution": "For example, 7−2=5 while 2−7=−5."
+            },
+            {
+              "prompt": "In (ℤ₆, multiplication mod 6), is 3 idempotent?",
+              "answer": "Yes.",
+              "solution": "3×3=9, and 9 mod 6=3."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "section": "3.4",
+      "title": "Semigroups and Monoids",
+      "summary": "A semigroup is a set with a closed associative binary operation. A monoid is a semigroup that also has an identity element, which must work on both sides.",
+      "videos": [
+        {
+          "id": 504,
+          "url": "https://www.youtube.com/watch?v=rx3vupXQZ3U&t=500s",
+          "title": "Semi group & Monoid | Algebraic System (Part 1) KTU S3 DCS",
+          "summary": "Book-based summary: establish closure and associativity for a semigroup, then check for a two-sided identity to obtain a monoid. The linked lecture explicitly covers semigroups and monoids.",
+          "questions": [
+            {
+              "prompt": "Is (ℤ,+) a monoid?",
+              "answer": "Yes, with identity 0.",
+              "solution": "Integer addition is closed and associative, and 0+a=a+0=a."
+            },
+            {
+              "prompt": "Why is (positive integers, +) not a monoid?",
+              "answer": "It has no additive identity in the set.",
+              "solution": "The required identity is 0, which is not a positive integer."
+            },
+            {
+              "prompt": "What extra property does a monoid have beyond a semigroup?",
+              "answer": "A two-sided identity element.",
+              "solution": "Both structures require a closed associative operation; only a monoid requires identity."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "section": "3.5",
+      "title": "The Free Monoid of Strings",
+      "summary": "All finite strings over an alphabet form a monoid under concatenation. Concatenation is associative, and the empty string is its identity; generally it is not commutative.",
+      "videos": [
+        {
+          "id": 505,
+          "url": "https://www.youtube.com/watch?v=rx3vupXQZ3U&t=900s",
+          "title": "Semi group & Monoid | Algebraic System (Part 1) KTU S3 DCS",
+          "summary": "Book-based summary: concatenate strings by placing one after another, use the empty string as identity, and preserve order because concatenation is generally noncommutative. This applies the monoid definition to strings.",
+          "questions": [
+            {
+              "prompt": "What is the identity string for concatenation?",
+              "answer": "The empty string ε.",
+              "solution": "For every string w, εw=wε=w."
+            },
+            {
+              "prompt": "Compute “ab” concatenated with “c”.",
+              "answer": "“abc”.",
+              "solution": "Concatenation appends the second string after the first."
+            },
+            {
+              "prompt": "Is string concatenation commutative?",
+              "answer": "No, in general.",
+              "solution": "For example, “ab”·“c”=“abc”, while “c”·“ab”=“cab”."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "section": "3.6",
+      "title": "Subsemigroups and Submonoids",
+      "summary": "A subsemigroup is a nonempty subset closed under the inherited operation. A submonoid is a subsemigroup that contains the ambient monoid’s identity and uses it as its identity.",
+      "videos": [
+        {
+          "id": 506,
+          "url": "https://www.youtube.com/watch?v=rx3vupXQZ3U&t=1200s",
+          "title": "Semi group & Monoid | Algebraic System (Part 1) KTU S3 DCS",
+          "summary": "Book-based summary: test closure inside the subset, and for a submonoid also verify that the required identity is included. The lesson discusses algebraic substructures alongside semigroups and monoids.",
+          "questions": [
+            {
+              "prompt": "Is the even integers a subsemigroup of (ℤ,+)?",
+              "answer": "Yes.",
+              "solution": "The sum of two even integers is even, so the subset is closed under addition."
+            },
+            {
+              "prompt": "Is the positive integers a submonoid of (ℤ,+)?",
+              "answer": "No.",
+              "solution": "They omit the identity 0, so they cannot be a submonoid under addition."
+            },
+            {
+              "prompt": "What must be checked first for a candidate subsemigroup?",
+              "answer": "Closure under the inherited operation.",
+              "solution": "For every two members of the subset, their operation result must also belong to it."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "section": "3.7",
+      "title": "Homomorphisms and Isomorphisms",
+      "summary": "A homomorphism preserves the operation: mapping a product gives the product of mapped elements. An isomorphism is a bijective homomorphism, showing that two structures have the same algebraic form.",
+      "videos": [
+        {
+          "id": 507,
+          "url": "https://www.youtube.com/watch?v=rx3vupXQZ3U&t=1500s",
+          "title": "Semi group & Monoid | Algebraic System (Part 1) KTU S3 DCS",
+          "summary": "Book-based summary: test a map by checking operation preservation for every pair; add bijectivity to identify an isomorphism. The linked lesson introduces homomorphisms in algebraic systems.",
+          "questions": [
+            {
+              "prompt": "For φ(n)=2n from (ℤ,+) to (ℤ,+), does φ preserve addition?",
+              "answer": "Yes.",
+              "solution": "φ(a+b)=2(a+b)=2a+2b=φ(a)+φ(b)."
+            },
+            {
+              "prompt": "What extra condition turns a homomorphism into an isomorphism?",
+              "answer": "It must be bijective.",
+              "solution": "A bijective operation-preserving map pairs the structures exactly while preserving their operation."
+            },
+            {
+              "prompt": "If φ(a*b)=φ(a)*φ(b) for all a,b, what property does φ have?",
+              "answer": "It is a homomorphism.",
+              "solution": "Preserving the binary operation is the defining homomorphism condition."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "section": "3.8",
+      "title": "Powers and Idempotents",
+      "summary": "Powers repeat an element under an associative operation, with aⁿ formed from n copies of a. Idempotents satisfy a²=a, so repeated positive powers remain equal to that element.",
+      "videos": [
+        {
+          "id": 508,
+          "url": "https://www.youtube.com/watch?v=OI0ZPMF1y2Q&t=720s",
+          "title": "Binary Operation & Group Theory | Semigroup, Monoid, Group | Discrete Mathematics | MAKAUT",
+          "summary": "Book-based summary: define powers by repeated operation, use associativity to regroup them, and check idempotence by comparing a² with a. These are recurring tools in finite algebraic structures.",
+          "questions": [
+            {
+              "prompt": "If a²=a in a semigroup, what is a³?",
+              "answer": "a.",
+              "solution": "a³=a²*a=a*a=a."
+            },
+            {
+              "prompt": "In (ℤ₅,+₅), what is 3+₅3?",
+              "answer": "1.",
+              "solution": "3+3=6, and 6 mod 5=1."
+            },
+            {
+              "prompt": "What equation defines an idempotent element?",
+              "answer": "a*a=a.",
+              "solution": "Applying the operation to the element with itself leaves it unchanged."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "section": "4.1",
+      "title": "Properties of Operations",
+      "summary": "Closure, associativity, commutativity, identities, and idempotence are independent properties. Identify each directly from its definition instead of inferring one law from another.",
+      "videos": [
+        {
+          "id": 509,
+          "url": "https://www.youtube.com/watch?v=OI0ZPMF1y2Q&t=960s",
+          "title": "Binary Operation & Group Theory | Semigroup, Monoid, Group | Discrete Mathematics | MAKAUT",
+          "summary": "Book-based summary: test each operation law separately using a definition or counterexample. The lecture surveys the properties that organize semigroups, monoids, and groups.",
+          "questions": [
+            {
+              "prompt": "Does associativity imply commutativity?",
+              "answer": "No.",
+              "solution": "String concatenation is associative but not commutative."
+            },
+            {
+              "prompt": "Is multiplication on ℤ closed?",
+              "answer": "Yes.",
+              "solution": "The product of any two integers is an integer."
+            },
+            {
+              "prompt": "What must be true of identity e?",
+              "answer": "e*a=a and a*e=a for every a.",
+              "solution": "Identity must leave each element unchanged from both sides."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "section": "4.2",
+      "title": "The Hierarchy of Structures",
+      "summary": "Algebraic structures add axioms in stages: a semigroup requires an associative operation, a monoid adds identity, and a group adds inverses. Extra commutativity gives an Abelian group.",
+      "videos": [
+        {
+          "id": 510,
+          "url": "https://www.youtube.com/watch?v=OI0ZPMF1y2Q&t=1500s",
+          "title": "Binary Operation & Group Theory | Semigroup, Monoid, Group | Discrete Mathematics | MAKAUT",
+          "summary": "Book-based summary: compare structures by the additional properties each one requires and verify all earlier axioms remain in force. The lesson presents the hierarchy from operations to groups.",
+          "questions": [
+            {
+              "prompt": "What property distinguishes a monoid from a semigroup?",
+              "answer": "A monoid has an identity.",
+              "solution": "Both require closure and associativity; identity is the additional monoid axiom."
+            },
+            {
+              "prompt": "What extra axiom turns a monoid into a group?",
+              "answer": "Every element has an inverse.",
+              "solution": "A group is a monoid in which each element can combine with an inverse to yield identity."
+            },
+            {
+              "prompt": "What is an Abelian group?",
+              "answer": "A group whose operation is commutative.",
+              "solution": "It satisfies all group axioms plus a*b=b*a for all elements."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "section": "4.3",
+      "title": "Basic Theorems and Counting Facts",
+      "summary": "An operation on a finite n-element set is determined by one of n outputs for each of n² input pairs, giving nⁿ² binary operations. Identities are unique, and structure-preserving maps obey their defining laws.",
+      "videos": [
+        {
+          "id": 511,
+          "url": "https://www.youtube.com/watch?v=OI0ZPMF1y2Q&t=1800s",
+          "title": "Binary Operation & Group Theory | Semigroup, Monoid, Group | Discrete Mathematics | MAKAUT",
+          "summary": "Book-based summary: count operation tables by choosing an output independently for each ordered input pair, and use the operation laws to prove uniqueness and preservation facts. The linked lesson reviews core algebraic structure results.",
+          "questions": [
+            {
+              "prompt": "How many binary operations exist on a 2-element set?",
+              "answer": "16.",
+              "solution": "There are 2²=4 ordered input pairs, with 2 output choices each: 2⁴=16."
+            },
+            {
+              "prompt": "Can a monoid have two distinct identity elements?",
+              "answer": "No.",
+              "solution": "If e and f are identities, e=e*f=f, so they must be equal."
+            },
+            {
+              "prompt": "How many entries are in an operation table for an n-element set?",
+              "answer": "n².",
+              "solution": "There is one cell for each ordered pair from S×S."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
