@@ -129,9 +129,9 @@
       "videos": [
         {
           "id": 205,
-          "url": "https://youtu.be/w9zIex42wnY",
-          "title": "Summations and Sigma Notation (2.4.3)",
-          "summary": "Book-based summary: expand the sigma expression by substituting every integer index from the lower limit through the upper limit, then add the resulting terms. The video covers writing sequence sums in sigma notation and evaluating them.",
+          "url": "https://www.youtube.com/watch?v=xavgv1m9feE",
+          "title": "Sigma Notation and Summation Notation",
+          "summary": "Book-based summary: expand the sigma expression by substituting every integer index from the lower limit through the upper limit, then add the resulting terms. The replacement lesson introduces sigma notation and works through sums of sequences.",
           "questions": [
             {
               "prompt": "Evaluate Σ(k=1 to 4) k².",
