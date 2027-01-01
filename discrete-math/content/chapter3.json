@@ -99,9 +99,9 @@
       "videos": [
         {
           "id": 304,
-          "url": "https://www.youtube.com/watch?v=2X4QsTo8fAs&t=4930s",
-          "title": "التعريفات التكرارية",
-          "summary": "شرح عربي لموضوع Recursive Definitions، مع توجيه الفيديو إلى الجزء المرتبط بالدرس. يبدأ المقطع عند 82:10.",
+          "url": "https://www.youtube.com/watch?v=YAGvr0KYl_o&t=1s",
+          "title": "توليد المتتاليات والصيغ التكرارية",
+          "summary": "الجزء العربي عن توليد المتتاليات والصيغ التكرارية، بحسب تقسيم الفيديو المنشور.",
           "questions": [
             {
               "prompt": "Given a₁=4 and aₙ=aₙ₋₁+3, find a₄.",
@@ -159,7 +159,7 @@
       "videos": [
         {
           "id": 306,
-          "url": "https://www.youtube.com/watch?v=rJyTfqdCvlk&t=8476s",
+          "url": "https://www.youtube.com/watch?v=rJyTfqdCvlk&t=6s",
           "title": "أشجار الاستدعاء ومتتالية فيبوناتشي",
           "summary": "شرح عربي لموضوع Recursion Trees and the Fibonacci Function، مع توجيه الفيديو إلى الجزء المرتبط بالدرس. يبدأ المقطع عند 141:16.",
           "questions": [
@@ -249,9 +249,9 @@
       "videos": [
         {
           "id": 309,
-          "url": "https://www.youtube.com/watch?v=2X4QsTo8fAs&t=2s",
-          "title": "الفرق بين الاستقراء والاستدعاء التكراري",
-          "summary": "شرح عربي لموضوع Induction versus Recursion، مع توجيه الفيديو إلى الجزء المرتبط بالدرس. يبدأ المقطع عند 82:10.",
+          "url": "https://www.youtube.com/watch?v=YAGvr0KYl_o&t=1301s",
+          "title": "الاستدلال بالتراجع وتوليد المتتاليات",
+          "summary": "الفيديو يشرح الاستدلال بالتراجع وتوليد المتتاليات، وهما الموضوعان المقارنان في هذا الدرس.",
           "questions": [
             {
               "prompt": "Is mathematical induction itself an algorithm for computing a value?",
@@ -279,7 +279,7 @@
       "videos": [
         {
           "id": 310,
-          "url": "https://www.youtube.com/watch?v=pKrZGwbVnlc&t=530s",
+          "url": "https://www.youtube.com/watch?v=pKrZGwbVnlc&t=2s",
           "title": "قوالب براهين الاستقراء",
           "summary": "شرح عربي لموضوع Proof Templates، مع توجيه الفيديو إلى الجزء المرتبط بالدرس. يبدأ المقطع عند 8:50.",
           "questions": [
@@ -309,7 +309,7 @@
       "videos": [
         {
           "id": 311,
-          "url": "https://www.youtube.com/watch?v=G1lxhtUqbxw&t=740s",
+          "url": "https://www.youtube.com/watch?v=G1lxhtUqbxw&t=2s",
           "title": "حقائق مفيدة في براهين الاستقراء",
           "summary": "شرح عربي لموضوع Useful Facts to Recognize، مع توجيه الفيديو إلى الجزء المرتبط بالدرس. يبدأ المقطع عند 12:20.",
           "questions": [
@@ -339,9 +339,9 @@
       "videos": [
         {
           "id": 312,
-          "url": "https://www.youtube.com/watch?v=rJyTfqdCvlk&t=9s",
-          "title": "قواعد كلفة الاستدعاء التكراري",
-          "summary": "شرح عربي لموضوع Recursion Rules and Costs، مع توجيه الفيديو إلى الجزء المرتبط بالدرس. يبدأ المقطع عند 131:16.",
+          "url": "https://www.youtube.com/watch?v=NmcdiMIVWs4",
+          "title": "مقدمة في Big-O وتعقيد الخوارزميات",
+          "summary": "شرح عربي لمفهوم Big-O وتعقيد الخوارزميات، وهو أقرب مصدر متاح لمراجعة كلفة الخوارزميات التكرارية.",
           "questions": [
             {
               "prompt": "For n≥0, a recurrence T(n)=T(n−1)+1 makes one smaller call. How many calls are made before n reaches 0, starting at n?",

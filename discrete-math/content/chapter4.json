@@ -69,7 +69,7 @@
       "videos": [
         {
           "id": 403,
-          "url": "https://www.youtube.com/watch?v=JYdKdPOF5Ho&t=430s",
+          "url": "https://www.youtube.com/watch?v=JYdKdPOF5Ho&t=2s",
           "title": "تمثيل العلاقات بالمصفوفات والرسوم الموجهة",
           "summary": "شرح عربي لموضوع Representing Relations: Matrices and Directed Graphs، مع توجيه الفيديو إلى الجزء المرتبط بالدرس. يبدأ المقطع عند 7:10.",
           "questions": [
@@ -129,7 +129,7 @@
       "videos": [
         {
           "id": 405,
-          "url": "https://www.youtube.com/watch?v=ND1fJansM8w&t=510s",
+          "url": "https://www.youtube.com/watch?v=ND1fJansM8w&t=2s",
           "title": "علاقات التكافؤ وفئات التكافؤ",
           "summary": "شرح عربي لموضوع Equivalence Relations and Equivalence Classes، مع توجيه الفيديو إلى الجزء المرتبط بالدرس. يبدأ المقطع عند 8:30.",
           "questions": [
@@ -159,7 +159,7 @@
       "videos": [
         {
           "id": 406,
-          "url": "https://www.youtube.com/watch?v=ND1fJansM8w&t=1020s",
+          "url": "https://www.youtube.com/watch?v=ND1fJansM8w&t=3s",
           "title": "الترتيب الجزئي ومخططات هاس",
           "summary": "شرح عربي لموضوع Partial Orders and Hasse Diagrams، مع توجيه الفيديو إلى الجزء المرتبط بالدرس. يبدأ المقطع عند 17:00.",
           "questions": [
@@ -189,7 +189,7 @@
       "videos": [
         {
           "id": 407,
-          "url": "https://www.youtube.com/watch?v=JYdKdPOF5Ho&t=920s",
+          "url": "https://www.youtube.com/watch?v=JYdKdPOF5Ho&t=3s",
           "title": "تركيب العلاقات ومعكوسها",
           "summary": "شرح عربي لموضوع Composition and Inverse of Relations، مع توجيه الفيديو إلى الجزء المرتبط بالدرس. يبدأ المقطع عند 15:20.",
           "questions": [
@@ -249,7 +249,7 @@
       "videos": [
         {
           "id": 409,
-          "url": "https://www.youtube.com/watch?v=oyQ9LVH6Lys&t=600s",
+          "url": "https://www.youtube.com/watch?v=oyQ9LVH6Lys",
           "title": "الدوال المتباينة والشاملة والتقابلية",
           "summary": "شرح عربي لموضوع One-to-One, Onto, and Bijective Functions، مع توجيه الفيديو إلى الجزء المرتبط بالدرس. يبدأ المقطع عند 10:00.",
           "questions": [
@@ -309,7 +309,7 @@
       "videos": [
         {
           "id": 411,
-          "url": "https://www.youtube.com/watch?v=bEQlEBBfwzo&t=650s",
+          "url": "https://www.youtube.com/watch?v=bEQlEBBfwzo&t=2s",
           "title": "دوال الجزء الصحيح والسقف وباقي القسمة",
           "summary": "شرح عربي لموضوع Special Functions: Floor, Ceiling, and Modulo، مع توجيه الفيديو إلى الجزء المرتبط بالدرس. يبدأ المقطع عند 10:50.",
           "questions": [
@@ -339,7 +339,7 @@
       "videos": [
         {
           "id": 412,
-          "url": "https://www.youtube.com/watch?v=JYdKdPOF5Ho&t=1350s",
+          "url": "https://www.youtube.com/watch?v=JYdKdPOF5Ho&t=4s",
           "title": "تطبيقات وخواص العلاقات",
           "summary": "شرح عربي لموضوع Properties of Relations، مع توجيه الفيديو إلى الجزء المرتبط بالدرس. يبدأ المقطع عند 22:30.",
           "questions": [
@@ -399,7 +399,7 @@
       "videos": [
         {
           "id": 414,
-          "url": "https://www.youtube.com/watch?v=bEQlEBBfwzo&t=1260s",
+          "url": "https://www.youtube.com/watch?v=bEQlEBBfwzo&t=3s",
           "title": "قواعد تركيب الدوال والدوال العكسية",
           "summary": "شرح عربي لموضوع Composition and Inverse Rules، مع توجيه الفيديو إلى الجزء المرتبط بالدرس. يبدأ المقطع عند 21:00.",
           "questions": [

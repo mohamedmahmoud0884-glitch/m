@@ -9,7 +9,7 @@
       "videos": [
         {
           "id": 101,
-          "url": "https://www.youtube.com/watch?v=GRf2-7wHz3I&t=1s",
+          "url": "https://www.youtube.com/watch?v=GRf2-7wHz3I",
           "title": "المجموعات والعناصر والانتماء",
           "summary": "شرح عربي لموضوع Sets, Elements, and Membership، مع توجيه الفيديو إلى الجزء المرتبط بالدرس.",
           "questions": [
@@ -129,7 +129,7 @@
       "videos": [
         {
           "id": 105,
-          "url": "https://www.youtube.com/watch?v=192McJiZ_4Y&t=460s",
+          "url": "https://www.youtube.com/watch?v=192McJiZ_4Y&t=2s",
           "title": "المجموعات الجزئية وتساوي المجموعات",
           "summary": "شرح عربي لموضوع Subsets, Proper Subsets, and Set Equality، مع توجيه الفيديو إلى الجزء المرتبط بالدرس. يبدأ المقطع عند 7:40.",
           "questions": [
@@ -189,7 +189,7 @@
       "videos": [
         {
           "id": 107,
-          "url": "https://www.youtube.com/watch?v=7Ki8LVM85x8&t=470s",
+          "url": "https://www.youtube.com/watch?v=7Ki8LVM85x8&t=2s",
           "title": "عمليات الاتحاد والتقاطع والفرق والمتممة",
           "summary": "شرح عربي لموضوع Union, Intersection, Difference, Complement, and Disjoint Sets، مع توجيه الفيديو إلى الجزء المرتبط بالدرس. يبدأ المقطع عند 7:50.",
           "questions": [
@@ -219,7 +219,7 @@
       "videos": [
         {
           "id": 108,
-          "url": "https://www.youtube.com/watch?v=192McJiZ_4Y&t=930s",
+          "url": "https://www.youtube.com/watch?v=192McJiZ_4Y&t=3s",
           "title": "الضرب الديكارتي",
           "summary": "شرح عربي لموضوع Cartesian Product، مع توجيه الفيديو إلى الجزء المرتبط بالدرس. يبدأ المقطع عند 15:30.",
           "questions": [
@@ -249,9 +249,9 @@
       "videos": [
         {
           "id": 109,
-          "url": "https://www.youtube.com/watch?v=GRf2-7wHz3I&t=650s",
-          "title": "مخططات فن",
-          "summary": "شرح عربي لموضوع Venn Diagrams، مع توجيه الفيديو إلى الجزء المرتبط بالدرس. يبدأ المقطع عند 10:50.",
+          "url": "https://www.youtube.com/watch?v=cbnJU6ks-kI",
+          "title": "استخدام مخططات فن لعمليات المجموعات",
+          "summary": "فيديو عربي يشرح مخططات فن وعمليات المجموعات، ويتناول دي مورغان وتساوي المجموعات والاتحاد.",
           "questions": [
             {
               "prompt": "In a two-set Venn diagram, what does the overlapping region represent?",
@@ -279,7 +279,7 @@
       "videos": [
         {
           "id": 110,
-          "url": "https://www.youtube.com/watch?v=6bbXsqTttpQ&t=780s",
+          "url": "https://www.youtube.com/watch?v=6bbXsqTttpQ&t=2s",
           "title": "قوانين جبر المجموعات",
           "summary": "شرح عربي لموضوع Laws of Sets، مع توجيه الفيديو إلى الجزء المرتبط بالدرس. يبدأ المقطع عند 13:00.",
           "questions": [
@@ -309,7 +309,7 @@
       "videos": [
         {
           "id": 111,
-          "url": "https://www.youtube.com/watch?v=7Ki8LVM85x8&t=930s",
+          "url": "https://www.youtube.com/watch?v=7Ki8LVM85x8&t=3s",
           "title": "قوانين دي مورغان",
           "summary": "شرح عربي لموضوع De Morgan’s Laws، مع توجيه الفيديو إلى الجزء المرتبط بالدرس. يبدأ المقطع عند 15:30.",
           "questions": [
@@ -339,9 +339,9 @@
       "videos": [
         {
           "id": 112,
-          "url": "https://www.youtube.com/watch?v=dNsZQ4LLipk",
-          "title": "قاعدة الضرب ومبادئ العد",
-          "summary": "شرح عربي لقاعدة الضرب ومبادئ العد الأساسية ذات الصلة بهذا الدرس.",
+          "url": "https://www.youtube.com/watch?v=xfPZE3gzjgk",
+          "title": "مبدأ العد الأساسي – الجزء الأول",
+          "summary": "الجزء الأول من شرح عربي لمبدأ العد الأساسي ضمن الرياضيات المتقطعة.",
           "questions": [
             {
               "prompt": "If |A|=10, |B|=7, and |A∩B|=3, find |A∪B|.",
@@ -369,7 +369,7 @@
       "videos": [
         {
           "id": 113,
-          "url": "https://www.youtube.com/watch?v=s6llMK3iArc&t=780s",
+          "url": "https://www.youtube.com/watch?v=s6llMK3iArc&t=2s",
           "title": "قواعد المجموعات الجزئية",
           "summary": "شرح عربي لموضوع Subset Rules، مع توجيه الفيديو إلى الجزء المرتبط بالدرس. يبدأ المقطع عند 13:00.",
           "questions": [

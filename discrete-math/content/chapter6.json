@@ -39,9 +39,9 @@
       "videos": [
         {
           "id": 602,
-          "url": "https://www.youtube.com/watch?v=5dxBde8WTBI",
-          "title": "جداول كايلي للزمر",
-          "summary": "شرح عربي لموضوع Cayley Tables of Groups، مع توجيه الفيديو إلى الجزء المرتبط بالدرس.",
+          "url": "https://www.youtube.com/watch?v=ej6svPp8HLs",
+          "title": "زمرة الأعداد الصحيحة Zn وأمثلتها",
+          "summary": "محاضرة عربية عن الزمر Zn وأمثلتها؛ تصلح للمراجعة على عمليات الزمر المنتهية وجداولها.",
           "questions": [
             {
               "prompt": "How many entries does a Cayley table for a group of order 5 contain?",
