@@ -9,9 +9,9 @@
       "videos": [
         {
           "id": 401,
-          "url": "https://www.youtube.com/watch?v=bmSQ8TGWqCU",
-          "title": "Introduction to Relations in Discrete Mathematics | Definition | Number of Relations | Examples",
-          "summary": "Book-based summary: form a relation by selecting ordered pairs from a Cartesian product, and preserve pair order when interpreting membership. The linked lesson introduces relations through examples.",
+          "url": "https://www.youtube.com/watch?v=JYdKdPOF5Ho&t=1s",
+          "title": "العلاقات والأزواج المرتبة والضرب الديكارتي",
+          "summary": "شرح عربي لموضوع Relations, Ordered Pairs, and Cartesian Products، مع توجيه الفيديو إلى الجزء المرتبط بالدرس.",
           "questions": [
             {
               "prompt": "If A={1,2} and B={x,y}, how many ordered pairs are in A×B?",
@@ -39,9 +39,9 @@
       "videos": [
         {
           "id": 402,
-          "url": "https://www.youtube.com/watch?v=BaaC0IOkfWI",
-          "title": "Introduction to Functions (2.3.1)",
-          "summary": "Book-based summary: read the first and second coordinates to identify domain and actual outputs, while keeping the declared codomain separate from the range. The lesson explains function terminology and finding these sets.",
+          "url": "https://www.youtube.com/watch?v=yo5uTs-agBQ",
+          "title": "المجال والمجال المقابل والمدى",
+          "summary": "شرح عربي لموضوع Domain, Codomain, and Range، مع توجيه الفيديو إلى الجزء المرتبط بالدرس.",
           "questions": [
             {
               "prompt": "For R={(1,a),(2,b),(2,c)}, find the domain.",
@@ -69,9 +69,9 @@
       "videos": [
         {
           "id": 403,
-          "url": "https://www.youtube.com/watch?v=BVnpn_fo7m4",
-          "title": "Representation of Relations | Matrix, Arrow and Directed graph Representation| Discrete Mathematics ",
-          "summary": "Book-based summary: assign matrix rows and columns to set elements, place 1 exactly where a pair belongs, and draw an arrow for each related pair in a digraph. The lesson demonstrates all three representations.",
+          "url": "https://www.youtube.com/watch?v=JYdKdPOF5Ho&t=430s",
+          "title": "تمثيل العلاقات بالمصفوفات والرسوم الموجهة",
+          "summary": "شرح عربي لموضوع Representing Relations: Matrices and Directed Graphs، مع توجيه الفيديو إلى الجزء المرتبط بالدرس. يبدأ المقطع عند 7:10.",
           "questions": [
             {
               "prompt": "For R={(a,a),(a,b),(b,b)} on {a,b}, write its matrix in order a,b.",
@@ -99,9 +99,9 @@
       "videos": [
         {
           "id": 404,
-          "url": "https://www.youtube.com/watch?v=uGxPGT6boYQ",
-          "title": "Properties of Relations (9.1.2)",
-          "summary": "Book-based summary: test each relation property against its definition and use a counterexample to disprove a universal property. The lesson covers reflexive, symmetric, antisymmetric, and transitive relations.",
+          "url": "https://www.youtube.com/watch?v=ND1fJansM8w&t=1s",
+          "title": "خواص العلاقات على مجموعة",
+          "summary": "شرح عربي لموضوع Properties of Relations on a Set، مع توجيه الفيديو إلى الجزء المرتبط بالدرس.",
           "questions": [
             {
               "prompt": "Is ≤ on integers reflexive?",
@@ -129,9 +129,9 @@
       "videos": [
         {
           "id": 405,
-          "url": "https://www.youtube.com/watch?v=ZgcTX16borA",
-          "title": "Equivalence Relations (9.5.1)",
-          "summary": "Book-based summary: verify reflexivity, symmetry, and transitivity, then collect all elements equivalent to a chosen one into its class. The lesson includes classes and partitions, including congruence modulo 4.",
+          "url": "https://www.youtube.com/watch?v=ND1fJansM8w&t=510s",
+          "title": "علاقات التكافؤ وفئات التكافؤ",
+          "summary": "شرح عربي لموضوع Equivalence Relations and Equivalence Classes، مع توجيه الفيديو إلى الجزء المرتبط بالدرس. يبدأ المقطع عند 8:30.",
           "questions": [
             {
               "prompt": "Under congruence modulo 4, what is the class of 1 in the integers?",
@@ -159,9 +159,9 @@
       "videos": [
         {
           "id": 406,
-          "url": "https://www.youtube.com/watch?v=XJQqDDTNvJA",
-          "title": "Partially Ordered Sets and Hasse Diagrams | Discrete Math",
-          "summary": "Book-based summary: check the three partial-order properties and draw only cover edges, placing larger elements above smaller ones. The lesson develops posets with examples and Hasse diagrams.",
+          "url": "https://www.youtube.com/watch?v=ND1fJansM8w&t=1020s",
+          "title": "الترتيب الجزئي ومخططات هاس",
+          "summary": "شرح عربي لموضوع Partial Orders and Hasse Diagrams، مع توجيه الفيديو إلى الجزء المرتبط بالدرس. يبدأ المقطع عند 17:00.",
           "questions": [
             {
               "prompt": "Is divisibility on the positive integers antisymmetric?",
@@ -189,9 +189,9 @@
       "videos": [
         {
           "id": 407,
-          "url": "https://www.youtube.com/watch?v=1gkUKbrIssY",
-          "title": "Composition of Relations | Discrete Math",
-          "summary": "Book-based summary: reverse pairs to form an inverse, and compose relations by matching the intermediate coordinate. The lesson explains composition and its notation using examples.",
+          "url": "https://www.youtube.com/watch?v=JYdKdPOF5Ho&t=920s",
+          "title": "تركيب العلاقات ومعكوسها",
+          "summary": "شرح عربي لموضوع Composition and Inverse of Relations، مع توجيه الفيديو إلى الجزء المرتبط بالدرس. يبدأ المقطع عند 15:20.",
           "questions": [
             {
               "prompt": "If R={(1,a),(2,b)}, what is R⁻¹?",
@@ -219,9 +219,9 @@
       "videos": [
         {
           "id": 408,
-          "url": "https://www.youtube.com/watch?v=BaaC0IOkfWI&t=220s",
-          "title": "Introduction to Functions (2.3.1)",
-          "summary": "Book-based summary: decide whether a relation is a function by checking that every domain input has one and only one output. The lesson introduces function notation and representations.",
+          "url": "https://www.youtube.com/watch?v=LyG6CUJTH-0",
+          "title": "مقدمة في الدوال",
+          "summary": "شرح عربي لموضوع Functions، مع توجيه الفيديو إلى الجزء المرتبط بالدرس.",
           "questions": [
             {
               "prompt": "Is {(1,a),(1,b),(2,c)} a function?",
@@ -249,9 +249,9 @@
       "videos": [
         {
           "id": 409,
-          "url": "https://www.youtube.com/watch?v=plSzGYwo-ew",
-          "title": "One-to-One and Onto Functions (2.3.2)",
-          "summary": "Book-based summary: test injectivity by comparing outputs, test surjectivity against the entire codomain, and combine both conditions for bijectivity. The lesson works examples of all three.",
+          "url": "https://www.youtube.com/watch?v=oyQ9LVH6Lys&t=600s",
+          "title": "الدوال المتباينة والشاملة والتقابلية",
+          "summary": "شرح عربي لموضوع One-to-One, Onto, and Bijective Functions، مع توجيه الفيديو إلى الجزء المرتبط بالدرس. يبدأ المقطع عند 10:00.",
           "questions": [
             {
               "prompt": "Is f:ℤ→ℤ, f(x)=x² injective?",
@@ -279,9 +279,9 @@
       "videos": [
         {
           "id": 410,
-          "url": "https://www.youtube.com/watch?v=aQefXelCN5Y",
-          "title": "Inverse Functions and Composition of Functions (2.3.3)",
-          "summary": "Book-based summary: evaluate compositions from the inside outward and find an inverse by undoing the original mapping. The lesson explains inverse functions, composition, and invertibility.",
+          "url": "https://www.youtube.com/watch?v=bEQlEBBfwzo&t=1s",
+          "title": "تركيب الدوال والدوال العكسية",
+          "summary": "شرح عربي لموضوع Composition and Inverse of Functions، مع توجيه الفيديو إلى الجزء المرتبط بالدرس.",
           "questions": [
             {
               "prompt": "If f(x)=2x+1 and g(x)=x², find (g∘f)(2).",
@@ -309,9 +309,9 @@
       "videos": [
         {
           "id": 411,
-          "url": "https://www.youtube.com/watch?v=oRn-usD9fX8",
-          "title": "L16: Composition of Functions, Inverse, Floor, Ceiling, MOD Function | SET Theory | Discrete Math's",
-          "summary": "Book-based summary: distinguish floor from ceiling around nonintegers and interpret modulo as a remainder. These definitions are useful in indexing, grouping integers, and arithmetic on residues. The linked lesson covers all three special functions.",
+          "url": "https://www.youtube.com/watch?v=bEQlEBBfwzo&t=650s",
+          "title": "دوال الجزء الصحيح والسقف وباقي القسمة",
+          "summary": "شرح عربي لموضوع Special Functions: Floor, Ceiling, and Modulo، مع توجيه الفيديو إلى الجزء المرتبط بالدرس. يبدأ المقطع عند 10:50.",
           "questions": [
             {
               "prompt": "Evaluate ⌊−1.2⌋.",
@@ -339,9 +339,9 @@
       "videos": [
         {
           "id": 412,
-          "url": "https://www.youtube.com/watch?v=uGxPGT6boYQ&t=895s",
-          "title": "Properties of Relations (9.1.2)",
-          "summary": "Book-based summary: use ordered pairs, matrices, or digraphs to test reflexivity, symmetry, antisymmetry, and transitivity. The linked lesson gives a sequence of worked property checks.",
+          "url": "https://www.youtube.com/watch?v=JYdKdPOF5Ho&t=1350s",
+          "title": "تطبيقات وخواص العلاقات",
+          "summary": "شرح عربي لموضوع Properties of Relations، مع توجيه الفيديو إلى الجزء المرتبط بالدرس. يبدأ المقطع عند 22:30.",
           "questions": [
             {
               "prompt": "What must every diagonal entry of a relation matrix be for reflexivity?",
@@ -369,9 +369,9 @@
       "videos": [
         {
           "id": 413,
-          "url": "https://www.youtube.com/watch?v=plSzGYwo-ew&t=350s",
-          "title": "One-to-One and Onto Functions (2.3.2)",
-          "summary": "Book-based summary: use injectivity, surjectivity, and finite cardinalities to count or classify functions. The lesson demonstrates how these properties distinguish mappings.",
+          "url": "https://www.youtube.com/watch?v=HRuu3zfWQ-Y",
+          "title": "خواص الدوال وقواعد العد",
+          "summary": "شرح عربي لموضوع Properties of Functions and Counting Rules، مع توجيه الفيديو إلى الجزء المرتبط بالدرس.",
           "questions": [
             {
               "prompt": "How many functions are there from a 3-element set to a 2-element set?",
@@ -399,9 +399,9 @@
       "videos": [
         {
           "id": 414,
-          "url": "https://www.youtube.com/watch?v=aQefXelCN5Y&t=400s",
-          "title": "Inverse Functions and Composition of Functions (2.3.3)",
-          "summary": "Book-based summary: track the order of function application, use identity functions to verify inverse pairs, and remember that inverting a composition reverses the factors. The lesson demonstrates composition and inverse calculations.",
+          "url": "https://www.youtube.com/watch?v=bEQlEBBfwzo&t=1260s",
+          "title": "قواعد تركيب الدوال والدوال العكسية",
+          "summary": "شرح عربي لموضوع Composition and Inverse Rules، مع توجيه الفيديو إلى الجزء المرتبط بالدرس. يبدأ المقطع عند 21:00.",
           "questions": [
             {
               "prompt": "If f and g are functions, is g∘f generally equal to f∘g?",

@@ -9,9 +9,9 @@
       "videos": [
         {
           "id": 201,
-          "url": "https://www.youtube.com/watch?v=m15RlT47lNg",
-          "title": "Introduction to Sequences in Discrete Math",
-          "summary": "Book-based summary: define a sequence by its ordered terms and index, distinguish finite from infinite sequences, and use a rule to find a requested term. The lesson introduces sequences and arithmetic and geometric patterns.",
+          "url": "https://www.youtube.com/watch?v=YAGvr0KYl_o&t=162s",
+          "title": "تعريف المتتاليات وترميزها",
+          "summary": "شرح عربي لموضوع Sequences مع فتح الفيديو عند الجزء المعلن للدرس (0:02:42).",
           "questions": [
             {
               "prompt": "For aₙ=2n+1, find a₄.",
@@ -39,9 +39,9 @@
       "videos": [
         {
           "id": 202,
-          "url": "https://www.youtube.com/watch?v=x2Ul4NtyoHw",
-          "title": "Introduction to Sequences (2.4.1)",
-          "summary": "Book-based summary: find the common difference, use the first term and index to calculate a term, and check the formula by generating early terms. The lesson covers arithmetic sequences within discrete mathematics.",
+          "url": "https://www.youtube.com/watch?v=YAGvr0KYl_o&t=9900s",
+          "title": "المتتاليات الحسابية",
+          "summary": "شرح عربي لموضوع Arithmetic Sequences مع فتح الفيديو عند الجزء المعلن للدرس (2:45:00).",
           "questions": [
             {
               "prompt": "Find a₁₂ for an arithmetic sequence with a₁=5 and d=3.",
@@ -69,9 +69,9 @@
       "videos": [
         {
           "id": 203,
-          "url": "https://www.youtube.com/watch?v=8a1a5A3CfdQ",
-          "title": "Explicit & recursive formulas for geometric sequences | High School Math | Khan Academy",
-          "summary": "Book-based summary: identify the common ratio and use it to form explicit or recursive rules. The linked Khan Academy lesson demonstrates both forms for geometric sequences.",
+          "url": "https://www.youtube.com/watch?v=YAGvr0KYl_o&t=12781s",
+          "title": "المتتاليات الهندسية",
+          "summary": "شرح عربي لموضوع Geometric Sequences مع فتح الفيديو عند الجزء المعلن للدرس (3:33:01).",
           "questions": [
             {
               "prompt": "Find a₆ when a₁=3 and r=2.",
@@ -99,9 +99,9 @@
       "videos": [
         {
           "id": 204,
-          "url": "https://www.youtube.com/watch?v=QaAQ-bKCUME",
-          "title": "Recurrence Relations (2.4.2)",
-          "summary": "Book-based summary: start from the supplied initial values and apply the recurrence carefully; compare this step-by-step process with a closed formula when available. The lesson explains recurrence relations and iteration.",
+          "url": "https://www.youtube.com/watch?v=YAGvr0KYl_o&t=690s",
+          "title": "توليد المتتاليات وصيغها التكرارية",
+          "summary": "شرح عربي لموضوع Recursive Sequences and Explicit Formulas مع فتح الفيديو عند الجزء المعلن للدرس (0:11:30).",
           "questions": [
             {
               "prompt": "Given a₁=2 and aₙ=3aₙ₋₁−1, find a₃.",
@@ -129,9 +129,9 @@
       "videos": [
         {
           "id": 205,
-          "url": "https://www.youtube.com/watch?v=xavgv1m9feE",
-          "title": "Sigma Notation and Summation Notation",
-          "summary": "Book-based summary: expand the sigma expression by substituting every integer index from the lower limit through the upper limit, then add the resulting terms. The replacement lesson introduces sigma notation and works through sums of sequences.",
+          "url": "https://www.youtube.com/watch?v=YAGvr0KYl_o&t=22772s",
+          "title": "المجاميع والترميز التجميعي",
+          "summary": "شرح عربي لموضوع Summation Notation مع فتح الفيديو عند الجزء المعلن للدرس (6:19:32).",
           "questions": [
             {
               "prompt": "Evaluate Σ(k=1 to 4) k².",
@@ -159,9 +159,9 @@
       "videos": [
         {
           "id": 206,
-          "url": "https://www.youtube.com/watch?v=oAEjrhiOK_o",
-          "title": "What is an Algorithm - Algorithms in Discrete Mathematics & Java, C++, Using Flowchart & Pseudocode",
-          "summary": "Book-based summary: an algorithm describes exact steps from input to output and must terminate with a correct result. The video introduces algorithms and their representation with flowcharts and pseudocode.",
+          "url": "https://www.youtube.com/watch?v=xXZat9maenA&t=1s",
+          "title": "مفهوم الخوارزمية",
+          "summary": "شرح عربي لموضوع What Is an Algorithm?، مع توجيه الفيديو إلى الجزء المرتبط بالدرس.",
           "questions": [
             {
               "prompt": "Which algorithm property requires that execution eventually stops?",
@@ -189,9 +189,9 @@
       "videos": [
         {
           "id": 207,
-          "url": "https://www.youtube.com/watch?v=lhELGQAV4gg&t=715s",
-          "title": "Flow of Program - Flowcharts & Pseudocode",
-          "summary": "Book-based summary: read an assignment arrow as storing a newly computed value, then trace updates in order. Input, processing, and output blocks make a procedure’s data flow explicit; the linked lesson explains flowcharts and pseudocode.",
+          "url": "https://www.youtube.com/watch?v=tnT14Wninao&t=1s",
+          "title": "الشيفرة الكاذبة: المتغيرات والإسناد والإدخال والإخراج",
+          "summary": "شرح عربي لموضوع Pseudocode: Variables, Assignment, Input, and Output، مع توجيه الفيديو إلى الجزء المرتبط بالدرس.",
           "questions": [
             {
               "prompt": "Trace x←4; y←x+3; x←y×2. What are the final values?",
@@ -219,9 +219,9 @@
       "videos": [
         {
           "id": 208,
-          "url": "https://www.youtube.com/watch?v=lhELGQAV4gg&t=82s",
-          "title": "Flow of Program - Flowcharts & Pseudocode",
-          "summary": "Book-based summary: a decision tests a Boolean condition and follows the matching branch; nested tests must be ordered so earlier cases do not capture later ones. The lesson illustrates conditions in flowcharts and pseudocode.",
+          "url": "https://www.youtube.com/watch?v=tnT14Wninao&t=510s",
+          "title": "الشروط if و if-else",
+          "summary": "شرح عربي لموضوع Conditions: IF, IF–ELSE, and Nested Conditions، مع توجيه الفيديو إلى الجزء المرتبط بالدرس. يبدأ المقطع عند 8:30.",
           "questions": [
             {
               "prompt": "If n=9 and the pseudocode is IF n MOD 2=0 THEN OUTPUT “even” ELSE OUTPUT “odd”, what is output?",
@@ -249,9 +249,9 @@
       "videos": [
         {
           "id": 209,
-          "url": "https://www.youtube.com/watch?v=QpLf-0MfAgc&t=118s",
-          "title": "for loops with range() | Intro to CS - Python | Khan Academy",
-          "summary": "Book-based summary: use FOR when the number of repetitions or index range is known. Khan Academy lesson: 1:58 is the trace of a fixed-count for loop.",
+          "url": "https://www.youtube.com/watch?v=rJyTfqdCvlk&t=1s",
+          "title": "حلقات for",
+          "summary": "شرح عربي لموضوع FOR Loops، مع توجيه الفيديو إلى الجزء المرتبط بالدرس.",
           "questions": [
             {
               "prompt": "How many times does FOR i←3 TO 9 run when both endpoints are included?",
@@ -279,9 +279,9 @@
       "videos": [
         {
           "id": 210,
-          "url": "https://www.youtube.com/watch?v=KsiWTrZQFXg&t=72s",
-          "title": "while loops | Intro to CS - Python | Khan Academy",
-          "summary": "Book-based summary: use WHILE when repetition continues while a condition holds; initialize and update the loop variable so it terminates. Khan Academy lesson: 1:12 begins the while-loop syntax and condition-controlled repetition.",
+          "url": "https://www.youtube.com/watch?v=rJyTfqdCvlk&t=180s",
+          "title": "حلقات while",
+          "summary": "شرح عربي لموضوع WHILE Loops، مع توجيه الفيديو إلى الجزء المرتبط بالدرس. يبدأ المقطع عند 3:00.",
           "questions": [
             {
               "prompt": "If a WHILE condition is false before the first check, how many times does the body run?",
@@ -309,9 +309,9 @@
       "videos": [
         {
           "id": 211,
-          "url": "https://www.youtube.com/watch?v=UkF93x4N7uc&t=259s",
-          "title": "Useful Programming Construct You Will Use: Accumulator Pattern",
-          "summary": "Book-based summary: initialize counters and totals before iteration, update them under the correct condition, and trace their values after each pass. The video provides loop and algorithm examples that use this pattern. The count variation begins at 4:19 and demonstrates counting items with an accumulator inside a loop.",
+          "url": "https://www.youtube.com/watch?v=rJyTfqdCvlk&t=720s",
+          "title": "العدادات والمراكمات",
+          "summary": "شرح عربي لموضوع Counters and Accumulators، مع توجيه الفيديو إلى الجزء المرتبط بالدرس. يبدأ المقطع عند 12:00.",
           "questions": [
             {
               "prompt": "For L=[4,−2,7,0,5], count positive values and sum them. What are the results?",
@@ -339,9 +339,9 @@
       "videos": [
         {
           "id": 212,
-          "url": "https://www.youtube.com/watch?v=nLRL_NcnK-4&t=288s",
-          "title": "Harvard CS50’s Introduction to Programming with Python – Full University Course",
-          "summary": "Book-based summary: define a named block, pass inputs through parameters, call it with arguments, and use a returned value when needed. The CS50P lecture starts its functions material at 4:48.",
+          "url": "https://www.youtube.com/watch?v=xXZat9maenA&t=620s",
+          "title": "الدوال والإجراءات في الخوارزميات",
+          "summary": "شرح عربي لموضوع Functions and Procedures، مع توجيه الفيديو إلى الجزء المرتبط بالدرس. يبدأ المقطع عند 10:20.",
           "questions": [
             {
               "prompt": "A function receives x and returns x². What is its result for x=5?",
@@ -369,9 +369,9 @@
       "videos": [
         {
           "id": 213,
-          "url": "https://www.youtube.com/watch?v=lj_X9JVSF8k",
-          "title": "Arithmetic Sequences: A Formula for the ' n - th ' Term",
-          "summary": "Book-based summary: use the arithmetic rule aₙ=a₁+(n−1)d and the appropriate finite-sum identity after identifying the first term, last term, and number of terms. The linked lesson focuses on the nth-term formula.",
+          "url": "https://www.youtube.com/watch?v=cWgs8V-VhjE&t=1620s",
+          "title": "قوانين المتتاليات والمجاميع",
+          "summary": "شرح عربي لموضوع Sequence and Summation Formulas، مع توجيه الفيديو إلى الجزء المرتبط بالدرس. يبدأ المقطع عند 27:00.",
           "questions": [
             {
               "prompt": "Find the 10th term of 3,7,11,…",
@@ -399,9 +399,9 @@
       "videos": [
         {
           "id": 214,
-          "url": "https://www.youtube.com/watch?v=lhELGQAV4gg&t=779s",
-          "title": "Flow of Program - Flowcharts & Pseudocode",
-          "summary": "Book-based summary: recognize assignment, condition, iteration, and input/output constructs in pseudocode. The pseudocode example begins at 12:59. The earlier 20:00 offset landed in a separate flowchart explanation.",
+          "url": "https://www.youtube.com/watch?v=tnT14Wninao&t=880s",
+          "title": "تراكيب الشيفرة الكاذبة",
+          "summary": "شرح عربي لموضوع Pseudocode Constructs، مع توجيه الفيديو إلى الجزء المرتبط بالدرس. يبدأ المقطع عند 14:40.",
           "questions": [
             {
               "prompt": "Which construct stores a computed value in a variable?",
@@ -429,9 +429,9 @@
       "videos": [
         {
           "id": 215,
-          "url": "https://www.youtube.com/watch?v=QpLf-0MfAgc&t=222s",
-          "title": "for loops with range() | Intro to CS - Python | Khan Academy",
-          "summary": "Book-based summary: use FOR for a known number of repetitions and WHILE for condition-controlled repetition. The 3:42 segment directly explains when to choose a while loop versus a fixed-count for loop.",
+          "url": "https://www.youtube.com/watch?v=rJyTfqdCvlk&t=1320s",
+          "title": "اختيار الحلقة المناسبة",
+          "summary": "شرح عربي لموضوع Choosing the Right Loop، مع توجيه الفيديو إلى الجزء المرتبط بالدرس. يبدأ المقطع عند 22:00.",
           "questions": [
             {
               "prompt": "Which loop is a natural choice for processing exactly 20 indexed items?",

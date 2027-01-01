@@ -9,9 +9,9 @@
       "videos": [
         {
           "id": 101,
-          "url": "https://www.youtube.com/watch?v=3nH-YS8Es_U&t=117s",
-          "title": "Set Operations, Identities, and Properties | Set Theory | Discrete Math",
-          "summary": "Book-based summary: a set is a collection of distinct objects, and x∈A or x∉A states whether x is a member. This lecture reaches set membership at 1:57.",
+          "url": "https://www.youtube.com/watch?v=GRf2-7wHz3I&t=1s",
+          "title": "المجموعات والعناصر والانتماء",
+          "summary": "شرح عربي لموضوع Sets, Elements, and Membership، مع توجيه الفيديو إلى الجزء المرتبط بالدرس.",
           "questions": [
             {
               "prompt": "If A={1,2,3}, is 2 an element of A?",
@@ -39,9 +39,9 @@
       "videos": [
         {
           "id": 102,
-          "url": "https://www.youtube.com/watch?v=n4Kn6Bm41ak",
-          "title": "How to Use Set Builder Notation | Discrete Math",
-          "summary": "Book-based summary: set-builder notation describes membership through a rule and can express sets whose elements are cumbersome to list. The linked lesson focuses on reading and writing this notation.",
+          "url": "https://www.youtube.com/watch?v=s6llMK3iArc&t=1s",
+          "title": "ترميز المجموعات وطريقة الوصف",
+          "summary": "شرح عربي لموضوع Roster Notation and Set-Builder Notation، مع توجيه الفيديو إلى الجزء المرتبط بالدرس.",
           "questions": [
             {
               "prompt": "Write the positive odd integers less than 10 in roster notation.",
@@ -69,9 +69,9 @@
       "videos": [
         {
           "id": 103,
-          "url": "https://www.youtube.com/watch?v=y9jsodWD5fc",
-          "title": "Empty, Finite, and Infinite sets | Sets | Grade 11 | Math | Khan Academy",
-          "summary": "Book-based summary: classify a set by whether it has no elements, a finite number, or infinitely many. The video title and description match the empty, finite, and infinite cases in this section.",
+          "url": "https://www.youtube.com/watch?v=6bbXsqTttpQ&t=1s",
+          "title": "المجموعة الخالية والمنتهية وغير المنتهية",
+          "summary": "شرح عربي لموضوع Empty, Universal, Finite, and Infinite Sets، مع توجيه الفيديو إلى الجزء المرتبط بالدرس.",
           "questions": [
             {
               "prompt": "How many elements does the empty set contain?",
@@ -99,9 +99,9 @@
       "videos": [
         {
           "id": 104,
-          "url": "https://www.youtube.com/watch?v=SY0ixs-_IGc",
-          "title": "What is the Cardinality of a Set? | Set Theory, Empty Set",
-          "summary": "Book-based summary: cardinality counts distinct members, including the special case |∅|=0. The linked lesson works through the cardinality notation and examples.",
+          "url": "https://www.youtube.com/watch?v=192McJiZ_4Y&t=1s",
+          "title": "عدد عناصر المجموعة",
+          "summary": "شرح عربي لموضوع Cardinality، مع توجيه الفيديو إلى الجزء المرتبط بالدرس.",
           "questions": [
             {
               "prompt": "Find |{a,b,c}|.",
@@ -129,9 +129,9 @@
       "videos": [
         {
           "id": 105,
-          "url": "https://www.youtube.com/watch?v=FySFFWUU0OQ",
-          "title": "Set Relationships (2.1.2)",
-          "summary": "Book-based summary: compare sets through containment, proper containment, and equality. The linked lesson is explicitly about set relationships and includes subset and proper-subset examples.",
+          "url": "https://www.youtube.com/watch?v=192McJiZ_4Y&t=460s",
+          "title": "المجموعات الجزئية وتساوي المجموعات",
+          "summary": "شرح عربي لموضوع Subsets, Proper Subsets, and Set Equality، مع توجيه الفيديو إلى الجزء المرتبط بالدرس. يبدأ المقطع عند 7:40.",
           "questions": [
             {
               "prompt": "Is {1,2} a subset of {1,2,3}?",
@@ -159,9 +159,9 @@
       "videos": [
         {
           "id": 106,
-          "url": "https://www.youtube.com/watch?v=0XNSBoqG-1s",
-          "title": "What is a Power Set? | Set Theory, Subsets, Cardinality",
-          "summary": "Book-based summary: a power set collects all subsets, and a finite n-element set has 2ⁿ subsets. The video description directly covers both ideas with an example.",
+          "url": "https://www.youtube.com/watch?v=7Ki8LVM85x8&t=1s",
+          "title": "مجموعة القوى",
+          "summary": "شرح عربي لموضوع Power Sets، مع توجيه الفيديو إلى الجزء المرتبط بالدرس.",
           "questions": [
             {
               "prompt": "List P({a,b}).",
@@ -189,9 +189,9 @@
       "videos": [
         {
           "id": 107,
-          "url": "https://www.youtube.com/watch?v=4TlCToZZ5gA",
-          "title": "SET OPERATIONS - DISCRETE MATHEMATICS",
-          "summary": "Book-based summary: compute union, intersection, difference, and complement by checking membership in the relevant sets. The lesson covers these basic set operations.",
+          "url": "https://www.youtube.com/watch?v=7Ki8LVM85x8&t=470s",
+          "title": "عمليات الاتحاد والتقاطع والفرق والمتممة",
+          "summary": "شرح عربي لموضوع Union, Intersection, Difference, Complement, and Disjoint Sets، مع توجيه الفيديو إلى الجزء المرتبط بالدرس. يبدأ المقطع عند 7:50.",
           "questions": [
             {
               "prompt": "For A={1,2,3} and B={3,4}, find A∪B.",
@@ -219,9 +219,9 @@
       "videos": [
         {
           "id": 108,
-          "url": "https://www.youtube.com/watch?v=woPMZkMyVVI",
-          "title": "Cartesian product (Set operations) | Relations and Functions | Grade 11 | Math | Khan Academy",
-          "summary": "Book-based summary: form every ordered pair by taking its first entry from A and second entry from B. The linked Khan Academy example specifically works with Cartesian products.",
+          "url": "https://www.youtube.com/watch?v=192McJiZ_4Y&t=930s",
+          "title": "الضرب الديكارتي",
+          "summary": "شرح عربي لموضوع Cartesian Product، مع توجيه الفيديو إلى الجزء المرتبط بالدرس. يبدأ المقطع عند 15:30.",
           "questions": [
             {
               "prompt": "Find {1,2} × {a}.",
@@ -249,9 +249,9 @@
       "videos": [
         {
           "id": 109,
-          "url": "https://www.youtube.com/watch?v=yhTBE8L3pro",
-          "title": "Venn diagrams and the Principle of Inclusion-Exclusion",
-          "summary": "Book-based summary: represent set membership by regions and avoid counting the overlap twice when combining sets. The lesson uses Venn diagrams to explain inclusion–exclusion.",
+          "url": "https://www.youtube.com/watch?v=GRf2-7wHz3I&t=650s",
+          "title": "مخططات فن",
+          "summary": "شرح عربي لموضوع Venn Diagrams، مع توجيه الفيديو إلى الجزء المرتبط بالدرس. يبدأ المقطع عند 10:50.",
           "questions": [
             {
               "prompt": "In a two-set Venn diagram, what does the overlapping region represent?",
@@ -279,9 +279,9 @@
       "videos": [
         {
           "id": 110,
-          "url": "https://www.youtube.com/watch?v=D6wYohXuisc",
-          "title": "6. Laws of Algebra of Sets: Idempotent, Identity, Commutative, Associative and Distributive.",
-          "summary": "Book-based summary: use standard set identities to rewrite and simplify unions and intersections. The lesson title and description match the set-law properties in this section.",
+          "url": "https://www.youtube.com/watch?v=6bbXsqTttpQ&t=780s",
+          "title": "قوانين جبر المجموعات",
+          "summary": "شرح عربي لموضوع Laws of Sets، مع توجيه الفيديو إلى الجزء المرتبط بالدرس. يبدأ المقطع عند 13:00.",
           "questions": [
             {
               "prompt": "State the commutative law for union.",
@@ -309,9 +309,9 @@
       "videos": [
         {
           "id": 111,
-          "url": "https://www.youtube.com/watch?v=ReV1lwBw_lc",
-          "title": "Set Identities (2.2.2)",
-          "summary": "Book-based summary: De Morgan’s laws exchange union and intersection when taking a complement. The linked set-identities lesson explicitly includes De Morgan’s laws among the set identities.",
+          "url": "https://www.youtube.com/watch?v=7Ki8LVM85x8&t=930s",
+          "title": "قوانين دي مورغان",
+          "summary": "شرح عربي لموضوع De Morgan’s Laws، مع توجيه الفيديو إلى الجزء المرتبط بالدرس. يبدأ المقطع عند 15:30.",
           "questions": [
             {
               "prompt": "Rewrite (A∪B)′ using De Morgan’s law.",
@@ -339,9 +339,9 @@
       "videos": [
         {
           "id": 112,
-          "url": "https://www.youtube.com/watch?v=yopPwGxM5lc",
-          "title": "Venn Diagram Concept | Principle of Inclusion & Exclusion | Discrete Mathematics English by GP Sir",
-          "summary": "Book-based summary: count a union by adding the sizes of the sets and correcting for overlap. This lesson presents Venn-diagram counting and inclusion–exclusion; it offers English audio.",
+          "url": "https://www.youtube.com/watch?v=dNsZQ4LLipk",
+          "title": "قاعدة الضرب ومبادئ العد",
+          "summary": "شرح عربي لقاعدة الضرب ومبادئ العد الأساسية ذات الصلة بهذا الدرس.",
           "questions": [
             {
               "prompt": "If |A|=10, |B|=7, and |A∩B|=3, find |A∪B|.",
@@ -369,9 +369,9 @@
       "videos": [
         {
           "id": 113,
-          "url": "https://www.youtube.com/watch?v=4e58-bVRsUM",
-          "title": "Inclusion and Equality",
-          "summary": "Book-based summary: reason about containment one element at a time; transitivity and two-way inclusion establish subset and equality results. The linked lesson focuses on inclusion properties and equality.",
+          "url": "https://www.youtube.com/watch?v=s6llMK3iArc&t=780s",
+          "title": "قواعد المجموعات الجزئية",
+          "summary": "شرح عربي لموضوع Subset Rules، مع توجيه الفيديو إلى الجزء المرتبط بالدرس. يبدأ المقطع عند 13:00.",
           "questions": [
             {
               "prompt": "If A⊆B and B⊆C, what follows?",

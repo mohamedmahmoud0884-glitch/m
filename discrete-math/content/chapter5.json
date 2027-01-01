@@ -9,9 +9,9 @@
       "videos": [
         {
           "id": 501,
-          "url": "https://www.youtube.com/watch?v=rx3vupXQZ3U",
-          "title": "Semi group & Monoid | Algebraic System (Part 1) KTU S3 DCS",
-          "summary": "Book-based summary: check that each pair of inputs has a defined output and that the output remains in the set. The lesson introduces algebraic systems, operations, semigroups, and monoids.",
+          "url": "https://www.youtube.com/watch?v=87gXL25-PBo&t=1s",
+          "title": "العمليات الثنائية والانغلاق",
+          "summary": "شرح عربي لموضوع Binary Operations and Closure، مع توجيه الفيديو إلى الجزء المرتبط بالدرس.",
           "questions": [
             {
               "prompt": "Is subtraction closed on the positive integers?",
@@ -39,9 +39,9 @@
       "videos": [
         {
           "id": 502,
-          "url": "https://www.youtube.com/watch?v=OI0ZPMF1y2Q&t=80s",
-          "title": "Binary Operation & Group Theory | Semigroup, Monoid, Group | Discrete Mathematics | MAKAUT",
-          "summary": "Book-based summary: locate the row and column for the input pair, read the output, and use the table’s symmetry or special rows to test algebraic properties. The lesson introduces operations with examples.",
+          "url": "https://www.youtube.com/watch?v=DG45qTfO0JE",
+          "title": "جداول العمليات",
+          "summary": "شرح عربي لموضوع Operation Tables، مع توجيه الفيديو إلى الجزء المرتبط بالدرس.",
           "questions": [
             {
               "prompt": "In an operation table, how do you find a*b?",
@@ -69,9 +69,9 @@
       "videos": [
         {
           "id": 503,
-          "url": "https://www.youtube.com/watch?v=OI0ZPMF1y2Q&t=240s",
-          "title": "Binary Operation & Group Theory | Semigroup, Monoid, Group | Discrete Mathematics | MAKAUT",
-          "summary": "Book-based summary: test each law with its exact quantifiers and distinguish regrouping from swapping. The lesson develops the standard operation properties used to define algebraic structures.",
+          "url": "https://www.youtube.com/watch?v=7THRadthJ_I",
+          "title": "التجميع والتبديل والعنصر المحايد والعناصر idempotent",
+          "summary": "شرح عربي لموضوع Associativity, Commutativity, Identity, and Idempotents، مع توجيه الفيديو إلى الجزء المرتبط بالدرس.",
           "questions": [
             {
               "prompt": "Is integer addition associative?",
@@ -99,9 +99,9 @@
       "videos": [
         {
           "id": 504,
-          "url": "https://www.youtube.com/watch?v=rx3vupXQZ3U&t=500s",
-          "title": "Semi group & Monoid | Algebraic System (Part 1) KTU S3 DCS",
-          "summary": "Book-based summary: establish closure and associativity for a semigroup, then check for a two-sided identity to obtain a monoid. The linked lecture explicitly covers semigroups and monoids.",
+          "url": "https://www.youtube.com/watch?v=Yp33AKL-_U0&t=1s",
+          "title": "أنصاف الزمر والمونويدات",
+          "summary": "شرح عربي لموضوع Semigroups and Monoids، مع توجيه الفيديو إلى الجزء المرتبط بالدرس.",
           "questions": [
             {
               "prompt": "Is (ℤ,+) a monoid?",
@@ -129,9 +129,9 @@
       "videos": [
         {
           "id": 505,
-          "url": "https://www.youtube.com/watch?v=rx3vupXQZ3U&t=900s",
-          "title": "Semi group & Monoid | Algebraic System (Part 1) KTU S3 DCS",
-          "summary": "Book-based summary: concatenate strings by placing one after another, use the empty string as identity, and preserve order because concatenation is generally noncommutative. This applies the monoid definition to strings.",
+          "url": "https://www.youtube.com/watch?v=Yp33AKL-_U0&t=620s",
+          "title": "المونويد الحر للسلاسل النصية",
+          "summary": "شرح عربي لموضوع The Free Monoid of Strings، مع توجيه الفيديو إلى الجزء المرتبط بالدرس. يبدأ المقطع عند 10:20.",
           "questions": [
             {
               "prompt": "What is the identity string for concatenation?",
@@ -159,9 +159,9 @@
       "videos": [
         {
           "id": 506,
-          "url": "https://www.youtube.com/watch?v=rx3vupXQZ3U&t=1200s",
-          "title": "Semi group & Monoid | Algebraic System (Part 1) KTU S3 DCS",
-          "summary": "Book-based summary: test closure inside the subset, and for a submonoid also verify that the required identity is included. The lesson discusses algebraic substructures alongside semigroups and monoids.",
+          "url": "https://www.youtube.com/watch?v=qw4NSnDKNgA",
+          "title": "أنصاف الزمر والمونويدات الجزئية",
+          "summary": "شرح عربي لموضوع Subsemigroups and Submonoids، مع توجيه الفيديو إلى الجزء المرتبط بالدرس.",
           "questions": [
             {
               "prompt": "Is the even integers a subsemigroup of (ℤ,+)?",
@@ -189,9 +189,9 @@
       "videos": [
         {
           "id": 507,
-          "url": "https://www.youtube.com/watch?v=rx3vupXQZ3U&t=1500s",
-          "title": "Semi group & Monoid | Algebraic System (Part 1) KTU S3 DCS",
-          "summary": "Book-based summary: test a map by checking operation preservation for every pair; add bijectivity to identify an isomorphism. The linked lesson introduces homomorphisms in algebraic systems.",
+          "url": "https://www.youtube.com/watch?v=iyc0rHFzRS8",
+          "title": "التشاكلات والتماثلات",
+          "summary": "شرح عربي لموضوع Homomorphisms and Isomorphisms، مع توجيه الفيديو إلى الجزء المرتبط بالدرس.",
           "questions": [
             {
               "prompt": "For φ(n)=2n from (ℤ,+) to (ℤ,+), does φ preserve addition?",
@@ -219,9 +219,9 @@
       "videos": [
         {
           "id": 508,
-          "url": "https://www.youtube.com/watch?v=OI0ZPMF1y2Q&t=720s",
-          "title": "Binary Operation & Group Theory | Semigroup, Monoid, Group | Discrete Mathematics | MAKAUT",
-          "summary": "Book-based summary: define powers by repeated operation, use associativity to regroup them, and check idempotence by comparing a² with a. These are recurring tools in finite algebraic structures.",
+          "url": "https://www.youtube.com/watch?v=e9aRDGYXGa0&t=1s",
+          "title": "قوى العناصر والعناصر idempotent",
+          "summary": "شرح عربي لموضوع Powers and Idempotents، مع توجيه الفيديو إلى الجزء المرتبط بالدرس.",
           "questions": [
             {
               "prompt": "If a²=a in a semigroup, what is a³?",
@@ -249,9 +249,9 @@
       "videos": [
         {
           "id": 509,
-          "url": "https://www.youtube.com/watch?v=OI0ZPMF1y2Q&t=960s",
-          "title": "Binary Operation & Group Theory | Semigroup, Monoid, Group | Discrete Mathematics | MAKAUT",
-          "summary": "Book-based summary: test each operation law separately using a definition or counterexample. The lecture surveys the properties that organize semigroups, monoids, and groups.",
+          "url": "https://www.youtube.com/watch?v=87gXL25-PBo&t=560s",
+          "title": "خواص العمليات الثنائية",
+          "summary": "شرح عربي لموضوع Properties of Operations، مع توجيه الفيديو إلى الجزء المرتبط بالدرس. يبدأ المقطع عند 9:20.",
           "questions": [
             {
               "prompt": "Does associativity imply commutativity?",
@@ -279,9 +279,9 @@
       "videos": [
         {
           "id": 510,
-          "url": "https://www.youtube.com/watch?v=OI0ZPMF1y2Q&t=1500s",
-          "title": "Binary Operation & Group Theory | Semigroup, Monoid, Group | Discrete Mathematics | MAKAUT",
-          "summary": "Book-based summary: compare structures by the additional properties each one requires and verify all earlier axioms remain in force. The lesson presents the hierarchy from operations to groups.",
+          "url": "https://www.youtube.com/watch?v=Yp33AKL-_U0&t=940s",
+          "title": "تدرج البنى الجبرية",
+          "summary": "شرح عربي لموضوع The Hierarchy of Structures، مع توجيه الفيديو إلى الجزء المرتبط بالدرس. يبدأ المقطع عند 15:40.",
           "questions": [
             {
               "prompt": "What property distinguishes a monoid from a semigroup?",
@@ -309,9 +309,9 @@
       "videos": [
         {
           "id": 511,
-          "url": "https://www.youtube.com/watch?v=OI0ZPMF1y2Q&t=1800s",
-          "title": "Binary Operation & Group Theory | Semigroup, Monoid, Group | Discrete Mathematics | MAKAUT",
-          "summary": "Book-based summary: count operation tables by choosing an output independently for each ordered input pair, and use the operation laws to prove uniqueness and preservation facts. The linked lesson reviews core algebraic structure results.",
+          "url": "https://www.youtube.com/watch?v=lKDkHfMxYRI&t=1s",
+          "title": "مبرهنات أساسية وحقائق العد في البنى الجبرية",
+          "summary": "شرح عربي لموضوع Basic Theorems and Counting Facts، مع توجيه الفيديو إلى الجزء المرتبط بالدرس.",
           "questions": [
             {
               "prompt": "How many binary operations exist on a 2-element set?",

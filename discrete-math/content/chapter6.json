@@ -9,9 +9,9 @@
       "videos": [
         {
           "id": 601,
-          "url": "https://www.youtube.com/watch?v=ewQL4U9Tfr4",
-          "title": "Definition of Group and examples",
-          "summary": "Book-based summary: verify closure, associativity, identity, and inverses to establish a group; then test commutativity for an Abelian group. The lesson is explicitly about group definitions and examples.",
+          "url": "https://www.youtube.com/watch?v=e9aRDGYXGa0&t=2s",
+          "title": "تعريف الزمرة والزمر الإبدالية",
+          "summary": "شرح عربي لموضوع Groups and Abelian Groups، مع توجيه الفيديو إلى الجزء المرتبط بالدرس.",
           "questions": [
             {
               "prompt": "What is the identity in (ℤ,+)?",
@@ -39,9 +39,9 @@
       "videos": [
         {
           "id": 602,
-          "url": "https://www.youtube.com/watch?v=BwHspSCXFNM",
-          "title": "Group Multiplication Tables | Cayley Tables  (Abstract Algebra)",
-          "summary": "Book-based summary: read products from the row and column labels, locate the identity row and column, and find inverses where products equal identity. The lesson explains how Cayley tables encode small groups.",
+          "url": "https://www.youtube.com/watch?v=5dxBde8WTBI",
+          "title": "جداول كايلي للزمر",
+          "summary": "شرح عربي لموضوع Cayley Tables of Groups، مع توجيه الفيديو إلى الجزء المرتبط بالدرس.",
           "questions": [
             {
               "prompt": "How many entries does a Cayley table for a group of order 5 contain?",
@@ -69,9 +69,9 @@
       "videos": [
         {
           "id": 603,
-          "url": "https://www.youtube.com/watch?v=93fFc3Zi-SQ",
-          "title": "Properties of Group",
-          "summary": "Book-based summary: apply associativity, identity, and inverses to derive cancellation and uniqueness results. The linked lesson focuses on standard properties of groups.",
+          "url": "https://www.youtube.com/watch?v=lKDkHfMxYRI&t=2s",
+          "title": "خواص الزمر الأساسية",
+          "summary": "شرح عربي لموضوع Basic Properties of Groups، مع توجيه الفيديو إلى الجزء المرتبط بالدرس.",
           "questions": [
             {
               "prompt": "In a group, can an element have two different inverses?",
@@ -99,9 +99,9 @@
       "videos": [
         {
           "id": 604,
-          "url": "https://www.youtube.com/watch?v=EcChWXejZq0",
-          "title": "Subgroups",
-          "summary": "Book-based summary: check a candidate subset for identity, closure, and inverses (or use an equivalent subgroup test). The linked lesson is dedicated to subgroups.",
+          "url": "https://www.youtube.com/watch?v=ntTHs72JuJQ",
+          "title": "الزمر الجزئية",
+          "summary": "شرح عربي لموضوع Subgroups، مع توجيه الفيديو إلى الجزء المرتبط بالدرس.",
           "questions": [
             {
               "prompt": "Is {0,3,6,9} a subgroup of (ℤ₁₂,+₁₂)?",
@@ -129,9 +129,9 @@
       "videos": [
         {
           "id": 605,
-          "url": "https://www.youtube.com/watch?v=8A84sA1YuPw",
-          "title": "Cyclic Groups  (Abstract Algebra)",
-          "summary": "Book-based summary: generate a group by repeatedly applying one element, and determine its order by finding the first positive exponent that returns identity. The lesson defines cyclic groups and discusses generators.",
+          "url": "https://www.youtube.com/watch?v=dVyF_J-Ol2g",
+          "title": "رتبة العنصر والزمر الدورية",
+          "summary": "شرح عربي لموضوع Order of an Element and Cyclic Groups، مع توجيه الفيديو إلى الجزء المرتبط بالدرس.",
           "questions": [
             {
               "prompt": "Find the order of 3 in (ℤ₁₂,+₁₂).",
@@ -159,9 +159,9 @@
       "videos": [
         {
           "id": 606,
-          "url": "https://www.youtube.com/watch?v=qE21jKGrbFM",
-          "title": "Cosets and Lagranges Theorem",
-          "summary": "Book-based summary: form cosets by combining a fixed group element with every subgroup element, then use their equal sizes to divide the group. The lesson covers cosets and Lagrange’s theorem.",
+          "url": "https://www.youtube.com/watch?v=1W_1jUsmpYw",
+          "title": "الفئات الجانبية ومبرهنة لاغرانج",
+          "summary": "شرح عربي لموضوع Cosets and Lagrange’s Theorem، مع توجيه الفيديو إلى الجزء المرتبط بالدرس.",
           "questions": [
             {
               "prompt": "If |G|=12 and H is a subgroup, which values can |H| have?",
@@ -189,9 +189,9 @@
       "videos": [
         {
           "id": 607,
-          "url": "https://www.youtube.com/watch?v=YPNiTKAvizY",
-          "title": "Permutation Groups",
-          "summary": "Book-based summary: represent permutations as bijections, compose them in the stated order, and identify identity and inverse permutations. The lesson introduces permutation groups.",
+          "url": "https://www.youtube.com/watch?v=OKcEJfJiO0s",
+          "title": "زمر التبديلات",
+          "summary": "شرح عربي لموضوع Permutation Groups، مع توجيه الفيديو إلى الجزء المرتبط بالدرس.",
           "questions": [
             {
               "prompt": "How many elements are in S₃?",
@@ -219,9 +219,9 @@
       "videos": [
         {
           "id": 608,
-          "url": "https://www.youtube.com/watch?v=4YNteXyGCX8",
-          "title": "Group Theory 1 - Isomorphisms Part 1",
-          "summary": "Book-based summary: verify operation preservation for a homomorphism and add bijectivity to obtain an isomorphism. The lecture series explicitly covers group homomorphisms and isomorphisms.",
+          "url": "https://www.youtube.com/watch?v=f3g1AroWsh4",
+          "title": "التشاكلات والتماثلات بين الزمر",
+          "summary": "شرح عربي لموضوع Homomorphisms and Isomorphisms of Groups، مع توجيه الفيديو إلى الجزء المرتبط بالدرس.",
           "questions": [
             {
               "prompt": "What does φ(ab)=φ(a)φ(b) express?",
@@ -249,9 +249,9 @@
       "videos": [
         {
           "id": 609,
-          "url": "https://www.youtube.com/watch?v=ewQL4U9Tfr4&t=400s",
-          "title": "Definition of Group and examples",
-          "summary": "Book-based summary: compare standard groups by their underlying set and operation, then identify their identity, inverses, and whether they are Abelian. The lesson gives group examples.",
+          "url": "https://www.youtube.com/watch?v=7cBMaUD9dG8",
+          "title": "أمثلة قياسية للزمر",
+          "summary": "شرح عربي لموضوع Standard Examples of Groups، مع توجيه الفيديو إلى الجزء المرتبط بالدرس.",
           "questions": [
             {
               "prompt": "Is (ℤ₇,+₇) a group?",
@@ -279,9 +279,9 @@
       "videos": [
         {
           "id": 610,
-          "url": "https://www.youtube.com/watch?v=qE21jKGrbFM&t=400s",
-          "title": "Cosets and Lagranges Theorem",
-          "summary": "Book-based summary: apply divisibility of subgroup order and element order by the finite group order, and use the inverse and cancellation identities derived from the axioms. The lesson develops Lagrange’s theorem.",
+          "url": "https://www.youtube.com/watch?v=DHL6hhKkw28",
+          "title": "مبرهنات وقواعد في نظرية الزمر",
+          "summary": "شرح عربي لموضوع Theorems and Rules، مع توجيه الفيديو إلى الجزء المرتبط بالدرس.",
           "questions": [
             {
               "prompt": "If a finite group has order 10, can it have a subgroup of order 4?",
@@ -309,9 +309,9 @@
       "videos": [
         {
           "id": 611,
-          "url": "https://www.youtube.com/watch?v=YPNiTKAvizY&t=300s",
-          "title": "Permutation Groups",
-          "summary": "Book-based summary: use factorial counts for permutations and divisibility constraints from Lagrange’s theorem to check possible subgroup or element orders. The lesson connects permutation groups with their finite sizes.",
+          "url": "https://www.youtube.com/watch?v=PMGkDskGeok",
+          "title": "حقائق العد في زمر التبديلات",
+          "summary": "شرح عربي لموضوع Counting Facts، مع توجيه الفيديو إلى الجزء المرتبط بالدرس.",
           "questions": [
             {
               "prompt": "How many permutations are there of 4 distinct objects?",
