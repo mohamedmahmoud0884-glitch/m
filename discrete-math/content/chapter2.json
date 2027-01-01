@@ -189,7 +189,7 @@
       "videos": [
         {
           "id": 207,
-          "url": "https://www.youtube.com/watch?v=lhELGQAV4gg&t=700s",
+          "url": "https://www.youtube.com/watch?v=lhELGQAV4gg&t=715s",
           "title": "Flow of Program - Flowcharts & Pseudocode",
           "summary": "Book-based summary: read an assignment arrow as storing a newly computed value, then trace updates in order. Input, processing, and output blocks make a procedure’s data flow explicit; the linked lesson explains flowcharts and pseudocode.",
           "questions": [
@@ -219,7 +219,7 @@
       "videos": [
         {
           "id": 208,
-          "url": "https://www.youtube.com/watch?v=lhELGQAV4gg&t=80s",
+          "url": "https://www.youtube.com/watch?v=lhELGQAV4gg&t=82s",
           "title": "Flow of Program - Flowcharts & Pseudocode",
           "summary": "Book-based summary: a decision tests a Boolean condition and follows the matching branch; nested tests must be ordered so earlier cases do not capture later ones. The lesson illustrates conditions in flowcharts and pseudocode.",
           "questions": [
@@ -249,9 +249,9 @@
       "videos": [
         {
           "id": 209,
-          "url": "https://www.youtube.com/watch?v=eSYeHlwDCNA",
-          "title": "Computer Science Basics: Sequences, Selections, and Loops",
-          "summary": "Book-based summary: use a FOR loop when the iteration range or count is known, and check whether the endpoint is included to avoid off-by-one errors. The video introduces selection and loop structures.",
+          "url": "https://www.youtube.com/watch?v=QpLf-0MfAgc&t=118s",
+          "title": "for loops with range() | Intro to CS - Python | Khan Academy",
+          "summary": "Book-based summary: use FOR when the number of repetitions or index range is known. Khan Academy lesson: 1:58 is the trace of a fixed-count for loop.",
           "questions": [
             {
               "prompt": "How many times does FOR i←3 TO 9 run when both endpoints are included?",
@@ -279,9 +279,9 @@
       "videos": [
         {
           "id": 210,
-          "url": "https://www.youtube.com/watch?v=lhELGQAV4gg&t=500s",
-          "title": "Flow of Program - Flowcharts & Pseudocode",
-          "summary": "Book-based summary: a WHILE loop may execute zero times if its condition starts false, and it must make progress toward termination. The linked lesson covers loop logic in flowcharts and pseudocode.",
+          "url": "https://www.youtube.com/watch?v=KsiWTrZQFXg&t=72s",
+          "title": "while loops | Intro to CS - Python | Khan Academy",
+          "summary": "Book-based summary: use WHILE when repetition continues while a condition holds; initialize and update the loop variable so it terminates. Khan Academy lesson: 1:12 begins the while-loop syntax and condition-controlled repetition.",
           "questions": [
             {
               "prompt": "If a WHILE condition is false before the first check, how many times does the body run?",
@@ -309,9 +309,9 @@
       "videos": [
         {
           "id": 211,
-          "url": "https://www.youtube.com/watch?v=eSYeHlwDCNA&t=900s",
-          "title": "Computer Science Basics: Sequences, Selections, and Loops",
-          "summary": "Book-based summary: initialize counters and totals before iteration, update them under the correct condition, and trace their values after each pass. The video provides loop and algorithm examples that use this pattern.",
+          "url": "https://www.youtube.com/watch?v=UkF93x4N7uc&t=259s",
+          "title": "Useful Programming Construct You Will Use: Accumulator Pattern",
+          "summary": "Book-based summary: initialize counters and totals before iteration, update them under the correct condition, and trace their values after each pass. The video provides loop and algorithm examples that use this pattern. The count variation begins at 4:19 and demonstrates counting items with an accumulator inside a loop.",
           "questions": [
             {
               "prompt": "For L=[4,−2,7,0,5], count positive values and sum them. What are the results?",
@@ -339,9 +339,9 @@
       "videos": [
         {
           "id": 212,
-          "url": "https://www.youtube.com/watch?v=nLRL_NcnK-4",
+          "url": "https://www.youtube.com/watch?v=nLRL_NcnK-4&t=288s",
           "title": "Harvard CS50’s Introduction to Programming with Python – Full University Course",
-          "summary": "Book-based summary: define a named block, pass inputs through parameters, call it with arguments, and use a returned value when needed. The linked CS50 lesson covers functions, parameters, and return values.",
+          "summary": "Book-based summary: define a named block, pass inputs through parameters, call it with arguments, and use a returned value when needed. The CS50P lecture starts its functions material at 4:48.",
           "questions": [
             {
               "prompt": "A function receives x and returns x². What is its result for x=5?",
@@ -399,9 +399,9 @@
       "videos": [
         {
           "id": 214,
-          "url": "https://www.youtube.com/watch?v=lhELGQAV4gg&t=1200s",
+          "url": "https://www.youtube.com/watch?v=lhELGQAV4gg&t=779s",
           "title": "Flow of Program - Flowcharts & Pseudocode",
-          "summary": "Book-based summary: identify each construct by its job—assignment stores a value, a condition selects a path, a loop repeats steps, and input/output exchanges data. The video demonstrates pseudocode constructs alongside flowcharts.",
+          "summary": "Book-based summary: recognize assignment, condition, iteration, and input/output constructs in pseudocode. The pseudocode example begins at 12:59. The earlier 20:00 offset landed in a separate flowchart explanation.",
           "questions": [
             {
               "prompt": "Which construct stores a computed value in a variable?",
@@ -429,9 +429,9 @@
       "videos": [
         {
           "id": 215,
-          "url": "https://www.youtube.com/watch?v=eSYeHlwDCNA&t=1200s",
-          "title": "Computer Science Basics: Sequences, Selections, and Loops",
-          "summary": "Book-based summary: compare fixed-range repetition with condition-controlled repetition, then verify the loop’s stopping condition and endpoint behavior. The linked lesson introduces loop selection and control flow.",
+          "url": "https://www.youtube.com/watch?v=QpLf-0MfAgc&t=222s",
+          "title": "for loops with range() | Intro to CS - Python | Khan Academy",
+          "summary": "Book-based summary: use FOR for a known number of repetitions and WHILE for condition-controlled repetition. The 3:42 segment directly explains when to choose a while loop versus a fixed-count for loop.",
           "questions": [
             {
               "prompt": "Which loop is a natural choice for processing exactly 20 indexed items?",

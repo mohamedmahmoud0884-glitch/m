@@ -10,9 +10,9 @@
         "videos": [
           {
             "id": 101,
-            "url": "https://www.youtube.com/watch?v=3nH-YS8Es_U",
+            "url": "https://www.youtube.com/watch?v=3nH-YS8Es_U&t=117s",
             "title": "Set Operations, Identities, and Properties | Set Theory | Discrete Math",
-            "summary": "Book-based summary: define a set by its elements, distinguish membership from subset notation, and identify the universe used in a discussion. The video description says it also introduces these set basics before operations.",
+            "summary": "Book-based summary: a set is a collection of distinct objects, and x∈A or x∉A states whether x is a member. This lecture reaches set membership at 1:57.",
             "done": false,
             "questions": [
               {
@@ -605,7 +605,7 @@
         "videos": [
           {
             "id": 207,
-            "url": "https://www.youtube.com/watch?v=lhELGQAV4gg&t=700s",
+            "url": "https://www.youtube.com/watch?v=lhELGQAV4gg&t=715s",
             "title": "Flow of Program - Flowcharts & Pseudocode",
             "summary": "Book-based summary: read an assignment arrow as storing a newly computed value, then trace updates in order. Input, processing, and output blocks make a procedure’s data flow explicit; the linked lesson explains flowcharts and pseudocode.",
             "done": false,
@@ -636,7 +636,7 @@
         "videos": [
           {
             "id": 208,
-            "url": "https://www.youtube.com/watch?v=lhELGQAV4gg&t=80s",
+            "url": "https://www.youtube.com/watch?v=lhELGQAV4gg&t=82s",
             "title": "Flow of Program - Flowcharts & Pseudocode",
             "summary": "Book-based summary: a decision tests a Boolean condition and follows the matching branch; nested tests must be ordered so earlier cases do not capture later ones. The lesson illustrates conditions in flowcharts and pseudocode.",
             "done": false,
@@ -667,9 +667,9 @@
         "videos": [
           {
             "id": 209,
-            "url": "https://www.youtube.com/watch?v=eSYeHlwDCNA",
-            "title": "Computer Science Basics: Sequences, Selections, and Loops",
-            "summary": "Book-based summary: use a FOR loop when the iteration range or count is known, and check whether the endpoint is included to avoid off-by-one errors. The video introduces selection and loop structures.",
+            "url": "https://www.youtube.com/watch?v=QpLf-0MfAgc&t=118s",
+            "title": "for loops with range() | Intro to CS - Python | Khan Academy",
+            "summary": "Book-based summary: use FOR when the number of repetitions or index range is known. Khan Academy lesson: 1:58 is the trace of a fixed-count for loop.",
             "done": false,
             "questions": [
               {
@@ -698,9 +698,9 @@
         "videos": [
           {
             "id": 210,
-            "url": "https://www.youtube.com/watch?v=lhELGQAV4gg&t=500s",
-            "title": "Flow of Program - Flowcharts & Pseudocode",
-            "summary": "Book-based summary: a WHILE loop may execute zero times if its condition starts false, and it must make progress toward termination. The linked lesson covers loop logic in flowcharts and pseudocode.",
+            "url": "https://www.youtube.com/watch?v=KsiWTrZQFXg&t=72s",
+            "title": "while loops | Intro to CS - Python | Khan Academy",
+            "summary": "Book-based summary: use WHILE when repetition continues while a condition holds; initialize and update the loop variable so it terminates. Khan Academy lesson: 1:12 begins the while-loop syntax and condition-controlled repetition.",
             "done": false,
             "questions": [
               {
@@ -729,9 +729,9 @@
         "videos": [
           {
             "id": 211,
-            "url": "https://www.youtube.com/watch?v=eSYeHlwDCNA&t=900s",
-            "title": "Computer Science Basics: Sequences, Selections, and Loops",
-            "summary": "Book-based summary: initialize counters and totals before iteration, update them under the correct condition, and trace their values after each pass. The video provides loop and algorithm examples that use this pattern.",
+            "url": "https://www.youtube.com/watch?v=UkF93x4N7uc&t=259s",
+            "title": "Useful Programming Construct You Will Use: Accumulator Pattern",
+            "summary": "Book-based summary: initialize counters and totals before iteration, update them under the correct condition, and trace their values after each pass. The video provides loop and algorithm examples that use this pattern. The count variation begins at 4:19 and demonstrates counting items with an accumulator inside a loop.",
             "done": false,
             "questions": [
               {
@@ -760,9 +760,9 @@
         "videos": [
           {
             "id": 212,
-            "url": "https://www.youtube.com/watch?v=nLRL_NcnK-4",
+            "url": "https://www.youtube.com/watch?v=nLRL_NcnK-4&t=288s",
             "title": "Harvard CS50’s Introduction to Programming with Python – Full University Course",
-            "summary": "Book-based summary: define a named block, pass inputs through parameters, call it with arguments, and use a returned value when needed. The linked CS50 lesson covers functions, parameters, and return values.",
+            "summary": "Book-based summary: define a named block, pass inputs through parameters, call it with arguments, and use a returned value when needed. The CS50P lecture starts its functions material at 4:48.",
             "done": false,
             "questions": [
               {
@@ -822,9 +822,9 @@
         "videos": [
           {
             "id": 214,
-            "url": "https://www.youtube.com/watch?v=lhELGQAV4gg&t=1200s",
+            "url": "https://www.youtube.com/watch?v=lhELGQAV4gg&t=779s",
             "title": "Flow of Program - Flowcharts & Pseudocode",
-            "summary": "Book-based summary: identify each construct by its job—assignment stores a value, a condition selects a path, a loop repeats steps, and input/output exchanges data. The video demonstrates pseudocode constructs alongside flowcharts.",
+            "summary": "Book-based summary: recognize assignment, condition, iteration, and input/output constructs in pseudocode. The pseudocode example begins at 12:59. The earlier 20:00 offset landed in a separate flowchart explanation.",
             "done": false,
             "questions": [
               {
@@ -853,9 +853,9 @@
         "videos": [
           {
             "id": 215,
-            "url": "https://www.youtube.com/watch?v=eSYeHlwDCNA&t=1200s",
-            "title": "Computer Science Basics: Sequences, Selections, and Loops",
-            "summary": "Book-based summary: compare fixed-range repetition with condition-controlled repetition, then verify the loop’s stopping condition and endpoint behavior. The linked lesson introduces loop selection and control flow.",
+            "url": "https://www.youtube.com/watch?v=QpLf-0MfAgc&t=222s",
+            "title": "for loops with range() | Intro to CS - Python | Khan Academy",
+            "summary": "Book-based summary: use FOR for a known number of repetitions and WHILE for condition-controlled repetition. The 3:42 segment directly explains when to choose a while loop versus a fixed-count for loop.",
             "done": false,
             "questions": [
               {
@@ -890,7 +890,7 @@
         "videos": [
           {
             "id": 301,
-            "url": "https://www.youtube.com/watch?v=D6n13492oSU&t=0s",
+            "url": "https://www.youtube.com/watch?v=D6n13492oSU&t=105s",
             "title": "Mathematical Induction, Strong Induction & Recursion — Discrete Mathematics | 5",
             "summary": "Book-based summary: identify the starting integer, establish its base case, assume the statement at k, and derive it at k+1. The lesson introduces ordinary and strong induction with worked examples.",
             "done": false,
@@ -921,9 +921,9 @@
         "videos": [
           {
             "id": 302,
-            "url": "https://www.youtube.com/watch?v=D6n13492oSU&t=1322s",
+            "url": "https://www.youtube.com/watch?v=D6n13492oSU&t=1442s",
             "title": "Mathematical Induction, Strong Induction & Recursion — Discrete Mathematics | 5",
-            "summary": "Book-based summary: use the proof checklist to separate the verified base case, the temporary hypothesis, and the algebra or logic that establishes the next case. The lecture discusses induction-proof guidelines.",
+            "summary": "Book-based summary: follow the proof checklist: state P(n), verify the base case, assume P(k), prove P(k+1), and conclude. The link starts at the lecture’s induction-proof guidelines (24:02).",
             "done": false,
             "questions": [
               {
@@ -1138,9 +1138,9 @@
         "videos": [
           {
             "id": 309,
-            "url": "https://www.youtube.com/watch?v=D6n13492oSU&t=1717s",
+            "url": "https://www.youtube.com/watch?v=D6n13492oSU&t=0s",
             "title": "Mathematical Induction, Strong Induction & Recursion — Discrete Mathematics | 5",
-            "summary": "Book-based summary: distinguish proving that every case satisfies a property from computing values through smaller subproblems. The lecture explicitly compares induction and recursion.",
+            "summary": "Book-based summary: induction proves a property for all cases; recursion defines or computes a value from smaller cases. The lecture introduces both together at 0:00, which is the closest match for this comparison topic.",
             "done": false,
             "questions": [
               {
@@ -1169,9 +1169,9 @@
         "videos": [
           {
             "id": 310,
-            "url": "https://www.youtube.com/watch?v=D6n13492oSU&t=1442s",
+            "url": "https://www.youtube.com/watch?v=D6n13492oSU&t=221s",
             "title": "Mathematical Induction, Strong Induction & Recursion — Discrete Mathematics | 5",
-            "summary": "Book-based summary: choose the correct induction template, identify required starting cases, and use only the allowed hypothesis in the step. The lecture presents guidelines for induction proofs.",
+            "summary": "Book-based summary: use the induction checklist to check the claim, base case, hypothesis, inductive step, and conclusion. This link starts at the lecture’s important points about using induction (3:41).",
             "done": false,
             "questions": [
               {
@@ -1200,9 +1200,9 @@
         "videos": [
           {
             "id": 311,
-            "url": "https://www.youtube.com/watch?v=D6n13492oSU&t=2087s",
+            "url": "https://www.youtube.com/watch?v=D6n13492oSU&t=406s",
             "title": "Mathematical Induction, Strong Induction & Recursion — Discrete Mathematics | 5",
-            "summary": "Book-based summary: identify standard recurrence, factorial, and divisibility structures before choosing a proof step. The lecture reviews well-ordering, recursive definitions, and Fibonacci facts used in these arguments.",
+            "summary": "This book section collects standard induction facts. In the lecture, use 6:46 for a summation formula, 12:34 for inequalities, 14:18 for divisibility, and 40:42 for Fibonacci numbers; the link opens at the first relevant example.",
             "done": false,
             "questions": [
               {

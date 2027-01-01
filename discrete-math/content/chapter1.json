@@ -9,9 +9,9 @@
       "videos": [
         {
           "id": 101,
-          "url": "https://www.youtube.com/watch?v=3nH-YS8Es_U",
+          "url": "https://www.youtube.com/watch?v=3nH-YS8Es_U&t=117s",
           "title": "Set Operations, Identities, and Properties | Set Theory | Discrete Math",
-          "summary": "Book-based summary: define a set by its elements, distinguish membership from subset notation, and identify the universe used in a discussion. The video description says it also introduces these set basics before operations.",
+          "summary": "Book-based summary: a set is a collection of distinct objects, and x∈A or x∉A states whether x is a member. This lecture reaches set membership at 1:57.",
           "questions": [
             {
               "prompt": "If A={1,2,3}, is 2 an element of A?",
