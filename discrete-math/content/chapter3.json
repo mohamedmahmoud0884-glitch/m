@@ -11,7 +11,7 @@
           "id": 301,
           "url": "https://www.youtube.com/watch?v=FFRz-p6sRfY",
           "title": "الاستقراء الرياضي",
-          "summary": "شرح عربي لموضوع Mathematical Induction، مع توجيه الفيديو إلى الجزء المرتبط بالدرس.",
+          "summary": "فيديو عربي مستقل مرتبط بموضوع Mathematical Induction.",
           "questions": [
             {
               "prompt": "For an induction proof starting at n=1, what must the base case establish?",
@@ -39,9 +39,9 @@
       "videos": [
         {
           "id": 302,
-          "url": "https://www.youtube.com/watch?v=pKrZGwbVnlc&t=1s",
-          "title": "بنية برهان الاستقراء",
-          "summary": "شرح عربي لموضوع The Structure of an Induction Proof، مع توجيه الفيديو إلى الجزء المرتبط بالدرس.",
+          "url": "https://www.youtube.com/watch?v=pKrZGwbVnlc",
+          "title": "بنية برهان الاستقراء الرياضي",
+          "summary": "فيديو عربي مستقل مرتبط بموضوع The Structure of an Induction Proof.",
           "questions": [
             {
               "prompt": "When proving 1+3+…+(2n−1)=n², what is the induction hypothesis?",
@@ -69,9 +69,9 @@
       "videos": [
         {
           "id": 303,
-          "url": "https://www.youtube.com/watch?v=G1lxhtUqbxw&t=1s",
-          "title": "الاستقراء القوي",
-          "summary": "شرح عربي لموضوع Strong Induction، مع توجيه الفيديو إلى الجزء المرتبط بالدرس.",
+          "url": "https://www.youtube.com/watch?v=G1lxhtUqbxw",
+          "title": "الاستقراء الرياضي القوي",
+          "summary": "فيديو عربي مستقل مرتبط بموضوع Strong Induction.",
           "questions": [
             {
               "prompt": "What is assumed in the strong-induction step for P(k+1)?",
@@ -99,9 +99,9 @@
       "videos": [
         {
           "id": 304,
-          "url": "https://www.youtube.com/watch?v=YAGvr0KYl_o&t=1s",
-          "title": "توليد المتتاليات والصيغ التكرارية",
-          "summary": "الجزء العربي عن توليد المتتاليات والصيغ التكرارية، بحسب تقسيم الفيديو المنشور.",
+          "url": "https://www.youtube.com/watch?v=hPbHWaWg78g",
+          "title": "الاستقراء الرياضي وتطبيقاته",
+          "summary": "فيديو عربي مستقل مرتبط بموضوع Recursive Definitions.",
           "questions": [
             {
               "prompt": "Given a₁=4 and aₙ=aₙ₋₁+3, find a₄.",
@@ -129,9 +129,9 @@
       "videos": [
         {
           "id": 305,
-          "url": "https://www.youtube.com/watch?v=rJyTfqdCvlk&t=7876s",
-          "title": "الخوارزميات التكرارية والحالة الأساسية",
-          "summary": "شرح عربي لموضوع Recursive Algorithms: Base Case and Recursive Case، مع توجيه الفيديو إلى الجزء المرتبط بالدرس. يبدأ المقطع عند 131:16.",
+          "url": "https://www.youtube.com/watch?v=rJyTfqdCvlk",
+          "title": "الاستدعاء الذاتي في الخوارزميات",
+          "summary": "فيديو عربي مستقل مرتبط بموضوع Recursive Algorithms: Base Case and Recursive Case.",
           "questions": [
             {
               "prompt": "What is the base case of factorial n when n is a nonnegative integer?",
@@ -159,9 +159,9 @@
       "videos": [
         {
           "id": 306,
-          "url": "https://www.youtube.com/watch?v=rJyTfqdCvlk&t=6s",
-          "title": "أشجار الاستدعاء ومتتالية فيبوناتشي",
-          "summary": "شرح عربي لموضوع Recursion Trees and the Fibonacci Function، مع توجيه الفيديو إلى الجزء المرتبط بالدرس. يبدأ المقطع عند 141:16.",
+          "url": "https://www.youtube.com/watch?v=ZVEy04M0kR0",
+          "title": "الخوارزميات: الاستدعاء الذاتي وتحليلها",
+          "summary": "فيديو عربي مستقل مرتبط بموضوع Recursion Trees and the Fibonacci Function.",
           "questions": [
             {
               "prompt": "Using F₁=F₂=1, what is F₇?",
@@ -189,9 +189,9 @@
       "videos": [
         {
           "id": 307,
-          "url": "https://www.youtube.com/watch?v=rJyTfqdCvlk&t=8711s",
-          "title": "البحث الثنائي التكراري",
-          "summary": "شرح عربي لموضوع Recursive Searching: Binary Search، مع توجيه الفيديو إلى الجزء المرتبط بالدرس. يبدأ المقطع عند 145:11.",
+          "url": "https://www.youtube.com/watch?v=JD8DwwJsxXw",
+          "title": "خوارزمية البحث الثنائي ومقارنتها بالبحث الخطي",
+          "summary": "فيديو عربي مستقل مرتبط بموضوع Recursive Searching: Binary Search.",
           "questions": [
             {
               "prompt": "Can binary search be applied directly to an unsorted list?",
@@ -219,9 +219,9 @@
       "videos": [
         {
           "id": 308,
-          "url": "https://www.youtube.com/watch?v=rJyTfqdCvlk&t=10740s",
-          "title": "الترتيب بالدمج",
-          "summary": "شرح عربي لموضوع Recursive Sorting: Merge Sort، مع توجيه الفيديو إلى الجزء المرتبط بالدرس. يبدأ المقطع عند 179:00.",
+          "url": "https://www.youtube.com/watch?v=xU0S6SEA1Sc",
+          "title": "خوارزمية الترتيب بالدمج",
+          "summary": "فيديو عربي مستقل مرتبط بموضوع Recursive Sorting: Merge Sort.",
           "questions": [
             {
               "prompt": "What are the base cases in merge sort?",
@@ -249,9 +249,9 @@
       "videos": [
         {
           "id": 309,
-          "url": "https://www.youtube.com/watch?v=YAGvr0KYl_o&t=1301s",
-          "title": "الاستدلال بالتراجع وتوليد المتتاليات",
-          "summary": "الفيديو يشرح الاستدلال بالتراجع وتوليد المتتاليات، وهما الموضوعان المقارنان في هذا الدرس.",
+          "url": "https://www.youtube.com/watch?v=YAGvr0KYl_o",
+          "title": "المتتاليات العودية وعلاقتها بالاستقراء",
+          "summary": "فيديو عربي مستقل مرتبط بموضوع Induction versus Recursion.",
           "questions": [
             {
               "prompt": "Is mathematical induction itself an algorithm for computing a value?",
@@ -279,9 +279,9 @@
       "videos": [
         {
           "id": 310,
-          "url": "https://www.youtube.com/watch?v=pKrZGwbVnlc&t=2s",
-          "title": "قوالب براهين الاستقراء",
-          "summary": "شرح عربي لموضوع Proof Templates، مع توجيه الفيديو إلى الجزء المرتبط بالدرس. يبدأ المقطع عند 8:50.",
+          "url": "https://www.youtube.com/watch?v=2X4QsTo8fAs",
+          "title": "مراجعة عربية في الرياضيات المتقطعة",
+          "summary": "فيديو عربي مستقل مرتبط بموضوع Proof Templates.",
           "questions": [
             {
               "prompt": "Which proof template uses only P(k) to establish P(k+1)?",
@@ -309,9 +309,9 @@
       "videos": [
         {
           "id": 311,
-          "url": "https://www.youtube.com/watch?v=G1lxhtUqbxw&t=2s",
-          "title": "حقائق مفيدة في براهين الاستقراء",
-          "summary": "شرح عربي لموضوع Useful Facts to Recognize، مع توجيه الفيديو إلى الجزء المرتبط بالدرس. يبدأ المقطع عند 12:20.",
+          "url": "https://www.youtube.com/watch?v=NmcdiMIVWs4",
+          "title": "مقدمة في Big-O وتعقيد الخوارزميات",
+          "summary": "فيديو عربي مستقل مرتبط بموضوع Useful Facts to Recognize.",
           "questions": [
             {
               "prompt": "What is 5!?",
@@ -339,9 +339,9 @@
       "videos": [
         {
           "id": 312,
-          "url": "https://www.youtube.com/watch?v=NmcdiMIVWs4",
-          "title": "مقدمة في Big-O وتعقيد الخوارزميات",
-          "summary": "شرح عربي لمفهوم Big-O وتعقيد الخوارزميات، وهو أقرب مصدر متاح لمراجعة كلفة الخوارزميات التكرارية.",
+          "url": "https://www.youtube.com/watch?v=81T4gMgTQP4",
+          "title": "تحليل تعقيد الخوارزميات",
+          "summary": "فيديو عربي مستقل مرتبط بموضوع Recursion Rules and Costs.",
           "questions": [
             {
               "prompt": "For n≥0, a recurrence T(n)=T(n−1)+1 makes one smaller call. How many calls are made before n reaches 0, starting at n?",

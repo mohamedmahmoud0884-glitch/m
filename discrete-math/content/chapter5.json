@@ -9,9 +9,9 @@
       "videos": [
         {
           "id": 501,
-          "url": "https://www.youtube.com/watch?v=87gXL25-PBo&t=1s",
-          "title": "العمليات الثنائية والانغلاق",
-          "summary": "شرح عربي لموضوع Binary Operations and Closure، مع توجيه الفيديو إلى الجزء المرتبط بالدرس.",
+          "url": "https://www.youtube.com/watch?v=87gXL25-PBo",
+          "title": "العملية الثنائية وشروط الانغلاق",
+          "summary": "فيديو عربي مستقل مرتبط بموضوع Binary Operations and Closure.",
           "questions": [
             {
               "prompt": "Is subtraction closed on the positive integers?",
@@ -40,8 +40,8 @@
         {
           "id": 502,
           "url": "https://www.youtube.com/watch?v=DG45qTfO0JE",
-          "title": "جداول العمليات",
-          "summary": "شرح عربي لموضوع Operation Tables، مع توجيه الفيديو إلى الجزء المرتبط بالدرس.",
+          "title": "أمثلة على العمليات والبنى الجبرية",
+          "summary": "فيديو عربي مستقل مرتبط بموضوع Operation Tables.",
           "questions": [
             {
               "prompt": "In an operation table, how do you find a*b?",
@@ -70,8 +70,8 @@
         {
           "id": 503,
           "url": "https://www.youtube.com/watch?v=7THRadthJ_I",
-          "title": "التجميع والتبديل والعنصر المحايد والعناصر idempotent",
-          "summary": "شرح عربي لموضوع Associativity, Commutativity, Identity, and Idempotents، مع توجيه الفيديو إلى الجزء المرتبط بالدرس.",
+          "title": "خواص الزمر: الإبدال وعدم الإبدال",
+          "summary": "فيديو عربي مستقل مرتبط بموضوع Associativity, Commutativity, Identity, and Idempotents.",
           "questions": [
             {
               "prompt": "Is integer addition associative?",
@@ -99,9 +99,9 @@
       "videos": [
         {
           "id": 504,
-          "url": "https://www.youtube.com/watch?v=Yp33AKL-_U0&t=1s",
-          "title": "أنصاف الزمر والمونويدات",
-          "summary": "شرح عربي لموضوع Semigroups and Monoids، مع توجيه الفيديو إلى الجزء المرتبط بالدرس.",
+          "url": "https://www.youtube.com/watch?v=Yp33AKL-_U0",
+          "title": "البنيات الجبرية من الصهارة إلى الزمرة",
+          "summary": "فيديو عربي مستقل مرتبط بموضوع Semigroups and Monoids.",
           "questions": [
             {
               "prompt": "Is (ℤ,+) a monoid?",
@@ -129,9 +129,9 @@
       "videos": [
         {
           "id": 505,
-          "url": "https://www.youtube.com/watch?v=Yp33AKL-_U0&t=2s",
-          "title": "المونويد الحر للسلاسل النصية",
-          "summary": "شرح عربي لموضوع The Free Monoid of Strings، مع توجيه الفيديو إلى الجزء المرتبط بالدرس. يبدأ المقطع عند 10:20.",
+          "url": "https://www.youtube.com/watch?v=WU5CFhl9PWI",
+          "title": "مقدمة عربية في أنصاف الزمر",
+          "summary": "فيديو عربي مستقل مرتبط بموضوع The Free Monoid of Strings.",
           "questions": [
             {
               "prompt": "What is the identity string for concatenation?",
@@ -160,8 +160,8 @@
         {
           "id": 506,
           "url": "https://www.youtube.com/watch?v=qw4NSnDKNgA",
-          "title": "أنصاف الزمر والمونويدات الجزئية",
-          "summary": "شرح عربي لموضوع Subsemigroups and Submonoids، مع توجيه الفيديو إلى الجزء المرتبط بالدرس.",
+          "title": "نصف الزمرة: تعريف وأمثلة",
+          "summary": "فيديو عربي مستقل مرتبط بموضوع Subsemigroups and Submonoids.",
           "questions": [
             {
               "prompt": "Is the even integers a subsemigroup of (ℤ,+)?",
@@ -190,8 +190,8 @@
         {
           "id": 507,
           "url": "https://www.youtube.com/watch?v=iyc0rHFzRS8",
-          "title": "التشاكلات والتماثلات",
-          "summary": "شرح عربي لموضوع Homomorphisms and Isomorphisms، مع توجيه الفيديو إلى الجزء المرتبط بالدرس.",
+          "title": "التشاكلات الجبرية: أمثلة",
+          "summary": "فيديو عربي مستقل مرتبط بموضوع Homomorphisms and Isomorphisms.",
           "questions": [
             {
               "prompt": "For φ(n)=2n from (ℤ,+) to (ℤ,+), does φ preserve addition?",
@@ -219,9 +219,9 @@
       "videos": [
         {
           "id": 508,
-          "url": "https://www.youtube.com/watch?v=e9aRDGYXGa0&t=1s",
-          "title": "قوى العناصر والعناصر idempotent",
-          "summary": "شرح عربي لموضوع Powers and Idempotents، مع توجيه الفيديو إلى الجزء المرتبط بالدرس.",
+          "url": "https://www.youtube.com/watch?v=hiIvRTezCGU",
+          "title": "الزمرة الدورية وقوى عناصرها",
+          "summary": "فيديو عربي مستقل مرتبط بموضوع Powers and Idempotents.",
           "questions": [
             {
               "prompt": "If a²=a in a semigroup, what is a³?",
@@ -249,9 +249,9 @@
       "videos": [
         {
           "id": 509,
-          "url": "https://www.youtube.com/watch?v=87gXL25-PBo&t=2s",
-          "title": "خواص العمليات الثنائية",
-          "summary": "شرح عربي لموضوع Properties of Operations، مع توجيه الفيديو إلى الجزء المرتبط بالدرس. يبدأ المقطع عند 9:20.",
+          "url": "https://www.youtube.com/watch?v=5B05dE2O3jM",
+          "title": "العملية الثنائية وخواصها",
+          "summary": "فيديو عربي مستقل مرتبط بموضوع Properties of Operations.",
           "questions": [
             {
               "prompt": "Does associativity imply commutativity?",
@@ -279,9 +279,9 @@
       "videos": [
         {
           "id": 510,
-          "url": "https://www.youtube.com/watch?v=Yp33AKL-_U0&t=3s",
-          "title": "تدرج البنى الجبرية",
-          "summary": "شرح عربي لموضوع The Hierarchy of Structures، مع توجيه الفيديو إلى الجزء المرتبط بالدرس. يبدأ المقطع عند 15:40.",
+          "url": "https://www.youtube.com/watch?v=T8dmPs9qZ4A",
+          "title": "ضرب البنى الجزئية وأمثلة عليها",
+          "summary": "فيديو عربي مستقل مرتبط بموضوع The Hierarchy of Structures.",
           "questions": [
             {
               "prompt": "What property distinguishes a monoid from a semigroup?",
@@ -309,9 +309,9 @@
       "videos": [
         {
           "id": 511,
-          "url": "https://www.youtube.com/watch?v=lKDkHfMxYRI&t=1s",
-          "title": "مبرهنات أساسية وحقائق العد في البنى الجبرية",
-          "summary": "شرح عربي لموضوع Basic Theorems and Counting Facts، مع توجيه الفيديو إلى الجزء المرتبط بالدرس.",
+          "url": "https://www.youtube.com/watch?v=b7ebD2g0lhI",
+          "title": "مبرهنة أساسية في الزمر الجزئية",
+          "summary": "فيديو عربي مستقل مرتبط بموضوع Basic Theorems and Counting Facts.",
           "questions": [
             {
               "prompt": "How many binary operations exist on a 2-element set?",

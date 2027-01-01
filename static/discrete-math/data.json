@@ -12,7 +12,7 @@
             "id": 101,
             "url": "https://www.youtube.com/watch?v=GRf2-7wHz3I",
             "title": "المجموعات والعناصر والانتماء",
-            "summary": "شرح عربي لموضوع Sets, Elements, and Membership، مع توجيه الفيديو إلى الجزء المرتبط بالدرس.",
+            "summary": "شرح عربي مرتبط بموضوع Sets, Elements, and Membership.",
             "done": false,
             "questions": [
               {
@@ -41,9 +41,9 @@
         "videos": [
           {
             "id": 102,
-            "url": "https://www.youtube.com/watch?v=s6llMK3iArc&t=1s",
-            "title": "ترميز المجموعات وطريقة الوصف",
-            "summary": "شرح عربي لموضوع Roster Notation and Set-Builder Notation، مع توجيه الفيديو إلى الجزء المرتبط بالدرس.",
+            "url": "https://www.youtube.com/watch?v=wFEO-GO6GUY",
+            "title": "نظرية المجموعة وطريقة وصف عناصرها",
+            "summary": "شرح عربي مرتبط بموضوع Roster Notation and Set-Builder Notation.",
             "done": false,
             "questions": [
               {
@@ -72,9 +72,9 @@
         "videos": [
           {
             "id": 103,
-            "url": "https://www.youtube.com/watch?v=6bbXsqTttpQ&t=1s",
-            "title": "المجموعة الخالية والمنتهية وغير المنتهية",
-            "summary": "شرح عربي لموضوع Empty, Universal, Finite, and Infinite Sets، مع توجيه الفيديو إلى الجزء المرتبط بالدرس.",
+            "url": "https://www.youtube.com/watch?v=6bbXsqTttpQ",
+            "title": "أنواع المجموعات: الخالية والمنتهية وغير المنتهية",
+            "summary": "شرح عربي مرتبط بموضوع Empty, Universal, Finite, and Infinite Sets.",
             "done": false,
             "questions": [
               {
@@ -103,9 +103,9 @@
         "videos": [
           {
             "id": 104,
-            "url": "https://www.youtube.com/watch?v=192McJiZ_4Y&t=1s",
+            "url": "https://www.youtube.com/watch?v=192McJiZ_4Y",
             "title": "عدد عناصر المجموعة",
-            "summary": "شرح عربي لموضوع Cardinality، مع توجيه الفيديو إلى الجزء المرتبط بالدرس.",
+            "summary": "شرح عربي مرتبط بموضوع Cardinality.",
             "done": false,
             "questions": [
               {
@@ -134,9 +134,9 @@
         "videos": [
           {
             "id": 105,
-            "url": "https://www.youtube.com/watch?v=192McJiZ_4Y&t=2s",
-            "title": "المجموعات الجزئية وتساوي المجموعات",
-            "summary": "شرح عربي لموضوع Subsets, Proper Subsets, and Set Equality، مع توجيه الفيديو إلى الجزء المرتبط بالدرس. يبدأ المقطع عند 7:40.",
+            "url": "https://www.youtube.com/watch?v=WFLaYTOcSW0",
+            "title": "المجموعة الجزئية",
+            "summary": "شرح عربي مرتبط بموضوع Subsets, Proper Subsets, and Set Equality.",
             "done": false,
             "questions": [
               {
@@ -165,9 +165,9 @@
         "videos": [
           {
             "id": 106,
-            "url": "https://www.youtube.com/watch?v=7Ki8LVM85x8&t=1s",
-            "title": "مجموعة القوى",
-            "summary": "شرح عربي لموضوع Power Sets، مع توجيه الفيديو إلى الجزء المرتبط بالدرس.",
+            "url": "https://www.youtube.com/watch?v=IcMsoOPnWvI",
+            "title": "عائلة المجموعات ومجموعة القوى",
+            "summary": "شرح عربي مرتبط بموضوع Power Sets.",
             "done": false,
             "questions": [
               {
@@ -196,9 +196,9 @@
         "videos": [
           {
             "id": 107,
-            "url": "https://www.youtube.com/watch?v=7Ki8LVM85x8&t=2s",
-            "title": "عمليات الاتحاد والتقاطع والفرق والمتممة",
-            "summary": "شرح عربي لموضوع Union, Intersection, Difference, Complement, and Disjoint Sets، مع توجيه الفيديو إلى الجزء المرتبط بالدرس. يبدأ المقطع عند 7:50.",
+            "url": "https://www.youtube.com/watch?v=7Ki8LVM85x8",
+            "title": "عمليات المجموعات وقوانينها",
+            "summary": "شرح عربي مرتبط بموضوع Union, Intersection, Difference, Complement, and Disjoint Sets.",
             "done": false,
             "questions": [
               {
@@ -227,9 +227,9 @@
         "videos": [
           {
             "id": 108,
-            "url": "https://www.youtube.com/watch?v=192McJiZ_4Y&t=3s",
-            "title": "الضرب الديكارتي",
-            "summary": "شرح عربي لموضوع Cartesian Product، مع توجيه الفيديو إلى الجزء المرتبط بالدرس. يبدأ المقطع عند 15:30.",
+            "url": "https://www.youtube.com/watch?v=uN_hT-P457k",
+            "title": "الضرب الديكارتي للمجموعات",
+            "summary": "شرح عربي مرتبط بموضوع Cartesian Product.",
             "done": false,
             "questions": [
               {
@@ -259,8 +259,8 @@
           {
             "id": 109,
             "url": "https://www.youtube.com/watch?v=cbnJU6ks-kI",
-            "title": "استخدام مخططات فن لعمليات المجموعات",
-            "summary": "فيديو عربي يشرح مخططات فن وعمليات المجموعات، ويتناول دي مورغان وتساوي المجموعات والاتحاد.",
+            "title": "مخططات فن وعمليات المجموعات",
+            "summary": "شرح عربي مرتبط بموضوع Venn Diagrams.",
             "done": false,
             "questions": [
               {
@@ -289,9 +289,9 @@
         "videos": [
           {
             "id": 110,
-            "url": "https://www.youtube.com/watch?v=6bbXsqTttpQ&t=2s",
-            "title": "قوانين جبر المجموعات",
-            "summary": "شرح عربي لموضوع Laws of Sets، مع توجيه الفيديو إلى الجزء المرتبط بالدرس. يبدأ المقطع عند 13:00.",
+            "url": "https://www.youtube.com/watch?v=V7fmBUk1se4",
+            "title": "خواص الاتحاد وقوانين المجموعات",
+            "summary": "شرح عربي مرتبط بموضوع Laws of Sets.",
             "done": false,
             "questions": [
               {
@@ -320,9 +320,9 @@
         "videos": [
           {
             "id": 111,
-            "url": "https://www.youtube.com/watch?v=7Ki8LVM85x8&t=3s",
-            "title": "قوانين دي مورغان",
-            "summary": "شرح عربي لموضوع De Morgan’s Laws، مع توجيه الفيديو إلى الجزء المرتبط بالدرس. يبدأ المقطع عند 15:30.",
+            "url": "https://www.youtube.com/watch?v=R3je-2EAZ1A",
+            "title": "قانونا دي مورغان في المجموعات",
+            "summary": "شرح عربي مرتبط بموضوع De Morgan’s Laws.",
             "done": false,
             "questions": [
               {
@@ -353,7 +353,7 @@
             "id": 112,
             "url": "https://www.youtube.com/watch?v=xfPZE3gzjgk",
             "title": "مبدأ العد الأساسي – الجزء الأول",
-            "summary": "الجزء الأول من شرح عربي لمبدأ العد الأساسي ضمن الرياضيات المتقطعة.",
+            "summary": "شرح عربي مرتبط بموضوع Counting Rules.",
             "done": false,
             "questions": [
               {
@@ -382,9 +382,9 @@
         "videos": [
           {
             "id": 113,
-            "url": "https://www.youtube.com/watch?v=s6llMK3iArc&t=2s",
-            "title": "قواعد المجموعات الجزئية",
-            "summary": "شرح عربي لموضوع Subset Rules، مع توجيه الفيديو إلى الجزء المرتبط بالدرس. يبدأ المقطع عند 13:00.",
+            "url": "https://www.youtube.com/watch?v=NP8NLpXZcNY",
+            "title": "المجموعة الجزئية الفعلية وقواعد الاحتواء",
+            "summary": "شرح عربي مرتبط بموضوع Subset Rules.",
             "done": false,
             "questions": [
               {
@@ -419,9 +419,9 @@
         "videos": [
           {
             "id": 201,
-            "url": "https://www.youtube.com/watch?v=YAGvr0KYl_o&t=162s",
-            "title": "تعريف المتتاليات وترميزها",
-            "summary": "شرح عربي لموضوع Sequences مع فتح الفيديو عند الجزء المعلن للدرس (0:02:42).",
+            "url": "https://www.youtube.com/watch?v=HKn8SPNjtCE",
+            "title": "تعريف المتتالية وطرق توليدها",
+            "summary": "فيديو عربي مستقل مرتبط بموضوع Sequences.",
             "done": false,
             "questions": [
               {
@@ -450,9 +450,9 @@
         "videos": [
           {
             "id": 202,
-            "url": "https://www.youtube.com/watch?v=YAGvr0KYl_o&t=9944s",
+            "url": "https://www.youtube.com/watch?v=C7TOjUBQAh0",
             "title": "المتتاليات الحسابية",
-            "summary": "شرح عربي لموضوع Arithmetic Sequences مع فتح الفيديو عند الجزء المعلن للدرس (2:45:00).",
+            "summary": "فيديو عربي مستقل مرتبط بموضوع Arithmetic Sequences.",
             "done": false,
             "questions": [
               {
@@ -481,9 +481,9 @@
         "videos": [
           {
             "id": 203,
-            "url": "https://www.youtube.com/watch?v=YAGvr0KYl_o&t=12781s",
-            "title": "المتتاليات الهندسية",
-            "summary": "شرح عربي لموضوع Geometric Sequences مع فتح الفيديو عند الجزء المعلن للدرس (3:33:01).",
+            "url": "https://www.youtube.com/watch?v=Q7qgm8NO04c",
+            "title": "المتتالية الهندسية",
+            "summary": "فيديو عربي مستقل مرتبط بموضوع Geometric Sequences.",
             "done": false,
             "questions": [
               {
@@ -512,9 +512,9 @@
         "videos": [
           {
             "id": 204,
-            "url": "https://www.youtube.com/watch?v=YAGvr0KYl_o&t=695s",
-            "title": "توليد المتتاليات وصيغها التكرارية",
-            "summary": "شرح عربي لموضوع Recursive Sequences and Explicit Formulas مع فتح الفيديو عند الجزء المعلن للدرس (0:11:30).",
+            "url": "https://www.youtube.com/watch?v=XHGFPkWjDu0",
+            "title": "المتتاليات الحسابية والهندسية",
+            "summary": "فيديو عربي مستقل مرتبط بموضوع Recursive Sequences and Explicit Formulas.",
             "done": false,
             "questions": [
               {
@@ -543,9 +543,9 @@
         "videos": [
           {
             "id": 205,
-            "url": "https://www.youtube.com/watch?v=YAGvr0KYl_o&t=22772s",
+            "url": "https://www.youtube.com/watch?v=OU1auPtwyf4",
             "title": "المجاميع والترميز التجميعي",
-            "summary": "شرح عربي لموضوع Summation Notation مع فتح الفيديو عند الجزء المعلن للدرس (6:19:32).",
+            "summary": "فيديو عربي مستقل مرتبط بموضوع Summation Notation.",
             "done": false,
             "questions": [
               {
@@ -574,9 +574,9 @@
         "videos": [
           {
             "id": 206,
-            "url": "https://www.youtube.com/watch?v=xXZat9maenA&t=1s",
-            "title": "مفهوم الخوارزمية",
-            "summary": "شرح عربي لموضوع What Is an Algorithm?، مع توجيه الفيديو إلى الجزء المرتبط بالدرس.",
+            "url": "https://www.youtube.com/watch?v=xXZat9maenA",
+            "title": "محاضرة الخوارزميات",
+            "summary": "فيديو عربي مستقل مرتبط بموضوع What Is an Algorithm?.",
             "done": false,
             "questions": [
               {
@@ -605,9 +605,9 @@
         "videos": [
           {
             "id": 207,
-            "url": "https://www.youtube.com/watch?v=tnT14Wninao&t=1s",
-            "title": "الشيفرة الكاذبة: المتغيرات والإسناد والإدخال والإخراج",
-            "summary": "شرح عربي لموضوع Pseudocode: Variables, Assignment, Input, and Output، مع توجيه الفيديو إلى الجزء المرتبط بالدرس.",
+            "url": "https://www.youtube.com/watch?v=C8VxZAepGFo",
+            "title": "صياغة الخوارزمية والمتغيرات والإدخال والإخراج",
+            "summary": "فيديو عربي مستقل مرتبط بموضوع Pseudocode: Variables, Assignment, Input, and Output.",
             "done": false,
             "questions": [
               {
@@ -636,9 +636,9 @@
         "videos": [
           {
             "id": 208,
-            "url": "https://www.youtube.com/watch?v=tnT14Wninao&t=2s",
-            "title": "الشروط if و if-else",
-            "summary": "شرح عربي لموضوع Conditions: IF, IF–ELSE, and Nested Conditions، مع توجيه الفيديو إلى الجزء المرتبط بالدرس. يبدأ المقطع عند 8:30.",
+            "url": "https://www.youtube.com/watch?v=pZ5C_7EgcAs",
+            "title": "الشروط IF و ELSE في الخوارزميات",
+            "summary": "فيديو عربي مستقل مرتبط بموضوع Conditions: IF, IF–ELSE, and Nested Conditions.",
             "done": false,
             "questions": [
               {
@@ -667,9 +667,9 @@
         "videos": [
           {
             "id": 209,
-            "url": "https://www.youtube.com/watch?v=rJyTfqdCvlk&t=1s",
-            "title": "حلقات for",
-            "summary": "شرح عربي لموضوع FOR Loops، مع توجيه الفيديو إلى الجزء المرتبط بالدرس.",
+            "url": "https://www.youtube.com/watch?v=SmXZL-cXJG0",
+            "title": "حلقة FOR",
+            "summary": "فيديو عربي مستقل مرتبط بموضوع FOR Loops.",
             "done": false,
             "questions": [
               {
@@ -698,9 +698,9 @@
         "videos": [
           {
             "id": 210,
-            "url": "https://www.youtube.com/watch?v=rJyTfqdCvlk&t=2s",
-            "title": "حلقات while",
-            "summary": "شرح عربي لموضوع WHILE Loops، مع توجيه الفيديو إلى الجزء المرتبط بالدرس. يبدأ المقطع عند 3:00.",
+            "url": "https://www.youtube.com/watch?v=F-TIQu7NOuo",
+            "title": "حلقة WHILE",
+            "summary": "فيديو عربي مستقل مرتبط بموضوع WHILE Loops.",
             "done": false,
             "questions": [
               {
@@ -729,9 +729,9 @@
         "videos": [
           {
             "id": 211,
-            "url": "https://www.youtube.com/watch?v=rJyTfqdCvlk&t=3s",
-            "title": "العدادات والمراكمات",
-            "summary": "شرح عربي لموضوع Counters and Accumulators، مع توجيه الفيديو إلى الجزء المرتبط بالدرس. يبدأ المقطع عند 12:00.",
+            "url": "https://www.youtube.com/watch?v=aNYMR1sXFoQ",
+            "title": "العدادات والحلقات التكرارية",
+            "summary": "فيديو عربي مستقل مرتبط بموضوع Counters and Accumulators.",
             "done": false,
             "questions": [
               {
@@ -760,9 +760,9 @@
         "videos": [
           {
             "id": 212,
-            "url": "https://www.youtube.com/watch?v=xXZat9maenA&t=2s",
+            "url": "https://www.youtube.com/watch?v=LeQrlgZRu6Q",
             "title": "الدوال والإجراءات في الخوارزميات",
-            "summary": "شرح عربي لموضوع Functions and Procedures، مع توجيه الفيديو إلى الجزء المرتبط بالدرس. يبدأ المقطع عند 10:20.",
+            "summary": "فيديو عربي مستقل مرتبط بموضوع Functions and Procedures.",
             "done": false,
             "questions": [
               {
@@ -792,8 +792,8 @@
           {
             "id": 213,
             "url": "https://www.youtube.com/watch?v=cWgs8V-VhjE",
-            "title": "قوانين المتتاليات والمجاميع",
-            "summary": "شرح عربي لموضوع Sequence and Summation Formulas، مع توجيه الفيديو إلى الجزء المرتبط بالدرس. يبدأ المقطع عند 27:00.",
+            "title": "المتتاليات والمصفوفات والمجاميع",
+            "summary": "فيديو عربي مستقل مرتبط بموضوع Sequence and Summation Formulas.",
             "done": false,
             "questions": [
               {
@@ -822,9 +822,9 @@
         "videos": [
           {
             "id": 214,
-            "url": "https://www.youtube.com/watch?v=tnT14Wninao&t=3s",
-            "title": "تراكيب الشيفرة الكاذبة",
-            "summary": "شرح عربي لموضوع Pseudocode Constructs، مع توجيه الفيديو إلى الجزء المرتبط بالدرس. يبدأ المقطع عند 14:40.",
+            "url": "https://www.youtube.com/watch?v=tnT14Wninao",
+            "title": "محاضرة الخوارزميات: تراكيب إضافية",
+            "summary": "فيديو عربي مستقل مرتبط بموضوع Pseudocode Constructs.",
             "done": false,
             "questions": [
               {
@@ -853,9 +853,9 @@
         "videos": [
           {
             "id": 215,
-            "url": "https://www.youtube.com/watch?v=rJyTfqdCvlk&t=4s",
-            "title": "اختيار الحلقة المناسبة",
-            "summary": "شرح عربي لموضوع Choosing the Right Loop، مع توجيه الفيديو إلى الجزء المرتبط بالدرس. يبدأ المقطع عند 22:00.",
+            "url": "https://www.youtube.com/watch?v=J6au-9YhovU",
+            "title": "حلقات FOR و WHILE",
+            "summary": "فيديو عربي مستقل مرتبط بموضوع Choosing the Right Loop.",
             "done": false,
             "questions": [
               {
@@ -892,7 +892,7 @@
             "id": 301,
             "url": "https://www.youtube.com/watch?v=FFRz-p6sRfY",
             "title": "الاستقراء الرياضي",
-            "summary": "شرح عربي لموضوع Mathematical Induction، مع توجيه الفيديو إلى الجزء المرتبط بالدرس.",
+            "summary": "فيديو عربي مستقل مرتبط بموضوع Mathematical Induction.",
             "done": false,
             "questions": [
               {
@@ -921,9 +921,9 @@
         "videos": [
           {
             "id": 302,
-            "url": "https://www.youtube.com/watch?v=pKrZGwbVnlc&t=1s",
-            "title": "بنية برهان الاستقراء",
-            "summary": "شرح عربي لموضوع The Structure of an Induction Proof، مع توجيه الفيديو إلى الجزء المرتبط بالدرس.",
+            "url": "https://www.youtube.com/watch?v=pKrZGwbVnlc",
+            "title": "بنية برهان الاستقراء الرياضي",
+            "summary": "فيديو عربي مستقل مرتبط بموضوع The Structure of an Induction Proof.",
             "done": false,
             "questions": [
               {
@@ -952,9 +952,9 @@
         "videos": [
           {
             "id": 303,
-            "url": "https://www.youtube.com/watch?v=G1lxhtUqbxw&t=1s",
-            "title": "الاستقراء القوي",
-            "summary": "شرح عربي لموضوع Strong Induction، مع توجيه الفيديو إلى الجزء المرتبط بالدرس.",
+            "url": "https://www.youtube.com/watch?v=G1lxhtUqbxw",
+            "title": "الاستقراء الرياضي القوي",
+            "summary": "فيديو عربي مستقل مرتبط بموضوع Strong Induction.",
             "done": false,
             "questions": [
               {
@@ -983,9 +983,9 @@
         "videos": [
           {
             "id": 304,
-            "url": "https://www.youtube.com/watch?v=YAGvr0KYl_o&t=1s",
-            "title": "توليد المتتاليات والصيغ التكرارية",
-            "summary": "الجزء العربي عن توليد المتتاليات والصيغ التكرارية، بحسب تقسيم الفيديو المنشور.",
+            "url": "https://www.youtube.com/watch?v=hPbHWaWg78g",
+            "title": "الاستقراء الرياضي وتطبيقاته",
+            "summary": "فيديو عربي مستقل مرتبط بموضوع Recursive Definitions.",
             "done": false,
             "questions": [
               {
@@ -1014,9 +1014,9 @@
         "videos": [
           {
             "id": 305,
-            "url": "https://www.youtube.com/watch?v=rJyTfqdCvlk&t=7876s",
-            "title": "الخوارزميات التكرارية والحالة الأساسية",
-            "summary": "شرح عربي لموضوع Recursive Algorithms: Base Case and Recursive Case، مع توجيه الفيديو إلى الجزء المرتبط بالدرس. يبدأ المقطع عند 131:16.",
+            "url": "https://www.youtube.com/watch?v=rJyTfqdCvlk",
+            "title": "الاستدعاء الذاتي في الخوارزميات",
+            "summary": "فيديو عربي مستقل مرتبط بموضوع Recursive Algorithms: Base Case and Recursive Case.",
             "done": false,
             "questions": [
               {
@@ -1045,9 +1045,9 @@
         "videos": [
           {
             "id": 306,
-            "url": "https://www.youtube.com/watch?v=rJyTfqdCvlk&t=6s",
-            "title": "أشجار الاستدعاء ومتتالية فيبوناتشي",
-            "summary": "شرح عربي لموضوع Recursion Trees and the Fibonacci Function، مع توجيه الفيديو إلى الجزء المرتبط بالدرس. يبدأ المقطع عند 141:16.",
+            "url": "https://www.youtube.com/watch?v=ZVEy04M0kR0",
+            "title": "الخوارزميات: الاستدعاء الذاتي وتحليلها",
+            "summary": "فيديو عربي مستقل مرتبط بموضوع Recursion Trees and the Fibonacci Function.",
             "done": false,
             "questions": [
               {
@@ -1076,9 +1076,9 @@
         "videos": [
           {
             "id": 307,
-            "url": "https://www.youtube.com/watch?v=rJyTfqdCvlk&t=8711s",
-            "title": "البحث الثنائي التكراري",
-            "summary": "شرح عربي لموضوع Recursive Searching: Binary Search، مع توجيه الفيديو إلى الجزء المرتبط بالدرس. يبدأ المقطع عند 145:11.",
+            "url": "https://www.youtube.com/watch?v=JD8DwwJsxXw",
+            "title": "خوارزمية البحث الثنائي ومقارنتها بالبحث الخطي",
+            "summary": "فيديو عربي مستقل مرتبط بموضوع Recursive Searching: Binary Search.",
             "done": false,
             "questions": [
               {
@@ -1107,9 +1107,9 @@
         "videos": [
           {
             "id": 308,
-            "url": "https://www.youtube.com/watch?v=rJyTfqdCvlk&t=10740s",
-            "title": "الترتيب بالدمج",
-            "summary": "شرح عربي لموضوع Recursive Sorting: Merge Sort، مع توجيه الفيديو إلى الجزء المرتبط بالدرس. يبدأ المقطع عند 179:00.",
+            "url": "https://www.youtube.com/watch?v=xU0S6SEA1Sc",
+            "title": "خوارزمية الترتيب بالدمج",
+            "summary": "فيديو عربي مستقل مرتبط بموضوع Recursive Sorting: Merge Sort.",
             "done": false,
             "questions": [
               {
@@ -1138,9 +1138,9 @@
         "videos": [
           {
             "id": 309,
-            "url": "https://www.youtube.com/watch?v=YAGvr0KYl_o&t=1301s",
-            "title": "الاستدلال بالتراجع وتوليد المتتاليات",
-            "summary": "الفيديو يشرح الاستدلال بالتراجع وتوليد المتتاليات، وهما الموضوعان المقارنان في هذا الدرس.",
+            "url": "https://www.youtube.com/watch?v=YAGvr0KYl_o",
+            "title": "المتتاليات العودية وعلاقتها بالاستقراء",
+            "summary": "فيديو عربي مستقل مرتبط بموضوع Induction versus Recursion.",
             "done": false,
             "questions": [
               {
@@ -1169,9 +1169,9 @@
         "videos": [
           {
             "id": 310,
-            "url": "https://www.youtube.com/watch?v=pKrZGwbVnlc&t=2s",
-            "title": "قوالب براهين الاستقراء",
-            "summary": "شرح عربي لموضوع Proof Templates، مع توجيه الفيديو إلى الجزء المرتبط بالدرس. يبدأ المقطع عند 8:50.",
+            "url": "https://www.youtube.com/watch?v=2X4QsTo8fAs",
+            "title": "مراجعة عربية في الرياضيات المتقطعة",
+            "summary": "فيديو عربي مستقل مرتبط بموضوع Proof Templates.",
             "done": false,
             "questions": [
               {
@@ -1200,9 +1200,9 @@
         "videos": [
           {
             "id": 311,
-            "url": "https://www.youtube.com/watch?v=G1lxhtUqbxw&t=2s",
-            "title": "حقائق مفيدة في براهين الاستقراء",
-            "summary": "شرح عربي لموضوع Useful Facts to Recognize، مع توجيه الفيديو إلى الجزء المرتبط بالدرس. يبدأ المقطع عند 12:20.",
+            "url": "https://www.youtube.com/watch?v=NmcdiMIVWs4",
+            "title": "مقدمة في Big-O وتعقيد الخوارزميات",
+            "summary": "فيديو عربي مستقل مرتبط بموضوع Useful Facts to Recognize.",
             "done": false,
             "questions": [
               {
@@ -1231,9 +1231,9 @@
         "videos": [
           {
             "id": 312,
-            "url": "https://www.youtube.com/watch?v=NmcdiMIVWs4",
-            "title": "مقدمة في Big-O وتعقيد الخوارزميات",
-            "summary": "شرح عربي لمفهوم Big-O وتعقيد الخوارزميات، وهو أقرب مصدر متاح لمراجعة كلفة الخوارزميات التكرارية.",
+            "url": "https://www.youtube.com/watch?v=81T4gMgTQP4",
+            "title": "تحليل تعقيد الخوارزميات",
+            "summary": "فيديو عربي مستقل مرتبط بموضوع Recursion Rules and Costs.",
             "done": false,
             "questions": [
               {
@@ -1268,9 +1268,9 @@
         "videos": [
           {
             "id": 401,
-            "url": "https://www.youtube.com/watch?v=JYdKdPOF5Ho&t=1s",
-            "title": "العلاقات والأزواج المرتبة والضرب الديكارتي",
-            "summary": "شرح عربي لموضوع Relations, Ordered Pairs, and Cartesian Products، مع توجيه الفيديو إلى الجزء المرتبط بالدرس.",
+            "url": "https://www.youtube.com/watch?v=rhVon_BL0c4",
+            "title": "العلاقة على مجموعة والأزواج المرتبة",
+            "summary": "شرح عربي مرتبط بموضوع Relations, Ordered Pairs, and Cartesian Products.",
             "done": false,
             "questions": [
               {
@@ -1299,9 +1299,9 @@
         "videos": [
           {
             "id": 402,
-            "url": "https://www.youtube.com/watch?v=yo5uTs-agBQ",
-            "title": "المجال والمجال المقابل والمدى",
-            "summary": "شرح عربي لموضوع Domain, Codomain, and Range، مع توجيه الفيديو إلى الجزء المرتبط بالدرس.",
+            "url": "https://www.youtube.com/watch?v=ubM90xJn76E",
+            "title": "المجال والمدى ومعكوس العلاقة",
+            "summary": "شرح عربي مرتبط بموضوع Domain, Codomain, and Range.",
             "done": false,
             "questions": [
               {
@@ -1330,9 +1330,9 @@
         "videos": [
           {
             "id": 403,
-            "url": "https://www.youtube.com/watch?v=JYdKdPOF5Ho&t=2s",
-            "title": "تمثيل العلاقات بالمصفوفات والرسوم الموجهة",
-            "summary": "شرح عربي لموضوع Representing Relations: Matrices and Directed Graphs، مع توجيه الفيديو إلى الجزء المرتبط بالدرس. يبدأ المقطع عند 7:10.",
+            "url": "https://www.youtube.com/watch?v=JYdKdPOF5Ho",
+            "title": "تمثيل العلاقات وخواصها",
+            "summary": "شرح عربي مرتبط بموضوع Representing Relations: Matrices and Directed Graphs.",
             "done": false,
             "questions": [
               {
@@ -1361,9 +1361,9 @@
         "videos": [
           {
             "id": 404,
-            "url": "https://www.youtube.com/watch?v=ND1fJansM8w&t=1s",
-            "title": "خواص العلاقات على مجموعة",
-            "summary": "شرح عربي لموضوع Properties of Relations on a Set، مع توجيه الفيديو إلى الجزء المرتبط بالدرس.",
+            "url": "https://www.youtube.com/watch?v=cSSXepvGlHg",
+            "title": "العلاقات الانعكاسية والذاتية",
+            "summary": "شرح عربي مرتبط بموضوع Properties of Relations on a Set.",
             "done": false,
             "questions": [
               {
@@ -1392,9 +1392,9 @@
         "videos": [
           {
             "id": 405,
-            "url": "https://www.youtube.com/watch?v=ND1fJansM8w&t=2s",
-            "title": "علاقات التكافؤ وفئات التكافؤ",
-            "summary": "شرح عربي لموضوع Equivalence Relations and Equivalence Classes، مع توجيه الفيديو إلى الجزء المرتبط بالدرس. يبدأ المقطع عند 8:30.",
+            "url": "https://www.youtube.com/watch?v=dZRbmpFv10s",
+            "title": "صفوف التكافؤ – الجزء الأول",
+            "summary": "شرح عربي مرتبط بموضوع Equivalence Relations and Equivalence Classes.",
             "done": false,
             "questions": [
               {
@@ -1423,9 +1423,9 @@
         "videos": [
           {
             "id": 406,
-            "url": "https://www.youtube.com/watch?v=ND1fJansM8w&t=3s",
-            "title": "الترتيب الجزئي ومخططات هاس",
-            "summary": "شرح عربي لموضوع Partial Orders and Hasse Diagrams، مع توجيه الفيديو إلى الجزء المرتبط بالدرس. يبدأ المقطع عند 17:00.",
+            "url": "https://www.youtube.com/watch?v=dSb3g8PdyJs",
+            "title": "العلاقات المرتبة جزئيًا وكليًا",
+            "summary": "شرح عربي مرتبط بموضوع Partial Orders and Hasse Diagrams.",
             "done": false,
             "questions": [
               {
@@ -1454,9 +1454,9 @@
         "videos": [
           {
             "id": 407,
-            "url": "https://www.youtube.com/watch?v=JYdKdPOF5Ho&t=3s",
-            "title": "تركيب العلاقات ومعكوسها",
-            "summary": "شرح عربي لموضوع Composition and Inverse of Relations، مع توجيه الفيديو إلى الجزء المرتبط بالدرس. يبدأ المقطع عند 15:20.",
+            "url": "https://www.youtube.com/watch?v=Jb-q3XorONg",
+            "title": "العلاقات – الجزء الثاني",
+            "summary": "شرح عربي مرتبط بموضوع Composition and Inverse of Relations.",
             "done": false,
             "questions": [
               {
@@ -1485,9 +1485,9 @@
         "videos": [
           {
             "id": 408,
-            "url": "https://www.youtube.com/watch?v=LyG6CUJTH-0",
-            "title": "مقدمة في الدوال",
-            "summary": "شرح عربي لموضوع Functions، مع توجيه الفيديو إلى الجزء المرتبط بالدرس.",
+            "url": "https://www.youtube.com/watch?v=szXEykUAC3o",
+            "title": "الدالة أو التطبيق",
+            "summary": "شرح عربي مرتبط بموضوع Functions.",
             "done": false,
             "questions": [
               {
@@ -1516,9 +1516,9 @@
         "videos": [
           {
             "id": 409,
-            "url": "https://www.youtube.com/watch?v=oyQ9LVH6Lys",
-            "title": "الدوال المتباينة والشاملة والتقابلية",
-            "summary": "شرح عربي لموضوع One-to-One, Onto, and Bijective Functions، مع توجيه الفيديو إلى الجزء المرتبط بالدرس. يبدأ المقطع عند 10:00.",
+            "url": "https://www.youtube.com/watch?v=Ixk1Q28Fcsc",
+            "title": "أنواع التطبيقات – الجزء الأول",
+            "summary": "شرح عربي مرتبط بموضوع One-to-One, Onto, and Bijective Functions.",
             "done": false,
             "questions": [
               {
@@ -1547,9 +1547,9 @@
         "videos": [
           {
             "id": 410,
-            "url": "https://www.youtube.com/watch?v=bEQlEBBfwzo&t=1s",
-            "title": "تركيب الدوال والدوال العكسية",
-            "summary": "شرح عربي لموضوع Composition and Inverse of Functions، مع توجيه الفيديو إلى الجزء المرتبط بالدرس.",
+            "url": "https://www.youtube.com/watch?v=-dtH2kOiisI",
+            "title": "الدالة العكسية",
+            "summary": "شرح عربي مرتبط بموضوع Composition and Inverse of Functions.",
             "done": false,
             "questions": [
               {
@@ -1578,9 +1578,9 @@
         "videos": [
           {
             "id": 411,
-            "url": "https://www.youtube.com/watch?v=bEQlEBBfwzo&t=2s",
+            "url": "https://www.youtube.com/watch?v=bEQlEBBfwzo",
             "title": "دوال الجزء الصحيح والسقف وباقي القسمة",
-            "summary": "شرح عربي لموضوع Special Functions: Floor, Ceiling, and Modulo، مع توجيه الفيديو إلى الجزء المرتبط بالدرس. يبدأ المقطع عند 10:50.",
+            "summary": "شرح عربي مرتبط بموضوع Special Functions: Floor, Ceiling, and Modulo.",
             "done": false,
             "questions": [
               {
@@ -1609,9 +1609,9 @@
         "videos": [
           {
             "id": 412,
-            "url": "https://www.youtube.com/watch?v=JYdKdPOF5Ho&t=4s",
-            "title": "تطبيقات وخواص العلاقات",
-            "summary": "شرح عربي لموضوع Properties of Relations، مع توجيه الفيديو إلى الجزء المرتبط بالدرس. يبدأ المقطع عند 22:30.",
+            "url": "https://www.youtube.com/watch?v=-Fy6dFAvfIo",
+            "title": "العلاقة ضد التناظرية",
+            "summary": "شرح عربي مرتبط بموضوع Properties of Relations.",
             "done": false,
             "questions": [
               {
@@ -1640,9 +1640,9 @@
         "videos": [
           {
             "id": 413,
-            "url": "https://www.youtube.com/watch?v=HRuu3zfWQ-Y",
-            "title": "خواص الدوال وقواعد العد",
-            "summary": "شرح عربي لموضوع Properties of Functions and Counting Rules، مع توجيه الفيديو إلى الجزء المرتبط بالدرس.",
+            "url": "https://www.youtube.com/watch?v=6Rb7h25cvB4",
+            "title": "أنواع التطبيقات – الجزء الثاني",
+            "summary": "شرح عربي مرتبط بموضوع Properties of Functions and Counting Rules.",
             "done": false,
             "questions": [
               {
@@ -1671,9 +1671,9 @@
         "videos": [
           {
             "id": 414,
-            "url": "https://www.youtube.com/watch?v=bEQlEBBfwzo&t=3s",
-            "title": "قواعد تركيب الدوال والدوال العكسية",
-            "summary": "شرح عربي لموضوع Composition and Inverse Rules، مع توجيه الفيديو إلى الجزء المرتبط بالدرس. يبدأ المقطع عند 21:00.",
+            "url": "https://www.youtube.com/watch?v=jOjUY7gg5n0",
+            "title": "تركيب التطبيقات – الجزء الثاني",
+            "summary": "شرح عربي مرتبط بموضوع Composition and Inverse Rules.",
             "done": false,
             "questions": [
               {
@@ -1708,9 +1708,9 @@
         "videos": [
           {
             "id": 501,
-            "url": "https://www.youtube.com/watch?v=87gXL25-PBo&t=1s",
-            "title": "العمليات الثنائية والانغلاق",
-            "summary": "شرح عربي لموضوع Binary Operations and Closure، مع توجيه الفيديو إلى الجزء المرتبط بالدرس.",
+            "url": "https://www.youtube.com/watch?v=87gXL25-PBo",
+            "title": "العملية الثنائية وشروط الانغلاق",
+            "summary": "فيديو عربي مستقل مرتبط بموضوع Binary Operations and Closure.",
             "done": false,
             "questions": [
               {
@@ -1740,8 +1740,8 @@
           {
             "id": 502,
             "url": "https://www.youtube.com/watch?v=DG45qTfO0JE",
-            "title": "جداول العمليات",
-            "summary": "شرح عربي لموضوع Operation Tables، مع توجيه الفيديو إلى الجزء المرتبط بالدرس.",
+            "title": "أمثلة على العمليات والبنى الجبرية",
+            "summary": "فيديو عربي مستقل مرتبط بموضوع Operation Tables.",
             "done": false,
             "questions": [
               {
@@ -1771,8 +1771,8 @@
           {
             "id": 503,
             "url": "https://www.youtube.com/watch?v=7THRadthJ_I",
-            "title": "التجميع والتبديل والعنصر المحايد والعناصر idempotent",
-            "summary": "شرح عربي لموضوع Associativity, Commutativity, Identity, and Idempotents، مع توجيه الفيديو إلى الجزء المرتبط بالدرس.",
+            "title": "خواص الزمر: الإبدال وعدم الإبدال",
+            "summary": "فيديو عربي مستقل مرتبط بموضوع Associativity, Commutativity, Identity, and Idempotents.",
             "done": false,
             "questions": [
               {
@@ -1801,9 +1801,9 @@
         "videos": [
           {
             "id": 504,
-            "url": "https://www.youtube.com/watch?v=Yp33AKL-_U0&t=1s",
-            "title": "أنصاف الزمر والمونويدات",
-            "summary": "شرح عربي لموضوع Semigroups and Monoids، مع توجيه الفيديو إلى الجزء المرتبط بالدرس.",
+            "url": "https://www.youtube.com/watch?v=Yp33AKL-_U0",
+            "title": "البنيات الجبرية من الصهارة إلى الزمرة",
+            "summary": "فيديو عربي مستقل مرتبط بموضوع Semigroups and Monoids.",
             "done": false,
             "questions": [
               {
@@ -1832,9 +1832,9 @@
         "videos": [
           {
             "id": 505,
-            "url": "https://www.youtube.com/watch?v=Yp33AKL-_U0&t=2s",
-            "title": "المونويد الحر للسلاسل النصية",
-            "summary": "شرح عربي لموضوع The Free Monoid of Strings، مع توجيه الفيديو إلى الجزء المرتبط بالدرس. يبدأ المقطع عند 10:20.",
+            "url": "https://www.youtube.com/watch?v=WU5CFhl9PWI",
+            "title": "مقدمة عربية في أنصاف الزمر",
+            "summary": "فيديو عربي مستقل مرتبط بموضوع The Free Monoid of Strings.",
             "done": false,
             "questions": [
               {
@@ -1864,8 +1864,8 @@
           {
             "id": 506,
             "url": "https://www.youtube.com/watch?v=qw4NSnDKNgA",
-            "title": "أنصاف الزمر والمونويدات الجزئية",
-            "summary": "شرح عربي لموضوع Subsemigroups and Submonoids، مع توجيه الفيديو إلى الجزء المرتبط بالدرس.",
+            "title": "نصف الزمرة: تعريف وأمثلة",
+            "summary": "فيديو عربي مستقل مرتبط بموضوع Subsemigroups and Submonoids.",
             "done": false,
             "questions": [
               {
@@ -1895,8 +1895,8 @@
           {
             "id": 507,
             "url": "https://www.youtube.com/watch?v=iyc0rHFzRS8",
-            "title": "التشاكلات والتماثلات",
-            "summary": "شرح عربي لموضوع Homomorphisms and Isomorphisms، مع توجيه الفيديو إلى الجزء المرتبط بالدرس.",
+            "title": "التشاكلات الجبرية: أمثلة",
+            "summary": "فيديو عربي مستقل مرتبط بموضوع Homomorphisms and Isomorphisms.",
             "done": false,
             "questions": [
               {
@@ -1925,9 +1925,9 @@
         "videos": [
           {
             "id": 508,
-            "url": "https://www.youtube.com/watch?v=e9aRDGYXGa0&t=1s",
-            "title": "قوى العناصر والعناصر idempotent",
-            "summary": "شرح عربي لموضوع Powers and Idempotents، مع توجيه الفيديو إلى الجزء المرتبط بالدرس.",
+            "url": "https://www.youtube.com/watch?v=hiIvRTezCGU",
+            "title": "الزمرة الدورية وقوى عناصرها",
+            "summary": "فيديو عربي مستقل مرتبط بموضوع Powers and Idempotents.",
             "done": false,
             "questions": [
               {
@@ -1956,9 +1956,9 @@
         "videos": [
           {
             "id": 509,
-            "url": "https://www.youtube.com/watch?v=87gXL25-PBo&t=2s",
-            "title": "خواص العمليات الثنائية",
-            "summary": "شرح عربي لموضوع Properties of Operations، مع توجيه الفيديو إلى الجزء المرتبط بالدرس. يبدأ المقطع عند 9:20.",
+            "url": "https://www.youtube.com/watch?v=5B05dE2O3jM",
+            "title": "العملية الثنائية وخواصها",
+            "summary": "فيديو عربي مستقل مرتبط بموضوع Properties of Operations.",
             "done": false,
             "questions": [
               {
@@ -1987,9 +1987,9 @@
         "videos": [
           {
             "id": 510,
-            "url": "https://www.youtube.com/watch?v=Yp33AKL-_U0&t=3s",
-            "title": "تدرج البنى الجبرية",
-            "summary": "شرح عربي لموضوع The Hierarchy of Structures، مع توجيه الفيديو إلى الجزء المرتبط بالدرس. يبدأ المقطع عند 15:40.",
+            "url": "https://www.youtube.com/watch?v=T8dmPs9qZ4A",
+            "title": "ضرب البنى الجزئية وأمثلة عليها",
+            "summary": "فيديو عربي مستقل مرتبط بموضوع The Hierarchy of Structures.",
             "done": false,
             "questions": [
               {
@@ -2018,9 +2018,9 @@
         "videos": [
           {
             "id": 511,
-            "url": "https://www.youtube.com/watch?v=lKDkHfMxYRI&t=1s",
-            "title": "مبرهنات أساسية وحقائق العد في البنى الجبرية",
-            "summary": "شرح عربي لموضوع Basic Theorems and Counting Facts، مع توجيه الفيديو إلى الجزء المرتبط بالدرس.",
+            "url": "https://www.youtube.com/watch?v=b7ebD2g0lhI",
+            "title": "مبرهنة أساسية في الزمر الجزئية",
+            "summary": "فيديو عربي مستقل مرتبط بموضوع Basic Theorems and Counting Facts.",
             "done": false,
             "questions": [
               {

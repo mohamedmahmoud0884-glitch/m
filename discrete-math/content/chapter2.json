@@ -9,9 +9,9 @@
       "videos": [
         {
           "id": 201,
-          "url": "https://www.youtube.com/watch?v=YAGvr0KYl_o&t=162s",
-          "title": "تعريف المتتاليات وترميزها",
-          "summary": "شرح عربي لموضوع Sequences مع فتح الفيديو عند الجزء المعلن للدرس (0:02:42).",
+          "url": "https://www.youtube.com/watch?v=HKn8SPNjtCE",
+          "title": "تعريف المتتالية وطرق توليدها",
+          "summary": "فيديو عربي مستقل مرتبط بموضوع Sequences.",
           "questions": [
             {
               "prompt": "For aₙ=2n+1, find a₄.",
@@ -39,9 +39,9 @@
       "videos": [
         {
           "id": 202,
-          "url": "https://www.youtube.com/watch?v=YAGvr0KYl_o&t=9944s",
+          "url": "https://www.youtube.com/watch?v=C7TOjUBQAh0",
           "title": "المتتاليات الحسابية",
-          "summary": "شرح عربي لموضوع Arithmetic Sequences مع فتح الفيديو عند الجزء المعلن للدرس (2:45:00).",
+          "summary": "فيديو عربي مستقل مرتبط بموضوع Arithmetic Sequences.",
           "questions": [
             {
               "prompt": "Find a₁₂ for an arithmetic sequence with a₁=5 and d=3.",
@@ -69,9 +69,9 @@
       "videos": [
         {
           "id": 203,
-          "url": "https://www.youtube.com/watch?v=YAGvr0KYl_o&t=12781s",
-          "title": "المتتاليات الهندسية",
-          "summary": "شرح عربي لموضوع Geometric Sequences مع فتح الفيديو عند الجزء المعلن للدرس (3:33:01).",
+          "url": "https://www.youtube.com/watch?v=Q7qgm8NO04c",
+          "title": "المتتالية الهندسية",
+          "summary": "فيديو عربي مستقل مرتبط بموضوع Geometric Sequences.",
           "questions": [
             {
               "prompt": "Find a₆ when a₁=3 and r=2.",
@@ -99,9 +99,9 @@
       "videos": [
         {
           "id": 204,
-          "url": "https://www.youtube.com/watch?v=YAGvr0KYl_o&t=695s",
-          "title": "توليد المتتاليات وصيغها التكرارية",
-          "summary": "شرح عربي لموضوع Recursive Sequences and Explicit Formulas مع فتح الفيديو عند الجزء المعلن للدرس (0:11:30).",
+          "url": "https://www.youtube.com/watch?v=XHGFPkWjDu0",
+          "title": "المتتاليات الحسابية والهندسية",
+          "summary": "فيديو عربي مستقل مرتبط بموضوع Recursive Sequences and Explicit Formulas.",
           "questions": [
             {
               "prompt": "Given a₁=2 and aₙ=3aₙ₋₁−1, find a₃.",
@@ -129,9 +129,9 @@
       "videos": [
         {
           "id": 205,
-          "url": "https://www.youtube.com/watch?v=YAGvr0KYl_o&t=22772s",
+          "url": "https://www.youtube.com/watch?v=OU1auPtwyf4",
           "title": "المجاميع والترميز التجميعي",
-          "summary": "شرح عربي لموضوع Summation Notation مع فتح الفيديو عند الجزء المعلن للدرس (6:19:32).",
+          "summary": "فيديو عربي مستقل مرتبط بموضوع Summation Notation.",
           "questions": [
             {
               "prompt": "Evaluate Σ(k=1 to 4) k².",
@@ -159,9 +159,9 @@
       "videos": [
         {
           "id": 206,
-          "url": "https://www.youtube.com/watch?v=xXZat9maenA&t=1s",
-          "title": "مفهوم الخوارزمية",
-          "summary": "شرح عربي لموضوع What Is an Algorithm?، مع توجيه الفيديو إلى الجزء المرتبط بالدرس.",
+          "url": "https://www.youtube.com/watch?v=xXZat9maenA",
+          "title": "محاضرة الخوارزميات",
+          "summary": "فيديو عربي مستقل مرتبط بموضوع What Is an Algorithm?.",
           "questions": [
             {
               "prompt": "Which algorithm property requires that execution eventually stops?",
@@ -189,9 +189,9 @@
       "videos": [
         {
           "id": 207,
-          "url": "https://www.youtube.com/watch?v=tnT14Wninao&t=1s",
-          "title": "الشيفرة الكاذبة: المتغيرات والإسناد والإدخال والإخراج",
-          "summary": "شرح عربي لموضوع Pseudocode: Variables, Assignment, Input, and Output، مع توجيه الفيديو إلى الجزء المرتبط بالدرس.",
+          "url": "https://www.youtube.com/watch?v=C8VxZAepGFo",
+          "title": "صياغة الخوارزمية والمتغيرات والإدخال والإخراج",
+          "summary": "فيديو عربي مستقل مرتبط بموضوع Pseudocode: Variables, Assignment, Input, and Output.",
           "questions": [
             {
               "prompt": "Trace x←4; y←x+3; x←y×2. What are the final values?",
@@ -219,9 +219,9 @@
       "videos": [
         {
           "id": 208,
-          "url": "https://www.youtube.com/watch?v=tnT14Wninao&t=2s",
-          "title": "الشروط if و if-else",
-          "summary": "شرح عربي لموضوع Conditions: IF, IF–ELSE, and Nested Conditions، مع توجيه الفيديو إلى الجزء المرتبط بالدرس. يبدأ المقطع عند 8:30.",
+          "url": "https://www.youtube.com/watch?v=pZ5C_7EgcAs",
+          "title": "الشروط IF و ELSE في الخوارزميات",
+          "summary": "فيديو عربي مستقل مرتبط بموضوع Conditions: IF, IF–ELSE, and Nested Conditions.",
           "questions": [
             {
               "prompt": "If n=9 and the pseudocode is IF n MOD 2=0 THEN OUTPUT “even” ELSE OUTPUT “odd”, what is output?",
@@ -249,9 +249,9 @@
       "videos": [
         {
           "id": 209,
-          "url": "https://www.youtube.com/watch?v=rJyTfqdCvlk&t=1s",
-          "title": "حلقات for",
-          "summary": "شرح عربي لموضوع FOR Loops، مع توجيه الفيديو إلى الجزء المرتبط بالدرس.",
+          "url": "https://www.youtube.com/watch?v=SmXZL-cXJG0",
+          "title": "حلقة FOR",
+          "summary": "فيديو عربي مستقل مرتبط بموضوع FOR Loops.",
           "questions": [
             {
               "prompt": "How many times does FOR i←3 TO 9 run when both endpoints are included?",
@@ -279,9 +279,9 @@
       "videos": [
         {
           "id": 210,
-          "url": "https://www.youtube.com/watch?v=rJyTfqdCvlk&t=2s",
-          "title": "حلقات while",
-          "summary": "شرح عربي لموضوع WHILE Loops، مع توجيه الفيديو إلى الجزء المرتبط بالدرس. يبدأ المقطع عند 3:00.",
+          "url": "https://www.youtube.com/watch?v=F-TIQu7NOuo",
+          "title": "حلقة WHILE",
+          "summary": "فيديو عربي مستقل مرتبط بموضوع WHILE Loops.",
           "questions": [
             {
               "prompt": "If a WHILE condition is false before the first check, how many times does the body run?",
@@ -309,9 +309,9 @@
       "videos": [
         {
           "id": 211,
-          "url": "https://www.youtube.com/watch?v=rJyTfqdCvlk&t=3s",
-          "title": "العدادات والمراكمات",
-          "summary": "شرح عربي لموضوع Counters and Accumulators، مع توجيه الفيديو إلى الجزء المرتبط بالدرس. يبدأ المقطع عند 12:00.",
+          "url": "https://www.youtube.com/watch?v=aNYMR1sXFoQ",
+          "title": "العدادات والحلقات التكرارية",
+          "summary": "فيديو عربي مستقل مرتبط بموضوع Counters and Accumulators.",
           "questions": [
             {
               "prompt": "For L=[4,−2,7,0,5], count positive values and sum them. What are the results?",
@@ -339,9 +339,9 @@
       "videos": [
         {
           "id": 212,
-          "url": "https://www.youtube.com/watch?v=xXZat9maenA&t=2s",
+          "url": "https://www.youtube.com/watch?v=LeQrlgZRu6Q",
           "title": "الدوال والإجراءات في الخوارزميات",
-          "summary": "شرح عربي لموضوع Functions and Procedures، مع توجيه الفيديو إلى الجزء المرتبط بالدرس. يبدأ المقطع عند 10:20.",
+          "summary": "فيديو عربي مستقل مرتبط بموضوع Functions and Procedures.",
           "questions": [
             {
               "prompt": "A function receives x and returns x². What is its result for x=5?",
@@ -370,8 +370,8 @@
         {
           "id": 213,
           "url": "https://www.youtube.com/watch?v=cWgs8V-VhjE",
-          "title": "قوانين المتتاليات والمجاميع",
-          "summary": "شرح عربي لموضوع Sequence and Summation Formulas، مع توجيه الفيديو إلى الجزء المرتبط بالدرس. يبدأ المقطع عند 27:00.",
+          "title": "المتتاليات والمصفوفات والمجاميع",
+          "summary": "فيديو عربي مستقل مرتبط بموضوع Sequence and Summation Formulas.",
           "questions": [
             {
               "prompt": "Find the 10th term of 3,7,11,…",
@@ -399,9 +399,9 @@
       "videos": [
         {
           "id": 214,
-          "url": "https://www.youtube.com/watch?v=tnT14Wninao&t=3s",
-          "title": "تراكيب الشيفرة الكاذبة",
-          "summary": "شرح عربي لموضوع Pseudocode Constructs، مع توجيه الفيديو إلى الجزء المرتبط بالدرس. يبدأ المقطع عند 14:40.",
+          "url": "https://www.youtube.com/watch?v=tnT14Wninao",
+          "title": "محاضرة الخوارزميات: تراكيب إضافية",
+          "summary": "فيديو عربي مستقل مرتبط بموضوع Pseudocode Constructs.",
           "questions": [
             {
               "prompt": "Which construct stores a computed value in a variable?",
@@ -429,9 +429,9 @@
       "videos": [
         {
           "id": 215,
-          "url": "https://www.youtube.com/watch?v=rJyTfqdCvlk&t=4s",
-          "title": "اختيار الحلقة المناسبة",
-          "summary": "شرح عربي لموضوع Choosing the Right Loop، مع توجيه الفيديو إلى الجزء المرتبط بالدرس. يبدأ المقطع عند 22:00.",
+          "url": "https://www.youtube.com/watch?v=J6au-9YhovU",
+          "title": "حلقات FOR و WHILE",
+          "summary": "فيديو عربي مستقل مرتبط بموضوع Choosing the Right Loop.",
           "questions": [
             {
               "prompt": "Which loop is a natural choice for processing exactly 20 indexed items?",

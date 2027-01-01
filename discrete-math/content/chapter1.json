@@ -11,7 +11,7 @@
           "id": 101,
           "url": "https://www.youtube.com/watch?v=GRf2-7wHz3I",
           "title": "المجموعات والعناصر والانتماء",
-          "summary": "شرح عربي لموضوع Sets, Elements, and Membership، مع توجيه الفيديو إلى الجزء المرتبط بالدرس.",
+          "summary": "شرح عربي مرتبط بموضوع Sets, Elements, and Membership.",
           "questions": [
             {
               "prompt": "If A={1,2,3}, is 2 an element of A?",
@@ -39,9 +39,9 @@
       "videos": [
         {
           "id": 102,
-          "url": "https://www.youtube.com/watch?v=s6llMK3iArc&t=1s",
-          "title": "ترميز المجموعات وطريقة الوصف",
-          "summary": "شرح عربي لموضوع Roster Notation and Set-Builder Notation، مع توجيه الفيديو إلى الجزء المرتبط بالدرس.",
+          "url": "https://www.youtube.com/watch?v=wFEO-GO6GUY",
+          "title": "نظرية المجموعة وطريقة وصف عناصرها",
+          "summary": "شرح عربي مرتبط بموضوع Roster Notation and Set-Builder Notation.",
           "questions": [
             {
               "prompt": "Write the positive odd integers less than 10 in roster notation.",
@@ -69,9 +69,9 @@
       "videos": [
         {
           "id": 103,
-          "url": "https://www.youtube.com/watch?v=6bbXsqTttpQ&t=1s",
-          "title": "المجموعة الخالية والمنتهية وغير المنتهية",
-          "summary": "شرح عربي لموضوع Empty, Universal, Finite, and Infinite Sets، مع توجيه الفيديو إلى الجزء المرتبط بالدرس.",
+          "url": "https://www.youtube.com/watch?v=6bbXsqTttpQ",
+          "title": "أنواع المجموعات: الخالية والمنتهية وغير المنتهية",
+          "summary": "شرح عربي مرتبط بموضوع Empty, Universal, Finite, and Infinite Sets.",
           "questions": [
             {
               "prompt": "How many elements does the empty set contain?",
@@ -99,9 +99,9 @@
       "videos": [
         {
           "id": 104,
-          "url": "https://www.youtube.com/watch?v=192McJiZ_4Y&t=1s",
+          "url": "https://www.youtube.com/watch?v=192McJiZ_4Y",
           "title": "عدد عناصر المجموعة",
-          "summary": "شرح عربي لموضوع Cardinality، مع توجيه الفيديو إلى الجزء المرتبط بالدرس.",
+          "summary": "شرح عربي مرتبط بموضوع Cardinality.",
           "questions": [
             {
               "prompt": "Find |{a,b,c}|.",
@@ -129,9 +129,9 @@
       "videos": [
         {
           "id": 105,
-          "url": "https://www.youtube.com/watch?v=192McJiZ_4Y&t=2s",
-          "title": "المجموعات الجزئية وتساوي المجموعات",
-          "summary": "شرح عربي لموضوع Subsets, Proper Subsets, and Set Equality، مع توجيه الفيديو إلى الجزء المرتبط بالدرس. يبدأ المقطع عند 7:40.",
+          "url": "https://www.youtube.com/watch?v=WFLaYTOcSW0",
+          "title": "المجموعة الجزئية",
+          "summary": "شرح عربي مرتبط بموضوع Subsets, Proper Subsets, and Set Equality.",
           "questions": [
             {
               "prompt": "Is {1,2} a subset of {1,2,3}?",
@@ -159,9 +159,9 @@
       "videos": [
         {
           "id": 106,
-          "url": "https://www.youtube.com/watch?v=7Ki8LVM85x8&t=1s",
-          "title": "مجموعة القوى",
-          "summary": "شرح عربي لموضوع Power Sets، مع توجيه الفيديو إلى الجزء المرتبط بالدرس.",
+          "url": "https://www.youtube.com/watch?v=IcMsoOPnWvI",
+          "title": "عائلة المجموعات ومجموعة القوى",
+          "summary": "شرح عربي مرتبط بموضوع Power Sets.",
           "questions": [
             {
               "prompt": "List P({a,b}).",
@@ -189,9 +189,9 @@
       "videos": [
         {
           "id": 107,
-          "url": "https://www.youtube.com/watch?v=7Ki8LVM85x8&t=2s",
-          "title": "عمليات الاتحاد والتقاطع والفرق والمتممة",
-          "summary": "شرح عربي لموضوع Union, Intersection, Difference, Complement, and Disjoint Sets، مع توجيه الفيديو إلى الجزء المرتبط بالدرس. يبدأ المقطع عند 7:50.",
+          "url": "https://www.youtube.com/watch?v=7Ki8LVM85x8",
+          "title": "عمليات المجموعات وقوانينها",
+          "summary": "شرح عربي مرتبط بموضوع Union, Intersection, Difference, Complement, and Disjoint Sets.",
           "questions": [
             {
               "prompt": "For A={1,2,3} and B={3,4}, find A∪B.",
@@ -219,9 +219,9 @@
       "videos": [
         {
           "id": 108,
-          "url": "https://www.youtube.com/watch?v=192McJiZ_4Y&t=3s",
-          "title": "الضرب الديكارتي",
-          "summary": "شرح عربي لموضوع Cartesian Product، مع توجيه الفيديو إلى الجزء المرتبط بالدرس. يبدأ المقطع عند 15:30.",
+          "url": "https://www.youtube.com/watch?v=uN_hT-P457k",
+          "title": "الضرب الديكارتي للمجموعات",
+          "summary": "شرح عربي مرتبط بموضوع Cartesian Product.",
           "questions": [
             {
               "prompt": "Find {1,2} × {a}.",
@@ -250,8 +250,8 @@
         {
           "id": 109,
           "url": "https://www.youtube.com/watch?v=cbnJU6ks-kI",
-          "title": "استخدام مخططات فن لعمليات المجموعات",
-          "summary": "فيديو عربي يشرح مخططات فن وعمليات المجموعات، ويتناول دي مورغان وتساوي المجموعات والاتحاد.",
+          "title": "مخططات فن وعمليات المجموعات",
+          "summary": "شرح عربي مرتبط بموضوع Venn Diagrams.",
           "questions": [
             {
               "prompt": "In a two-set Venn diagram, what does the overlapping region represent?",
@@ -279,9 +279,9 @@
       "videos": [
         {
           "id": 110,
-          "url": "https://www.youtube.com/watch?v=6bbXsqTttpQ&t=2s",
-          "title": "قوانين جبر المجموعات",
-          "summary": "شرح عربي لموضوع Laws of Sets، مع توجيه الفيديو إلى الجزء المرتبط بالدرس. يبدأ المقطع عند 13:00.",
+          "url": "https://www.youtube.com/watch?v=V7fmBUk1se4",
+          "title": "خواص الاتحاد وقوانين المجموعات",
+          "summary": "شرح عربي مرتبط بموضوع Laws of Sets.",
           "questions": [
             {
               "prompt": "State the commutative law for union.",
@@ -309,9 +309,9 @@
       "videos": [
         {
           "id": 111,
-          "url": "https://www.youtube.com/watch?v=7Ki8LVM85x8&t=3s",
-          "title": "قوانين دي مورغان",
-          "summary": "شرح عربي لموضوع De Morgan’s Laws، مع توجيه الفيديو إلى الجزء المرتبط بالدرس. يبدأ المقطع عند 15:30.",
+          "url": "https://www.youtube.com/watch?v=R3je-2EAZ1A",
+          "title": "قانونا دي مورغان في المجموعات",
+          "summary": "شرح عربي مرتبط بموضوع De Morgan’s Laws.",
           "questions": [
             {
               "prompt": "Rewrite (A∪B)′ using De Morgan’s law.",
@@ -341,7 +341,7 @@
           "id": 112,
           "url": "https://www.youtube.com/watch?v=xfPZE3gzjgk",
           "title": "مبدأ العد الأساسي – الجزء الأول",
-          "summary": "الجزء الأول من شرح عربي لمبدأ العد الأساسي ضمن الرياضيات المتقطعة.",
+          "summary": "شرح عربي مرتبط بموضوع Counting Rules.",
           "questions": [
             {
               "prompt": "If |A|=10, |B|=7, and |A∩B|=3, find |A∪B|.",
@@ -369,9 +369,9 @@
       "videos": [
         {
           "id": 113,
-          "url": "https://www.youtube.com/watch?v=s6llMK3iArc&t=2s",
-          "title": "قواعد المجموعات الجزئية",
-          "summary": "شرح عربي لموضوع Subset Rules، مع توجيه الفيديو إلى الجزء المرتبط بالدرس. يبدأ المقطع عند 13:00.",
+          "url": "https://www.youtube.com/watch?v=NP8NLpXZcNY",
+          "title": "المجموعة الجزئية الفعلية وقواعد الاحتواء",
+          "summary": "شرح عربي مرتبط بموضوع Subset Rules.",
           "questions": [
             {
               "prompt": "If A⊆B and B⊆C, what follows?",

@@ -9,9 +9,9 @@
       "videos": [
         {
           "id": 401,
-          "url": "https://www.youtube.com/watch?v=JYdKdPOF5Ho&t=1s",
-          "title": "العلاقات والأزواج المرتبة والضرب الديكارتي",
-          "summary": "شرح عربي لموضوع Relations, Ordered Pairs, and Cartesian Products، مع توجيه الفيديو إلى الجزء المرتبط بالدرس.",
+          "url": "https://www.youtube.com/watch?v=rhVon_BL0c4",
+          "title": "العلاقة على مجموعة والأزواج المرتبة",
+          "summary": "شرح عربي مرتبط بموضوع Relations, Ordered Pairs, and Cartesian Products.",
           "questions": [
             {
               "prompt": "If A={1,2} and B={x,y}, how many ordered pairs are in A×B?",
@@ -39,9 +39,9 @@
       "videos": [
         {
           "id": 402,
-          "url": "https://www.youtube.com/watch?v=yo5uTs-agBQ",
-          "title": "المجال والمجال المقابل والمدى",
-          "summary": "شرح عربي لموضوع Domain, Codomain, and Range، مع توجيه الفيديو إلى الجزء المرتبط بالدرس.",
+          "url": "https://www.youtube.com/watch?v=ubM90xJn76E",
+          "title": "المجال والمدى ومعكوس العلاقة",
+          "summary": "شرح عربي مرتبط بموضوع Domain, Codomain, and Range.",
           "questions": [
             {
               "prompt": "For R={(1,a),(2,b),(2,c)}, find the domain.",
@@ -69,9 +69,9 @@
       "videos": [
         {
           "id": 403,
-          "url": "https://www.youtube.com/watch?v=JYdKdPOF5Ho&t=2s",
-          "title": "تمثيل العلاقات بالمصفوفات والرسوم الموجهة",
-          "summary": "شرح عربي لموضوع Representing Relations: Matrices and Directed Graphs، مع توجيه الفيديو إلى الجزء المرتبط بالدرس. يبدأ المقطع عند 7:10.",
+          "url": "https://www.youtube.com/watch?v=JYdKdPOF5Ho",
+          "title": "تمثيل العلاقات وخواصها",
+          "summary": "شرح عربي مرتبط بموضوع Representing Relations: Matrices and Directed Graphs.",
           "questions": [
             {
               "prompt": "For R={(a,a),(a,b),(b,b)} on {a,b}, write its matrix in order a,b.",
@@ -99,9 +99,9 @@
       "videos": [
         {
           "id": 404,
-          "url": "https://www.youtube.com/watch?v=ND1fJansM8w&t=1s",
-          "title": "خواص العلاقات على مجموعة",
-          "summary": "شرح عربي لموضوع Properties of Relations on a Set، مع توجيه الفيديو إلى الجزء المرتبط بالدرس.",
+          "url": "https://www.youtube.com/watch?v=cSSXepvGlHg",
+          "title": "العلاقات الانعكاسية والذاتية",
+          "summary": "شرح عربي مرتبط بموضوع Properties of Relations on a Set.",
           "questions": [
             {
               "prompt": "Is ≤ on integers reflexive?",
@@ -129,9 +129,9 @@
       "videos": [
         {
           "id": 405,
-          "url": "https://www.youtube.com/watch?v=ND1fJansM8w&t=2s",
-          "title": "علاقات التكافؤ وفئات التكافؤ",
-          "summary": "شرح عربي لموضوع Equivalence Relations and Equivalence Classes، مع توجيه الفيديو إلى الجزء المرتبط بالدرس. يبدأ المقطع عند 8:30.",
+          "url": "https://www.youtube.com/watch?v=dZRbmpFv10s",
+          "title": "صفوف التكافؤ – الجزء الأول",
+          "summary": "شرح عربي مرتبط بموضوع Equivalence Relations and Equivalence Classes.",
           "questions": [
             {
               "prompt": "Under congruence modulo 4, what is the class of 1 in the integers?",
@@ -159,9 +159,9 @@
       "videos": [
         {
           "id": 406,
-          "url": "https://www.youtube.com/watch?v=ND1fJansM8w&t=3s",
-          "title": "الترتيب الجزئي ومخططات هاس",
-          "summary": "شرح عربي لموضوع Partial Orders and Hasse Diagrams، مع توجيه الفيديو إلى الجزء المرتبط بالدرس. يبدأ المقطع عند 17:00.",
+          "url": "https://www.youtube.com/watch?v=dSb3g8PdyJs",
+          "title": "العلاقات المرتبة جزئيًا وكليًا",
+          "summary": "شرح عربي مرتبط بموضوع Partial Orders and Hasse Diagrams.",
           "questions": [
             {
               "prompt": "Is divisibility on the positive integers antisymmetric?",
@@ -189,9 +189,9 @@
       "videos": [
         {
           "id": 407,
-          "url": "https://www.youtube.com/watch?v=JYdKdPOF5Ho&t=3s",
-          "title": "تركيب العلاقات ومعكوسها",
-          "summary": "شرح عربي لموضوع Composition and Inverse of Relations، مع توجيه الفيديو إلى الجزء المرتبط بالدرس. يبدأ المقطع عند 15:20.",
+          "url": "https://www.youtube.com/watch?v=Jb-q3XorONg",
+          "title": "العلاقات – الجزء الثاني",
+          "summary": "شرح عربي مرتبط بموضوع Composition and Inverse of Relations.",
           "questions": [
             {
               "prompt": "If R={(1,a),(2,b)}, what is R⁻¹?",
@@ -219,9 +219,9 @@
       "videos": [
         {
           "id": 408,
-          "url": "https://www.youtube.com/watch?v=LyG6CUJTH-0",
-          "title": "مقدمة في الدوال",
-          "summary": "شرح عربي لموضوع Functions، مع توجيه الفيديو إلى الجزء المرتبط بالدرس.",
+          "url": "https://www.youtube.com/watch?v=szXEykUAC3o",
+          "title": "الدالة أو التطبيق",
+          "summary": "شرح عربي مرتبط بموضوع Functions.",
           "questions": [
             {
               "prompt": "Is {(1,a),(1,b),(2,c)} a function?",
@@ -249,9 +249,9 @@
       "videos": [
         {
           "id": 409,
-          "url": "https://www.youtube.com/watch?v=oyQ9LVH6Lys",
-          "title": "الدوال المتباينة والشاملة والتقابلية",
-          "summary": "شرح عربي لموضوع One-to-One, Onto, and Bijective Functions، مع توجيه الفيديو إلى الجزء المرتبط بالدرس. يبدأ المقطع عند 10:00.",
+          "url": "https://www.youtube.com/watch?v=Ixk1Q28Fcsc",
+          "title": "أنواع التطبيقات – الجزء الأول",
+          "summary": "شرح عربي مرتبط بموضوع One-to-One, Onto, and Bijective Functions.",
           "questions": [
             {
               "prompt": "Is f:ℤ→ℤ, f(x)=x² injective?",
@@ -279,9 +279,9 @@
       "videos": [
         {
           "id": 410,
-          "url": "https://www.youtube.com/watch?v=bEQlEBBfwzo&t=1s",
-          "title": "تركيب الدوال والدوال العكسية",
-          "summary": "شرح عربي لموضوع Composition and Inverse of Functions، مع توجيه الفيديو إلى الجزء المرتبط بالدرس.",
+          "url": "https://www.youtube.com/watch?v=-dtH2kOiisI",
+          "title": "الدالة العكسية",
+          "summary": "شرح عربي مرتبط بموضوع Composition and Inverse of Functions.",
           "questions": [
             {
               "prompt": "If f(x)=2x+1 and g(x)=x², find (g∘f)(2).",
@@ -309,9 +309,9 @@
       "videos": [
         {
           "id": 411,
-          "url": "https://www.youtube.com/watch?v=bEQlEBBfwzo&t=2s",
+          "url": "https://www.youtube.com/watch?v=bEQlEBBfwzo",
           "title": "دوال الجزء الصحيح والسقف وباقي القسمة",
-          "summary": "شرح عربي لموضوع Special Functions: Floor, Ceiling, and Modulo، مع توجيه الفيديو إلى الجزء المرتبط بالدرس. يبدأ المقطع عند 10:50.",
+          "summary": "شرح عربي مرتبط بموضوع Special Functions: Floor, Ceiling, and Modulo.",
           "questions": [
             {
               "prompt": "Evaluate ⌊−1.2⌋.",
@@ -339,9 +339,9 @@
       "videos": [
         {
           "id": 412,
-          "url": "https://www.youtube.com/watch?v=JYdKdPOF5Ho&t=4s",
-          "title": "تطبيقات وخواص العلاقات",
-          "summary": "شرح عربي لموضوع Properties of Relations، مع توجيه الفيديو إلى الجزء المرتبط بالدرس. يبدأ المقطع عند 22:30.",
+          "url": "https://www.youtube.com/watch?v=-Fy6dFAvfIo",
+          "title": "العلاقة ضد التناظرية",
+          "summary": "شرح عربي مرتبط بموضوع Properties of Relations.",
           "questions": [
             {
               "prompt": "What must every diagonal entry of a relation matrix be for reflexivity?",
@@ -369,9 +369,9 @@
       "videos": [
         {
           "id": 413,
-          "url": "https://www.youtube.com/watch?v=HRuu3zfWQ-Y",
-          "title": "خواص الدوال وقواعد العد",
-          "summary": "شرح عربي لموضوع Properties of Functions and Counting Rules، مع توجيه الفيديو إلى الجزء المرتبط بالدرس.",
+          "url": "https://www.youtube.com/watch?v=6Rb7h25cvB4",
+          "title": "أنواع التطبيقات – الجزء الثاني",
+          "summary": "شرح عربي مرتبط بموضوع Properties of Functions and Counting Rules.",
           "questions": [
             {
               "prompt": "How many functions are there from a 3-element set to a 2-element set?",
@@ -399,9 +399,9 @@
       "videos": [
         {
           "id": 414,
-          "url": "https://www.youtube.com/watch?v=bEQlEBBfwzo&t=3s",
-          "title": "قواعد تركيب الدوال والدوال العكسية",
-          "summary": "شرح عربي لموضوع Composition and Inverse Rules، مع توجيه الفيديو إلى الجزء المرتبط بالدرس. يبدأ المقطع عند 21:00.",
+          "url": "https://www.youtube.com/watch?v=jOjUY7gg5n0",
+          "title": "تركيب التطبيقات – الجزء الثاني",
+          "summary": "شرح عربي مرتبط بموضوع Composition and Inverse Rules.",
           "questions": [
             {
               "prompt": "If f and g are functions, is g∘f generally equal to f∘g?",
