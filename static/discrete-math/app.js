@@ -3,7 +3,7 @@ const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;'
 const activeTopics=()=>chapters[selected].topics;
 const allVideos=()=>chapters.flatMap(c=>c.topics.flatMap(t=>t.videos));
 const formatStart=url=>{const seconds=Number(new URL(url).searchParams.get('t')||0);return `${Math.floor(seconds/60)}:${String(seconds%60).padStart(2,'0')}`};
-const progressKey='discrete-study-done-v1';const assetVersion='20261229-2';
+const progressKey='discrete-study-done-v1';const assetVersion='20270101-3';
 const localApiAvailable=['127.0.0.1','localhost'].includes(location.hostname);
 function readSavedProgress(){try{return JSON.parse(localStorage.getItem(progressKey)||'{}')}catch{return {}}}
 async function init(){document.querySelector('#storage-mode').innerHTML=localApiAvailable?'<i></i> LOCAL STUDY':'<i></i> BROWSER STORAGE';chapters=await(await fetch('data.json?v=' + assetVersion)).json();const saved=readSavedProgress();allVideos().forEach(v=>{if(typeof saved[v.id]==='boolean')v.done=saved[v.id]});render()}
