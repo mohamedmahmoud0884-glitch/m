@@ -129,9 +129,9 @@
       "videos": [
         {
           "id": 205,
-          "url": "https://www.youtube.com/watch?v=w9zIex42wnY",
-          "title": "Summations and Sigma Notation (English)",
-          "summary": "English lesson aligned with Summation Notation.",
+          "url": "https://www.youtube.com/watch?v=gsZP9URBmwA",
+          "title": "المتتاليات والمتسلسلات ورمز سيجما",
+          "summary": "شرح عربي مرتبط بموضوع Summation Notation.",
           "questions": [
             {
               "prompt": "Evaluate Σ(k=1 to 4) k².",
@@ -159,9 +159,9 @@
       "videos": [
         {
           "id": 206,
-          "url": "https://www.youtube.com/watch?v=oAEjrhiOK_o",
-          "title": "What Is an Algorithm? (English)",
-          "summary": "English lesson aligned with What Is an Algorithm?.",
+          "url": "https://www.youtube.com/watch?v=A4dq1rVwcF4",
+          "title": "مفهوم الخوارزميات",
+          "summary": "شرح عربي مرتبط بموضوع What Is an Algorithm?.",
           "questions": [
             {
               "prompt": "Which algorithm property requires that execution eventually stops?",

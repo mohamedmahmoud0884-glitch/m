@@ -69,9 +69,9 @@
       "videos": [
         {
           "id": 303,
-          "url": "https://www.youtube.com/watch?v=-vJhahLdmLI",
-          "title": "Proof by Strong Induction (English)",
-          "summary": "English lesson aligned with Strong Induction.",
+          "url": "https://www.youtube.com/watch?v=gitAfBu4oUE",
+          "title": "الاستقراء القوي",
+          "summary": "شرح عربي مرتبط بموضوع Strong Induction.",
           "questions": [
             {
               "prompt": "What is assumed in the strong-induction step for P(k+1)?",
@@ -99,9 +99,9 @@
       "videos": [
         {
           "id": 304,
-          "url": "https://www.youtube.com/watch?v=j-7BQ6V5ZPo",
-          "title": "Revisiting Recursive Definitions (English)",
-          "summary": "English lesson aligned with Recursive Definitions.",
+          "url": "https://www.youtube.com/watch?v=ST5h-l68SLU",
+          "title": "التعريفات التكرارية في الرياضيات المتقطعة",
+          "summary": "شرح عربي مرتبط بموضوع Recursive Definitions.",
           "questions": [
             {
               "prompt": "Given a₁=4 and aₙ=aₙ₋₁+3, find a₄.",
@@ -159,9 +159,9 @@
       "videos": [
         {
           "id": 306,
-          "url": "https://www.youtube.com/watch?v=2l3cSfE885g",
-          "title": "Recursion Tree and Fibonacci (English)",
-          "summary": "English lesson aligned with Recursion Trees and the Fibonacci Function.",
+          "url": "https://www.youtube.com/watch?v=5R2qmcD5B5o",
+          "title": "طريقة شجرة الاستدعاء التكراري",
+          "summary": "شرح عربي مرتبط بموضوع Recursion Trees and the Fibonacci Function.",
           "questions": [
             {
               "prompt": "Using F₁=F₂=1, what is F₇?",
@@ -249,9 +249,9 @@
       "videos": [
         {
           "id": 309,
-          "url": "https://www.youtube.com/watch?v=YSzLi5vllx0",
-          "title": "Induction and Recursion (English)",
-          "summary": "English lesson aligned with Induction versus Recursion.",
+          "url": "https://www.youtube.com/watch?v=kqipJCsXBTQ",
+          "title": "الخوارزميات العودية",
+          "summary": "شرح عربي مرتبط بموضوع Induction versus Recursion.",
           "questions": [
             {
               "prompt": "Is mathematical induction itself an algorithm for computing a value?",

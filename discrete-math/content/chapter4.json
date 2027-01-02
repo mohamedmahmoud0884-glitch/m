@@ -69,9 +69,9 @@
       "videos": [
         {
           "id": 403,
-          "url": "https://www.youtube.com/watch?v=SD3vOqCalfE",
-          "title": "Find Relation Matrix, Draw Graph, and Transitive Closure (English)",
-          "summary": "English lesson aligned with Representing Relations: Matrices and Directed Graphs.",
+          "url": "https://www.youtube.com/watch?v=J8qvN1PUr_w",
+          "title": "تمثيل العلاقات في الرياضيات المتقطعة",
+          "summary": "شرح عربي مرتبط بموضوع Representing Relations: Matrices and Directed Graphs.",
           "questions": [
             {
               "prompt": "For R={(a,a),(a,b),(b,b)} on {a,b}, write its matrix in order a,b.",
@@ -279,9 +279,9 @@
       "videos": [
         {
           "id": 410,
-          "url": "https://www.youtube.com/watch?v=aQefXelCN5Y",
-          "title": "Inverse Functions and Composition of Functions (English)",
-          "summary": "English lesson aligned with Composition and Inverse of Functions.",
+          "url": "https://www.youtube.com/watch?v=-dtH2kOiisI",
+          "title": "الدالة العكسية",
+          "summary": "شرح عربي مرتبط بموضوع Composition and Inverse of Functions.",
           "questions": [
             {
               "prompt": "If f(x)=2x+1 and g(x)=x², find (g∘f)(2).",
@@ -339,9 +339,9 @@
       "videos": [
         {
           "id": 412,
-          "url": "https://www.youtube.com/watch?v=uGxPGT6boYQ",
-          "title": "Properties of Relations: Reflexive, Symmetric, Antisymmetric, Transitive (English)",
-          "summary": "English lesson aligned with Properties of Relations.",
+          "url": "https://www.youtube.com/watch?v=4HfKtCok8LY",
+          "title": "خواص العلاقات: الانعكاسية والتماثل والتعدي",
+          "summary": "شرح عربي مرتبط بموضوع Properties of Relations.",
           "questions": [
             {
               "prompt": "What must every diagonal entry of a relation matrix be for reflexivity?",
@@ -369,9 +369,9 @@
       "videos": [
         {
           "id": 413,
-          "url": "https://www.youtube.com/watch?v=229MM9KQtyE",
-          "title": "Count the Number of Functions (English)",
-          "summary": "English lesson aligned with Properties of Functions and Counting Rules.",
+          "url": "https://www.youtube.com/watch?v=6Rb7h25cvB4",
+          "title": "أنواع التطبيقات – الجزء الثاني",
+          "summary": "شرح عربي مرتبط بموضوع Properties of Functions and Counting Rules.",
           "questions": [
             {
               "prompt": "How many functions are there from a 3-element set to a 2-element set?",
