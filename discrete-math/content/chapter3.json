@@ -9,9 +9,9 @@
       "videos": [
         {
           "id": 301,
-          "url": "https://www.youtube.com/watch?v=FFRz-p6sRfY",
-          "title": "الاستقراء الرياضي",
-          "summary": "فيديو عربي مستقل مرتبط بموضوع Mathematical Induction.",
+          "url": "https://www.youtube.com/watch?v=ZJeBDVMbhJE",
+          "title": "Proof Using Mathematical Induction - Summation Formulae (English)",
+          "summary": "English video selected for the book topic: Mathematical Induction.",
           "questions": [
             {
               "prompt": "For an induction proof starting at n=1, what must the base case establish?",
@@ -39,9 +39,9 @@
       "videos": [
         {
           "id": 302,
-          "url": "https://www.youtube.com/watch?v=pKrZGwbVnlc",
-          "title": "بنية برهان الاستقراء الرياضي",
-          "summary": "فيديو عربي مستقل مرتبط بموضوع The Structure of an Induction Proof.",
+          "url": "https://www.youtube.com/watch?v=t-9XQHh6idk",
+          "title": "How to Prove by Induction | Proofs (English)",
+          "summary": "English video selected for the book topic: The Structure of an Induction Proof.",
           "questions": [
             {
               "prompt": "When proving 1+3+…+(2n−1)=n², what is the induction hypothesis?",
@@ -71,7 +71,7 @@
           "id": 303,
           "url": "https://www.youtube.com/watch?v=-vJhahLdmLI",
           "title": "Proof by Strong Induction (English)",
-          "summary": "English lesson aligned with Strong Induction.",
+          "summary": "English video selected for the book topic: Strong Induction.",
           "questions": [
             {
               "prompt": "What is assumed in the strong-induction step for P(k+1)?",
@@ -101,7 +101,7 @@
           "id": 304,
           "url": "https://www.youtube.com/watch?v=j-7BQ6V5ZPo",
           "title": "Revisiting Recursive Definitions (English)",
-          "summary": "English lesson aligned with Recursive Definitions.",
+          "summary": "English video selected for the book topic: Recursive Definitions.",
           "questions": [
             {
               "prompt": "Given a₁=4 and aₙ=aₙ₋₁+3, find a₄.",
@@ -129,9 +129,9 @@
       "videos": [
         {
           "id": 305,
-          "url": "https://www.youtube.com/watch?v=UK8AzR9EMOE",
-          "title": "الدوال التكرارية: الحالة الأساسية والحالة التكرارية",
-          "summary": "فيديو عربي مستقل مرتبط بموضوع Recursive Algorithms: Base Case and Recursive Case.",
+          "url": "https://www.youtube.com/watch?v=d5Ru22xhqJU",
+          "title": "Recursive Algorithms (English)",
+          "summary": "English video selected for the book topic: Recursive Algorithms: Base Case and Recursive Case.",
           "questions": [
             {
               "prompt": "What is the base case of factorial n when n is a nonnegative integer?",
@@ -159,9 +159,9 @@
       "videos": [
         {
           "id": 306,
-          "url": "https://www.youtube.com/watch?v=2l3cSfE885g",
-          "title": "Recursion Tree and Fibonacci (English)",
-          "summary": "English lesson aligned with Recursion Trees and the Fibonacci Function.",
+          "url": "https://www.youtube.com/watch?v=cDdSVCcugxg",
+          "title": "Solving Recurrences: Fibonacci with a Recursion Tree (English)",
+          "summary": "English video selected for the book topic: Recursion Trees and the Fibonacci Function.",
           "questions": [
             {
               "prompt": "Using F₁=F₂=1, what is F₇?",
@@ -189,9 +189,9 @@
       "videos": [
         {
           "id": 307,
-          "url": "https://www.youtube.com/watch?v=JD8DwwJsxXw",
-          "title": "خوارزمية البحث الثنائي ومقارنتها بالبحث الخطي",
-          "summary": "فيديو عربي مستقل مرتبط بموضوع Recursive Searching: Binary Search.",
+          "url": "https://www.youtube.com/watch?v=ZmOEkt7029g",
+          "title": "Searching Algorithms: Binary Search (English)",
+          "summary": "English video selected for the book topic: Recursive Searching: Binary Search.",
           "questions": [
             {
               "prompt": "Can binary search be applied directly to an unsorted list?",
@@ -219,9 +219,9 @@
       "videos": [
         {
           "id": 308,
-          "url": "https://www.youtube.com/watch?v=xU0S6SEA1Sc",
-          "title": "خوارزمية الترتيب بالدمج",
-          "summary": "فيديو عربي مستقل مرتبط بموضوع Recursive Sorting: Merge Sort.",
+          "url": "https://www.youtube.com/watch?v=e5ik2UGjHBk",
+          "title": "Sorting Algorithm: Merge Sort (English)",
+          "summary": "English video selected for the book topic: Recursive Sorting: Merge Sort.",
           "questions": [
             {
               "prompt": "What are the base cases in merge sort?",
@@ -250,8 +250,8 @@
         {
           "id": 309,
           "url": "https://www.youtube.com/watch?v=YSzLi5vllx0",
-          "title": "Induction and Recursion (English)",
-          "summary": "English lesson aligned with Induction versus Recursion.",
+          "title": "Induction and Recursion (English translated audio)",
+          "summary": "English video selected for the book topic: Induction versus Recursion.",
           "questions": [
             {
               "prompt": "Is mathematical induction itself an algorithm for computing a value?",
@@ -279,9 +279,9 @@
       "videos": [
         {
           "id": 310,
-          "url": "https://www.youtube.com/watch?v=J5fscdCoTd0",
-          "title": "البرهان بالاستقراء الرياضي",
-          "summary": "فيديو عربي مستقل مرتبط بموضوع Proof Templates.",
+          "url": "https://www.youtube.com/watch?v=OFU64V8rEDM",
+          "title": "Proof Using Mathematical Induction: Inequalities (English)",
+          "summary": "English video selected for the book topic: Proof Templates.",
           "questions": [
             {
               "prompt": "Which proof template uses only P(k) to establish P(k+1)?",
@@ -309,9 +309,9 @@
       "videos": [
         {
           "id": 311,
-          "url": "https://www.youtube.com/watch?v=NmcdiMIVWs4",
-          "title": "مقدمة في Big-O وتعقيد الخوارزميات",
-          "summary": "فيديو عربي مستقل مرتبط بموضوع Useful Facts to Recognize.",
+          "url": "https://www.youtube.com/watch?v=Qzy6hHgyb1g",
+          "title": "Divisibility (English)",
+          "summary": "English video selected for the book topic: Useful Facts to Recognize.",
           "questions": [
             {
               "prompt": "What is 5!?",
@@ -339,9 +339,9 @@
       "videos": [
         {
           "id": 312,
-          "url": "https://www.youtube.com/watch?v=81T4gMgTQP4",
-          "title": "تحليل تعقيد الخوارزميات",
-          "summary": "فيديو عربي مستقل مرتبط بموضوع Recursion Rules and Costs.",
+          "url": "https://www.youtube.com/watch?v=QaAQ-bKCUME",
+          "title": "Recurrence Relations (English)",
+          "summary": "English video selected for the book topic: Recursion Rules and Costs.",
           "questions": [
             {
               "prompt": "For n≥0, a recurrence T(n)=T(n−1)+1 makes one smaller call. How many calls are made before n reaches 0, starting at n?",

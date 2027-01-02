@@ -9,13 +9,13 @@ OUT = (PAGES_STATIC if PAGES_STATIC.is_dir() else ROOT / 'static') / 'data.json'
 
 
 def build():
-    chapters = [json.loads(path.read_text(encoding='utf-8')) for path in sorted((ROOT / 'content').glob('chapter*.json'))]
+    chapters = [json.loads((ROOT / 'content' / f'chapter{number}.json').read_text(encoding='utf-8')) for number in (4, 3)]
     DB.parent.mkdir(parents=True, exist_ok=True)
-    done_by_url = {}
+    done_by_id = {}
     if DB.exists():
         with sqlite3.connect(DB) as old:
             try:
-                done_by_url = dict(old.execute('SELECT url, done FROM videos'))
+                done_by_id = dict(old.execute('SELECT id, done FROM videos'))
             except sqlite3.Error:
                 pass
     with sqlite3.connect(DB) as db:
@@ -34,7 +34,7 @@ def build():
                 db.execute('INSERT INTO topics(chapter_id,section,title,summary,position) VALUES(?,?,?,?,?)', (cid, topic['section'], topic['title'], topic['summary'], ti))
                 tid = db.execute('SELECT id FROM topics WHERE chapter_id=? AND section=?', (cid, topic['section'])).fetchone()[0]
                 for video in topic.get('videos', []):
-                    db.execute('INSERT INTO videos(id,topic_id,url,title,summary,done) VALUES(?,?,?,?,?,?)', (video['id'], tid, video['url'], video['title'], video['summary'], done_by_url.get(video['url'], 0)))
+                    db.execute('INSERT INTO videos(id,topic_id,url,title,summary,done) VALUES(?,?,?,?,?,?)', (video['id'], tid, video['url'], video['title'], video['summary'], done_by_id.get(video['id'], 0)))
                     for qi, question in enumerate(video.get('questions', []), 1):
                         db.execute('INSERT INTO questions(video_id,position,prompt,answer,solution) VALUES(?,?,?,?,?)', (video['id'], qi, question['prompt'], question['answer'], question['solution']))
         db.commit()

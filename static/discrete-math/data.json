@@ -1,1263 +1,5 @@
 [
   {
-    "title": "Chapter 1: Sets",
-    "summary": "Study how sets are represented, compared, combined, counted, and used to organize discrete mathematical objects. This chapter follows the book’s order from membership and notation through set laws and counting rules.",
-    "topics": [
-      {
-        "section": "3.1",
-        "title": "Sets, Elements, and Membership",
-        "summary": "A set is a well-defined collection of distinct objects. Membership is written x ∈ A, and non-membership x ∉ A. The book uses this language to describe and compare collections.",
-        "videos": [
-          {
-            "id": 101,
-            "url": "https://www.youtube.com/watch?v=GRf2-7wHz3I",
-            "title": "المجموعات والعناصر والانتماء",
-            "summary": "شرح عربي مرتبط بموضوع Sets, Elements, and Membership.",
-            "done": false,
-            "questions": [
-              {
-                "prompt": "If A={1,2,3}, is 2 an element of A?",
-                "answer": "Yes: 2 ∈ A.",
-                "solution": "Compare 2 with the listed members 1, 2, and 3. It appears in the set, so it is a member."
-              },
-              {
-                "prompt": "If A={1,2,3}, is {2} an element of A?",
-                "answer": "No: {2} ∉ A.",
-                "solution": "The elements of A are numbers. {2} is a set containing 2, which is a different object from the number 2."
-              },
-              {
-                "prompt": "What does x ∉ A state?",
-                "answer": "x is not an element of A.",
-                "solution": "The membership symbol ∈ means “is an element of”; adding the slash negates membership."
-              }
-            ]
-          }
-        ]
-      },
-      {
-        "section": "3.2",
-        "title": "Roster Notation and Set-Builder Notation",
-        "summary": "Roster notation lists the elements, while set-builder notation specifies the condition that members satisfy. Use the form {x ∈ S | condition} to state both the source set and the rule.",
-        "videos": [
-          {
-            "id": 102,
-            "url": "https://www.youtube.com/watch?v=wFEO-GO6GUY",
-            "title": "نظرية المجموعة وطريقة وصف عناصرها",
-            "summary": "شرح عربي مرتبط بموضوع Roster Notation and Set-Builder Notation.",
-            "done": false,
-            "questions": [
-              {
-                "prompt": "Write the positive odd integers less than 10 in roster notation.",
-                "answer": "{1,3,5,7,9}.",
-                "solution": "List the positive integers below 10 that are odd: 1, 3, 5, 7, and 9. Check that each meets both conditions."
-              },
-              {
-                "prompt": "Write {2,4,6,8} in set-builder notation.",
-                "answer": "{x ∈ ℤ | x is even and 2 ≤ x ≤ 8}.",
-                "solution": "Use the integers as the source set and state the evenness and bound conditions. Listing the qualifying values returns 2, 4, 6, and 8."
-              },
-              {
-                "prompt": "What information does a set-builder condition provide?",
-                "answer": "The property an object must satisfy to be a member.",
-                "solution": "Read the condition after the vertical bar; values satisfying it belong to the described set."
-              }
-            ]
-          }
-        ]
-      },
-      {
-        "section": "3.3",
-        "title": "Empty, Universal, Finite, and Infinite Sets",
-        "summary": "The empty set has no elements. A finite set has a fixed count of elements; an infinite set does not. The universal set contains the objects under consideration and depends on the context.",
-        "videos": [
-          {
-            "id": 103,
-            "url": "https://www.youtube.com/watch?v=6bbXsqTttpQ",
-            "title": "أنواع المجموعات: الخالية والمنتهية وغير المنتهية",
-            "summary": "شرح عربي مرتبط بموضوع Empty, Universal, Finite, and Infinite Sets.",
-            "done": false,
-            "questions": [
-              {
-                "prompt": "How many elements does the empty set contain?",
-                "answer": "Zero.",
-                "solution": "The empty set is defined as having no elements, so its cardinality is 0."
-              },
-              {
-                "prompt": "Is the set of even integers finite or infinite?",
-                "answer": "Infinite.",
-                "solution": "There is no last even integer; for any even integer, adding 2 produces another even integer."
-              },
-              {
-                "prompt": "What determines the universal set in a problem?",
-                "answer": "The objects being considered in that context.",
-                "solution": "A universal set is the chosen collection containing all relevant objects for the current discussion; it is not fixed for every problem."
-              }
-            ]
-          }
-        ]
-      },
-      {
-        "section": "3.4",
-        "title": "Cardinality",
-        "summary": "The cardinality |A| is the number of distinct elements in a finite set A. Repeated listings do not create additional members, and |∅|=0.",
-        "videos": [
-          {
-            "id": 104,
-            "url": "https://www.youtube.com/watch?v=192McJiZ_4Y",
-            "title": "عدد عناصر المجموعة",
-            "summary": "شرح عربي مرتبط بموضوع Cardinality.",
-            "done": false,
-            "questions": [
-              {
-                "prompt": "Find |{a,b,c}|.",
-                "answer": "3.",
-                "solution": "Count the distinct elements a, b, and c. There are three."
-              },
-              {
-                "prompt": "Find |{1,1,2,3}|.",
-                "answer": "3.",
-                "solution": "A set contains each element only once. Its distinct members are 1, 2, and 3."
-              },
-              {
-                "prompt": "Find |∅|.",
-                "answer": "0.",
-                "solution": "The empty set contains no elements, so its cardinality is zero."
-              }
-            ]
-          }
-        ]
-      },
-      {
-        "section": "3.5",
-        "title": "Subsets, Proper Subsets, and Set Equality",
-        "summary": "A ⊆ B means every element of A is also in B. A is a proper subset when A ⊆ B and A ≠ B. Two sets are equal exactly when they contain the same elements.",
-        "videos": [
-          {
-            "id": 105,
-            "url": "https://www.youtube.com/watch?v=WFLaYTOcSW0",
-            "title": "المجموعة الجزئية",
-            "summary": "شرح عربي مرتبط بموضوع Subsets, Proper Subsets, and Set Equality.",
-            "done": false,
-            "questions": [
-              {
-                "prompt": "Is {1,2} a subset of {1,2,3}?",
-                "answer": "Yes: {1,2} ⊆ {1,2,3}.",
-                "solution": "Check each member of the first set: both 1 and 2 occur in the second set."
-              },
-              {
-                "prompt": "Is {1,2} a proper subset of {1,2}?",
-                "answer": "No.",
-                "solution": "The sets are equal. A proper subset must be contained in the other set and must not equal it."
-              },
-              {
-                "prompt": "When are two sets equal?",
-                "answer": "When they contain exactly the same elements.",
-                "solution": "Show containment in both directions: A ⊆ B and B ⊆ A. Element order does not matter."
-              }
-            ]
-          }
-        ]
-      },
-      {
-        "section": "3.6",
-        "title": "Power Sets",
-        "summary": "The power set P(A) is the set of every subset of A, including ∅ and A. If A is finite and |A|=n, then |P(A)|=2ⁿ.",
-        "videos": [
-          {
-            "id": 106,
-            "url": "https://www.youtube.com/watch?v=IcMsoOPnWvI",
-            "title": "عائلة المجموعات ومجموعة القوى",
-            "summary": "شرح عربي مرتبط بموضوع Power Sets.",
-            "done": false,
-            "questions": [
-              {
-                "prompt": "List P({a,b}).",
-                "answer": "{∅,{a},{b},{a,b}}.",
-                "solution": "The subsets are the empty set, each one-element set, and the whole set. There are four in total."
-              },
-              {
-                "prompt": "If |A|=4, find |P(A)|.",
-                "answer": "16.",
-                "solution": "A set with n elements has 2ⁿ subsets. Substitute n=4: 2⁴=16."
-              },
-              {
-                "prompt": "Is A itself an element of P(A)?",
-                "answer": "Yes.",
-                "solution": "A is a subset of itself, and P(A) contains every subset of A."
-              }
-            ]
-          }
-        ]
-      },
-      {
-        "section": "3.7",
-        "title": "Union, Intersection, Difference, Complement, and Disjoint Sets",
-        "summary": "Union collects elements in either set, intersection collects those in both, difference keeps elements in the first but not the second, and complement is relative to a universal set. Sets are disjoint when their intersection is empty.",
-        "videos": [
-          {
-            "id": 107,
-            "url": "https://www.youtube.com/watch?v=7Ki8LVM85x8",
-            "title": "عمليات المجموعات وقوانينها",
-            "summary": "شرح عربي مرتبط بموضوع Union, Intersection, Difference, Complement, and Disjoint Sets.",
-            "done": false,
-            "questions": [
-              {
-                "prompt": "For A={1,2,3} and B={3,4}, find A∪B.",
-                "answer": "{1,2,3,4}.",
-                "solution": "Combine all members of A and B, listing the shared element 3 only once."
-              },
-              {
-                "prompt": "For the same A and B, find A∩B.",
-                "answer": "{3}.",
-                "solution": "The only element appearing in both sets is 3."
-              },
-              {
-                "prompt": "For the same A and B, find A−B.",
-                "answer": "{1,2}.",
-                "solution": "Keep elements of A that are not in B. Element 3 is removed because it belongs to B."
-              }
-            ]
-          }
-        ]
-      },
-      {
-        "section": "3.8",
-        "title": "Cartesian Product",
-        "summary": "A × B contains all ordered pairs (a,b) with a ∈ A and b ∈ B. Order matters, so in general A × B and B × A are different.",
-        "videos": [
-          {
-            "id": 108,
-            "url": "https://www.youtube.com/watch?v=uN_hT-P457k",
-            "title": "الضرب الديكارتي للمجموعات",
-            "summary": "شرح عربي مرتبط بموضوع Cartesian Product.",
-            "done": false,
-            "questions": [
-              {
-                "prompt": "Find {1,2} × {a}.",
-                "answer": "{(1,a),(2,a)}.",
-                "solution": "Pair each member of the first set with the only member a of the second set."
-              },
-              {
-                "prompt": "If |A|=2 and |B|=3, find |A×B|.",
-                "answer": "6.",
-                "solution": "There is one ordered pair for each choice of an A-member and a B-member, giving 2·3=6 pairs."
-              },
-              {
-                "prompt": "Are (a,1) and (1,a) the same ordered pair?",
-                "answer": "No.",
-                "solution": "Ordered pairs are equal only when both corresponding positions match. Their first entries differ."
-              }
-            ]
-          }
-        ]
-      },
-      {
-        "section": "3.9",
-        "title": "Venn Diagrams",
-        "summary": "Venn diagrams represent sets as regions inside a universal-set rectangle. Overlap shows shared members and helps visualize unions, intersections, complements, and counting relationships.",
-        "videos": [
-          {
-            "id": 109,
-            "url": "https://www.youtube.com/watch?v=cbnJU6ks-kI",
-            "title": "مخططات فن وعمليات المجموعات",
-            "summary": "شرح عربي مرتبط بموضوع Venn Diagrams.",
-            "done": false,
-            "questions": [
-              {
-                "prompt": "In a two-set Venn diagram, what does the overlapping region represent?",
-                "answer": "A∩B, the elements in both A and B.",
-                "solution": "The overlap lies inside both circles, so its members belong to both sets."
-              },
-              {
-                "prompt": "If |A|=8, |B|=6, and |A∩B|=2, find |A∪B|.",
-                "answer": "12.",
-                "solution": "Use |A∪B|=|A|+|B|−|A∩B|=8+6−2=12. Subtract the overlap because it was counted twice."
-              },
-              {
-                "prompt": "Where is A′ shown in a Venn diagram?",
-                "answer": "Inside the universal-set rectangle but outside A.",
-                "solution": "The complement consists of all elements of the universal set that are not in A."
-              }
-            ]
-          }
-        ]
-      },
-      {
-        "section": "4.1",
-        "title": "Laws of Sets",
-        "summary": "Set operations obey identity, domination, idempotent, complement, commutative, associative, distributive, and absorption laws. These identities simplify expressions and support proofs.",
-        "videos": [
-          {
-            "id": 110,
-            "url": "https://www.youtube.com/watch?v=V7fmBUk1se4",
-            "title": "خواص الاتحاد وقوانين المجموعات",
-            "summary": "شرح عربي مرتبط بموضوع Laws of Sets.",
-            "done": false,
-            "questions": [
-              {
-                "prompt": "State the commutative law for union.",
-                "answer": "A∪B=B∪A.",
-                "solution": "Changing the order of the sets does not change which elements belong to the union."
-              },
-              {
-                "prompt": "Simplify A∩A.",
-                "answer": "A.",
-                "solution": "The idempotent law states that intersecting a set with itself returns the same set."
-              },
-              {
-                "prompt": "Complete the distributive law: A∩(B∪C)=?",
-                "answer": "(A∩B)∪(A∩C).",
-                "solution": "Intersection distributes over union, just as multiplication distributes over addition in algebra."
-              }
-            ]
-          }
-        ]
-      },
-      {
-        "section": "4.2",
-        "title": "De Morgan’s Laws",
-        "summary": "Taking the complement of a union gives the intersection of the complements; taking the complement of an intersection gives the union of the complements: (A∪B)′=A′∩B′ and (A∩B)′=A′∪B′.",
-        "videos": [
-          {
-            "id": 111,
-            "url": "https://www.youtube.com/watch?v=R3je-2EAZ1A",
-            "title": "قانونا دي مورغان في المجموعات",
-            "summary": "شرح عربي مرتبط بموضوع De Morgan’s Laws.",
-            "done": false,
-            "questions": [
-              {
-                "prompt": "Rewrite (A∪B)′ using De Morgan’s law.",
-                "answer": "A′∩B′.",
-                "solution": "Complementing a union changes the operation to intersection and complements each set."
-              },
-              {
-                "prompt": "Rewrite (A∩B)′ using De Morgan’s law.",
-                "answer": "A′∪B′.",
-                "solution": "Complementing an intersection changes the operation to union and complements each set."
-              },
-              {
-                "prompt": "If x is not in A∪B, what can you conclude?",
-                "answer": "x∉A and x∉B.",
-                "solution": "Not belonging to the union means x is in neither set. Equivalently, x belongs to both complements."
-              }
-            ]
-          }
-        ]
-      },
-      {
-        "section": "4.3",
-        "title": "Counting Rules",
-        "summary": "For finite sets, count a union by adding the set sizes and subtracting shared elements. For two sets, |A∪B|=|A|+|B|−|A∩B|; Venn regions help organize the count.",
-        "videos": [
-          {
-            "id": 112,
-            "url": "https://www.youtube.com/watch?v=xfPZE3gzjgk",
-            "title": "مبدأ العد الأساسي – الجزء الأول",
-            "summary": "شرح عربي مرتبط بموضوع Counting Rules.",
-            "done": false,
-            "questions": [
-              {
-                "prompt": "If |A|=10, |B|=7, and |A∩B|=3, find |A∪B|.",
-                "answer": "14.",
-                "solution": "Apply the two-set rule: 10+7−3=14."
-              },
-              {
-                "prompt": "Why subtract |A∩B| when counting |A∪B|?",
-                "answer": "The shared elements were counted once in |A| and again in |B|.",
-                "solution": "Adding |A| and |B| counts each overlap element twice. Subtracting the intersection leaves one count."
-              },
-              {
-                "prompt": "If two sets are disjoint, what is |A∪B|?",
-                "answer": "|A|+|B|.",
-                "solution": "Disjoint sets have an empty intersection, whose cardinality is 0; the overlap correction is therefore zero."
-              }
-            ]
-          }
-        ]
-      },
-      {
-        "section": "4.4",
-        "title": "Subset Rules",
-        "summary": "Subset rules include A⊆A, ∅⊆A, and transitivity: if A⊆B and B⊆C, then A⊆C. Equality can be proved by showing containment in both directions.",
-        "videos": [
-          {
-            "id": 113,
-            "url": "https://www.youtube.com/watch?v=NP8NLpXZcNY",
-            "title": "المجموعة الجزئية الفعلية وقواعد الاحتواء",
-            "summary": "شرح عربي مرتبط بموضوع Subset Rules.",
-            "done": false,
-            "questions": [
-              {
-                "prompt": "If A⊆B and B⊆C, what follows?",
-                "answer": "A⊆C.",
-                "solution": "Every element of A is in B, and every element of B is in C. Therefore every element of A is in C."
-              },
-              {
-                "prompt": "Is ∅ a subset of every set A?",
-                "answer": "Yes: ∅⊆A.",
-                "solution": "There is no element of ∅ that could fail to belong to A, so the subset condition holds."
-              },
-              {
-                "prompt": "How can you prove A=B using subsets?",
-                "answer": "Prove A⊆B and B⊆A.",
-                "solution": "Show an arbitrary element of A belongs to B, then show an arbitrary element of B belongs to A."
-              }
-            ]
-          }
-        ]
-      }
-    ]
-  },
-  {
-    "title": "Chapter 2: Sequences, Algorithms, and Pseudocode",
-    "summary": "Follow the book from ordered numeric sequences and summation through algorithm design, pseudocode, conditions, loops, and small procedures. The chapter connects mathematical patterns to precise computational steps.",
-    "topics": [
-      {
-        "section": "3.1",
-        "title": "Sequences",
-        "summary": "A sequence is an ordered list whose positions are indexed. Order and repeated terms matter, unlike in a set; finite and infinite sequences can be described by explicit rules.",
-        "videos": [
-          {
-            "id": 201,
-            "url": "https://www.youtube.com/watch?v=HKn8SPNjtCE",
-            "title": "تعريف المتتالية وطرق توليدها",
-            "summary": "فيديو عربي مستقل مرتبط بموضوع Sequences.",
-            "done": false,
-            "questions": [
-              {
-                "prompt": "For aₙ=2n+1, find a₄.",
-                "answer": "9.",
-                "solution": "Substitute n=4: a₄=2(4)+1=9."
-              },
-              {
-                "prompt": "Is (2,2,5) the same sequence as (2,5,2)?",
-                "answer": "No.",
-                "solution": "A sequence is ordered; the terms at positions 2 and 3 differ."
-              },
-              {
-                "prompt": "Give the next term: 4, 7, 10, 13, …",
-                "answer": "16.",
-                "solution": "Each term increases by 3, so 13+3=16."
-              }
-            ]
-          }
-        ]
-      },
-      {
-        "section": "3.2",
-        "title": "Arithmetic Sequences",
-        "summary": "An arithmetic sequence has a constant difference d between consecutive terms. Its nth term is aₙ=a₁+(n−1)d, so the starting value and step determine the sequence.",
-        "videos": [
-          {
-            "id": 202,
-            "url": "https://www.youtube.com/watch?v=C7TOjUBQAh0",
-            "title": "المتتاليات الحسابية",
-            "summary": "فيديو عربي مستقل مرتبط بموضوع Arithmetic Sequences.",
-            "done": false,
-            "questions": [
-              {
-                "prompt": "Find a₁₂ for an arithmetic sequence with a₁=5 and d=3.",
-                "answer": "38.",
-                "solution": "a₁₂=5+(12−1)3=5+33=38."
-              },
-              {
-                "prompt": "What is d for 20, 17, 14, 11, …?",
-                "answer": "−3.",
-                "solution": "Subtract consecutive terms: 17−20=−3, and the same difference continues."
-              },
-              {
-                "prompt": "Write an explicit formula for 8, 13, 18, 23, …",
-                "answer": "aₙ=8+5(n−1), equivalently 5n+3.",
-                "solution": "The first term is 8 and the common difference is 5; substitute them into aₙ=a₁+(n−1)d."
-              }
-            ]
-          }
-        ]
-      },
-      {
-        "section": "3.3",
-        "title": "Geometric Sequences",
-        "summary": "A geometric sequence multiplies each term by a constant ratio r. The explicit rule aₙ=a₁rⁿ⁻¹ supports direct calculation and distinguishes multiplicative growth from constant-difference growth.",
-        "videos": [
-          {
-            "id": 203,
-            "url": "https://www.youtube.com/watch?v=Q7qgm8NO04c",
-            "title": "المتتالية الهندسية",
-            "summary": "فيديو عربي مستقل مرتبط بموضوع Geometric Sequences.",
-            "done": false,
-            "questions": [
-              {
-                "prompt": "Find a₆ when a₁=3 and r=2.",
-                "answer": "96.",
-                "solution": "a₆=3·2⁵=3·32=96."
-              },
-              {
-                "prompt": "Find the common ratio of 81, 27, 9, 3, …",
-                "answer": "1/3.",
-                "solution": "Divide a term by the preceding term: 27/81=1/3."
-              },
-              {
-                "prompt": "Is 4, 8, 12, 16, … geometric with a fixed ratio?",
-                "answer": "No; it is arithmetic.",
-                "solution": "The differences are all 4, while consecutive ratios are not constant."
-              }
-            ]
-          }
-        ]
-      },
-      {
-        "section": "3.4",
-        "title": "Recursive Sequences and Explicit Formulas",
-        "summary": "A recursive definition gives initial term(s) and a rule for obtaining later terms. An explicit formula calculates a term directly from its index; each representation is useful for a different task.",
-        "videos": [
-          {
-            "id": 204,
-            "url": "https://www.youtube.com/watch?v=LoPrAu6sIgI",
-            "title": "حساب المتتاليات باستخدام الدوال التكرارية",
-            "summary": "فيديو عربي مستقل مرتبط بموضوع Recursive Sequences and Explicit Formulas.",
-            "done": false,
-            "questions": [
-              {
-                "prompt": "Given a₁=2 and aₙ=3aₙ₋₁−1, find a₃.",
-                "answer": "14.",
-                "solution": "a₂=3(2)−1=5; then a₃=3(5)−1=14."
-              },
-              {
-                "prompt": "What two ingredients are needed to define a sequence recursively?",
-                "answer": "Initial value(s) and a recurrence rule.",
-                "solution": "The initial values start the process, and the rule determines each later term from earlier terms."
-              },
-              {
-                "prompt": "For F₁=F₂=1 and Fₙ=Fₙ₋₁+Fₙ₋₂, find F₅.",
-                "answer": "5.",
-                "solution": "The sequence begins 1,1,2,3,5, so F₅=5."
-              }
-            ]
-          }
-        ]
-      },
-      {
-        "section": "3.5",
-        "title": "Summation Notation",
-        "summary": "Sigma notation compactly represents a sum over indexed terms. The lower and upper limits specify which indices are included, and the expression after sigma is evaluated for each one.",
-        "videos": [
-          {
-            "id": 205,
-            "url": "https://www.youtube.com/watch?v=w9zIex42wnY",
-            "title": "Summations and Sigma Notation (English)",
-            "summary": "English lesson aligned with Summation Notation.",
-            "done": false,
-            "questions": [
-              {
-                "prompt": "Evaluate Σ(k=1 to 4) k².",
-                "answer": "30.",
-                "solution": "Substitute k=1,2,3,4: 1²+2²+3²+4²=1+4+9+16=30."
-              },
-              {
-                "prompt": "How many terms are in Σ(k=3 to 8) aₖ?",
-                "answer": "6.",
-                "solution": "Count inclusively: 8−3+1=6 indices."
-              },
-              {
-                "prompt": "Evaluate Σ(k=1 to 5) (2k+1).",
-                "answer": "35.",
-                "solution": "The terms are 3,5,7,9,11; their sum is 35."
-              }
-            ]
-          }
-        ]
-      },
-      {
-        "section": "3.6",
-        "title": "What Is an Algorithm?",
-        "summary": "An algorithm is a finite, unambiguous sequence of effective instructions that maps valid input to the intended output. The book emphasizes input, output, definiteness, finiteness, effectiveness, and correctness.",
-        "videos": [
-          {
-            "id": 206,
-            "url": "https://www.youtube.com/watch?v=oAEjrhiOK_o",
-            "title": "What Is an Algorithm? (English)",
-            "summary": "English lesson aligned with What Is an Algorithm?.",
-            "done": false,
-            "questions": [
-              {
-                "prompt": "Which algorithm property requires that execution eventually stops?",
-                "answer": "Finiteness.",
-                "solution": "Finiteness means the procedure completes after a finite number of steps."
-              },
-              {
-                "prompt": "An algorithm returns the wrong maximum for one valid list. Which property fails?",
-                "answer": "Correctness.",
-                "solution": "Correctness requires the intended output for every valid input."
-              },
-              {
-                "prompt": "Why is “repeat forever” not a valid terminating algorithm?",
-                "answer": "It violates finiteness.",
-                "solution": "The steps do not end after a finite number of operations."
-              }
-            ]
-          }
-        ]
-      },
-      {
-        "section": "3.7",
-        "title": "Pseudocode: Variables, Assignment, Input, and Output",
-        "summary": "Pseudocode records algorithm logic in a language-independent, structured form. Variables store values, assignment updates them, and INPUT and OUTPUT make the data flow explicit.",
-        "videos": [
-          {
-            "id": 207,
-            "url": "https://www.youtube.com/watch?v=C8VxZAepGFo",
-            "title": "صياغة الخوارزمية والمتغيرات والإدخال والإخراج",
-            "summary": "فيديو عربي مستقل مرتبط بموضوع Pseudocode: Variables, Assignment, Input, and Output.",
-            "done": false,
-            "questions": [
-              {
-                "prompt": "Trace x←4; y←x+3; x←y×2. What are the final values?",
-                "answer": "x=14 and y=7.",
-                "solution": "After the first line x=4; then y=7; finally x is overwritten with 7×2=14."
-              },
-              {
-                "prompt": "What does x←x+1 mean in pseudocode?",
-                "answer": "Increase the current value of x by 1 and store it back.",
-                "solution": "Evaluate the right side using the old x, then assign the result to x."
-              },
-              {
-                "prompt": "What does OUTPUT total do?",
-                "answer": "Displays or returns the value stored in total as output.",
-                "solution": "OUTPUT sends the computed value out of the algorithm rather than changing the variable."
-              }
-            ]
-          }
-        ]
-      },
-      {
-        "section": "3.8",
-        "title": "Conditions: IF, IF–ELSE, and Nested Conditions",
-        "summary": "A condition chooses which instructions run. IF can skip a block, IF–ELSE selects one of two paths, and nested conditions place a decision inside another branch.",
-        "videos": [
-          {
-            "id": 208,
-            "url": "https://www.youtube.com/watch?v=pZ5C_7EgcAs",
-            "title": "الشروط IF و ELSE في الخوارزميات",
-            "summary": "فيديو عربي مستقل مرتبط بموضوع Conditions: IF, IF–ELSE, and Nested Conditions.",
-            "done": false,
-            "questions": [
-              {
-                "prompt": "If n=9 and the pseudocode is IF n MOD 2=0 THEN OUTPUT “even” ELSE OUTPUT “odd”, what is output?",
-                "answer": "odd.",
-                "solution": "9 MOD 2=1, so the condition is false and the ELSE branch outputs “odd”."
-              },
-              {
-                "prompt": "A grade rule checks score≥80 before score≥90. What can go wrong for score 95?",
-                "answer": "It may be assigned the lower grade first.",
-                "solution": "The broad condition score≥80 is already true, so the more specific ≥90 branch is never reached."
-              },
-              {
-                "prompt": "What is the purpose of ELSE?",
-                "answer": "It provides the alternate branch when the IF condition is false.",
-                "solution": "Only one of the true and false paths is selected based on the condition."
-              }
-            ]
-          }
-        ]
-      },
-      {
-        "section": "3.9",
-        "title": "FOR Loops",
-        "summary": "A FOR loop repeats a known number of times across a specified index range. When both endpoints are included, the body runs end−start+1 times.",
-        "videos": [
-          {
-            "id": 209,
-            "url": "https://www.youtube.com/watch?v=SmXZL-cXJG0",
-            "title": "حلقة FOR",
-            "summary": "فيديو عربي مستقل مرتبط بموضوع FOR Loops.",
-            "done": false,
-            "questions": [
-              {
-                "prompt": "How many times does FOR i←3 TO 9 run when both endpoints are included?",
-                "answer": "7 times.",
-                "solution": "Count the integers 3,4,5,6,7,8,9, or compute 9−3+1=7."
-              },
-              {
-                "prompt": "What values does FOR i←2 TO 5 take?",
-                "answer": "2, 3, 4, and 5.",
-                "solution": "The loop visits each integer in the inclusive range from 2 through 5."
-              },
-              {
-                "prompt": "A loop must process n items indexed 1 through n. What is the proper inclusive upper bound?",
-                "answer": "n.",
-                "solution": "Using n−1 would omit the final item; including n gives exactly n iterations."
-              }
-            ]
-          }
-        ]
-      },
-      {
-        "section": "3.10",
-        "title": "WHILE Loops",
-        "summary": "A WHILE loop checks a condition before each pass and repeats while it remains true. Its body must update relevant state so the condition can eventually become false.",
-        "videos": [
-          {
-            "id": 210,
-            "url": "https://www.youtube.com/watch?v=F-TIQu7NOuo",
-            "title": "حلقة WHILE",
-            "summary": "فيديو عربي مستقل مرتبط بموضوع WHILE Loops.",
-            "done": false,
-            "questions": [
-              {
-                "prompt": "If a WHILE condition is false before the first check, how many times does the body run?",
-                "answer": "Zero times.",
-                "solution": "WHILE tests its condition before entering the body."
-              },
-              {
-                "prompt": "Starting with n=40, repeatedly set n←n DIV 2 while n>1. How many passes occur?",
-                "answer": "5 passes.",
-                "solution": "The values after each pass are 20,10,5,2,1; then n>1 is false."
-              },
-              {
-                "prompt": "What causes an infinite WHILE loop when its condition stays true?",
-                "answer": "The loop body never changes state in a way that makes the condition false.",
-                "solution": "Without a terminating state change, the precondition remains true on every check."
-              }
-            ]
-          }
-        ]
-      },
-      {
-        "section": "3.11",
-        "title": "Counters and Accumulators",
-        "summary": "A counter tracks how many events occur, often by adding one. An accumulator builds a running total or product; initialize it before the loop and update it only at the intended points.",
-        "videos": [
-          {
-            "id": 211,
-            "url": "https://www.youtube.com/watch?v=aNYMR1sXFoQ",
-            "title": "العدادات والحلقات التكرارية",
-            "summary": "فيديو عربي مستقل مرتبط بموضوع Counters and Accumulators.",
-            "done": false,
-            "questions": [
-              {
-                "prompt": "For L=[4,−2,7,0,5], count positive values and sum them. What are the results?",
-                "answer": "Count=3 and total=16.",
-                "solution": "Positive values are 4,7,5. There are three, and 4+7+5=16."
-              },
-              {
-                "prompt": "What is the usual initial value for a sum accumulator?",
-                "answer": "0.",
-                "solution": "Adding values to zero preserves the sum of the items seen so far."
-              },
-              {
-                "prompt": "Why should total←0 be outside the loop?",
-                "answer": "Otherwise it resets on each pass and loses the running total.",
-                "solution": "Initialize once before iteration, then update the same stored total during each pass."
-              }
-            ]
-          }
-        ]
-      },
-      {
-        "section": "3.12",
-        "title": "Functions and Procedures",
-        "summary": "A function or procedure packages named steps and may accept parameters. A function can return a result; a procedure may perform an action without returning a value.",
-        "videos": [
-          {
-            "id": 212,
-            "url": "https://www.youtube.com/watch?v=LeQrlgZRu6Q",
-            "title": "الدوال والإجراءات في الخوارزميات",
-            "summary": "فيديو عربي مستقل مرتبط بموضوع Functions and Procedures.",
-            "done": false,
-            "questions": [
-              {
-                "prompt": "A function receives x and returns x². What is its result for x=5?",
-                "answer": "25.",
-                "solution": "Substitute 5 into the function rule: 5²=25."
-              },
-              {
-                "prompt": "What is a parameter?",
-                "answer": "A named input used by a function or procedure.",
-                "solution": "The caller supplies an argument, which is available inside the named block through its parameter."
-              },
-              {
-                "prompt": "What does RETURN 12 do in a function?",
-                "answer": "Sends the value 12 back to the caller.",
-                "solution": "The caller can use the returned result in a later expression or assignment."
-              }
-            ]
-          }
-        ]
-      },
-      {
-        "section": "4.1",
-        "title": "Sequence and Summation Formulas",
-        "summary": "Arithmetic and geometric nth-term rules provide direct access to terms, while finite-sum formulas compute totals efficiently. Sigma notation also expresses these totals compactly.",
-        "videos": [
-          {
-            "id": 213,
-            "url": "https://www.youtube.com/watch?v=cWgs8V-VhjE",
-            "title": "المتتاليات والمصفوفات والمجاميع",
-            "summary": "فيديو عربي مستقل مرتبط بموضوع Sequence and Summation Formulas.",
-            "done": false,
-            "questions": [
-              {
-                "prompt": "Find the 10th term of 3,7,11,…",
-                "answer": "39.",
-                "solution": "Here a₁=3 and d=4, so a₁₀=3+9·4=39."
-              },
-              {
-                "prompt": "Find the sum of the first 10 positive integers.",
-                "answer": "55.",
-                "solution": "Use n(n+1)/2: 10·11/2=55."
-              },
-              {
-                "prompt": "What is the sum of the first n terms of an arithmetic sequence?",
-                "answer": "Sₙ=n(a₁+aₙ)/2.",
-                "solution": "Pairing the first and last terms gives equal endpoint sums; there are n terms, so halve n times their endpoint sum."
-              }
-            ]
-          }
-        ]
-      },
-      {
-        "section": "4.2",
-        "title": "Pseudocode Constructs",
-        "summary": "The chapter’s pseudocode rules standardize assignment, comparison, arithmetic, input/output, conditions, iteration, and named procedures so an algorithm can be traced consistently.",
-        "videos": [
-          {
-            "id": 214,
-            "url": "https://www.youtube.com/watch?v=tnT14Wninao",
-            "title": "محاضرة الخوارزميات: تراكيب إضافية",
-            "summary": "فيديو عربي مستقل مرتبط بموضوع Pseudocode Constructs.",
-            "done": false,
-            "questions": [
-              {
-                "prompt": "Which construct stores a computed value in a variable?",
-                "answer": "Assignment.",
-                "solution": "An assignment evaluates its right-hand expression and stores the result under the variable on the left."
-              },
-              {
-                "prompt": "Which pseudocode construct chooses between two paths?",
-                "answer": "IF–ELSE.",
-                "solution": "The condition is tested; the true branch or the alternate branch executes."
-              },
-              {
-                "prompt": "What does MOD return?",
-                "answer": "The remainder after integer division.",
-                "solution": "For example, 17 MOD 5=2 because 17=3·5+2."
-              }
-            ]
-          }
-        ]
-      },
-      {
-        "section": "4.3",
-        "title": "Choosing the Right Loop",
-        "summary": "Choose FOR when the iteration count or index range is known in advance; choose WHILE when repetition depends on a condition and the number of passes is not known beforehand.",
-        "videos": [
-          {
-            "id": 215,
-            "url": "https://www.youtube.com/watch?v=J6au-9YhovU",
-            "title": "حلقات FOR و WHILE",
-            "summary": "فيديو عربي مستقل مرتبط بموضوع Choosing the Right Loop.",
-            "done": false,
-            "questions": [
-              {
-                "prompt": "Which loop is a natural choice for processing exactly 20 indexed items?",
-                "answer": "FOR.",
-                "solution": "The number of iterations is known, so a bounded FOR loop expresses it directly."
-              },
-              {
-                "prompt": "Which loop fits “keep reading until the user enters quit”?",
-                "answer": "WHILE.",
-                "solution": "The stopping point depends on input and is not known before the loop begins."
-              },
-              {
-                "prompt": "What should be checked when selecting a loop?",
-                "answer": "Whether the iteration count is known, how the condition changes, and whether the endpoint is included.",
-                "solution": "These checks determine the loop form and prevent infinite loops and off-by-one errors."
-              }
-            ]
-          }
-        ]
-      }
-    ]
-  },
-  {
-    "title": "Chapter 3: Mathematical Induction and Recursion",
-    "summary": "Build induction proofs from a base case and inductive step, then connect recursive definitions and algorithms to computation trees, searching, and sorting.",
-    "topics": [
-      {
-        "section": "3.1",
-        "title": "Mathematical Induction",
-        "summary": "To prove P(n) for all integers from a starting value, verify the base case and prove P(k) implies P(k+1). This is the domino-style logic that extends one case to every later case.",
-        "videos": [
-          {
-            "id": 301,
-            "url": "https://www.youtube.com/watch?v=FFRz-p6sRfY",
-            "title": "الاستقراء الرياضي",
-            "summary": "فيديو عربي مستقل مرتبط بموضوع Mathematical Induction.",
-            "done": false,
-            "questions": [
-              {
-                "prompt": "For an induction proof starting at n=1, what must the base case establish?",
-                "answer": "P(1) is true.",
-                "solution": "The base case anchors the chain at the first value in the claimed range."
-              },
-              {
-                "prompt": "In the inductive step, what is assumed and what is proved?",
-                "answer": "Assume P(k), then prove P(k+1).",
-                "solution": "The assumption is the induction hypothesis; the target is the next integer case."
-              },
-              {
-                "prompt": "Why do base case and inductive step prove all n≥1?",
-                "answer": "They establish the first case and connect every case to its successor.",
-                "solution": "Starting at 1, repeated application of the implication reaches each positive integer."
-              }
-            ]
-          }
-        ]
-      },
-      {
-        "section": "3.2",
-        "title": "The Structure of an Induction Proof",
-        "summary": "A reliable proof names the proposition P(n), states the base case, writes the induction hypothesis precisely, and derives the next case without assuming the conclusion.",
-        "videos": [
-          {
-            "id": 302,
-            "url": "https://www.youtube.com/watch?v=pKrZGwbVnlc",
-            "title": "بنية برهان الاستقراء الرياضي",
-            "summary": "فيديو عربي مستقل مرتبط بموضوع The Structure of an Induction Proof.",
-            "done": false,
-            "questions": [
-              {
-                "prompt": "When proving 1+3+…+(2n−1)=n², what is the induction hypothesis?",
-                "answer": "Assume 1+3+…+(2k−1)=k².",
-                "solution": "The hypothesis is the statement for an arbitrary fixed k; it does not yet assert the k+1 case."
-              },
-              {
-                "prompt": "What is the new term when moving from the sum through k to the sum through k+1?",
-                "answer": "2k+1.",
-                "solution": "The (k+1)th odd number is 2(k+1)−1=2k+1."
-              },
-              {
-                "prompt": "What should the final line of the inductive step establish?",
-                "answer": "The formula for P(k+1).",
-                "solution": "After using the hypothesis, simplify until the expression equals the claimed right side for k+1."
-              }
-            ]
-          }
-        ]
-      },
-      {
-        "section": "3.3",
-        "title": "Strong Induction",
-        "summary": "Strong induction assumes all earlier cases from the starting point through k, then uses them to prove P(k+1). It is useful when a case depends on several smaller cases, such as decompositions or recurrence rules.",
-        "videos": [
-          {
-            "id": 303,
-            "url": "https://www.youtube.com/watch?v=-vJhahLdmLI",
-            "title": "Proof by Strong Induction (English)",
-            "summary": "English lesson aligned with Strong Induction.",
-            "done": false,
-            "questions": [
-              {
-                "prompt": "What is assumed in the strong-induction step for P(k+1)?",
-                "answer": "P(n) for every starting value n through k.",
-                "solution": "Strong induction provides the whole earlier interval as the hypothesis."
-              },
-              {
-                "prompt": "A proof needs a representation of n using smaller values. Why might strong induction help?",
-                "answer": "The decomposition may use any earlier case, not only k.",
-                "solution": "The hypothesis includes all smaller cases that could appear in the decomposition."
-              },
-              {
-                "prompt": "Does strong induction require checking its base cases?",
-                "answer": "Yes.",
-                "solution": "The chain still needs enough verified starting cases to support the recurrence or decomposition."
-              }
-            ]
-          }
-        ]
-      },
-      {
-        "section": "3.4",
-        "title": "Recursive Definitions",
-        "summary": "A recursive definition specifies initial objects and rules that build new objects from previously defined ones. Both parts are required to determine exactly which values or structures belong.",
-        "videos": [
-          {
-            "id": 304,
-            "url": "https://www.youtube.com/watch?v=j-7BQ6V5ZPo",
-            "title": "Revisiting Recursive Definitions (English)",
-            "summary": "English lesson aligned with Recursive Definitions.",
-            "done": false,
-            "questions": [
-              {
-                "prompt": "Given a₁=4 and aₙ=aₙ₋₁+3, find a₄.",
-                "answer": "13.",
-                "solution": "The terms are 4,7,10,13, so a₄=13."
-              },
-              {
-                "prompt": "What happens if a recursive definition omits all initial values?",
-                "answer": "It does not uniquely determine a sequence.",
-                "solution": "The recurrence can generate later terms only after a starting value is supplied."
-              },
-              {
-                "prompt": "For F₁=F₂=1 and Fₙ=Fₙ₋₁+Fₙ₋₂, find F₆.",
-                "answer": "8.",
-                "solution": "The sequence is 1,1,2,3,5,8; therefore F₆=8."
-              }
-            ]
-          }
-        ]
-      },
-      {
-        "section": "3.5",
-        "title": "Recursive Algorithms: Base Case and Recursive Case",
-        "summary": "A recursive algorithm solves a smaller instance of the same problem. Its base case stops recursion; its recursive case must reduce the input toward that base case and combine returned results correctly.",
-        "videos": [
-          {
-            "id": 305,
-            "url": "https://www.youtube.com/watch?v=UK8AzR9EMOE",
-            "title": "الدوال التكرارية: الحالة الأساسية والحالة التكرارية",
-            "summary": "فيديو عربي مستقل مرتبط بموضوع Recursive Algorithms: Base Case and Recursive Case.",
-            "done": false,
-            "questions": [
-              {
-                "prompt": "What is the base case of factorial n when n is a nonnegative integer?",
-                "answer": "0! = 1.",
-                "solution": "The recursive computation stops at zero and returns 1."
-              },
-              {
-                "prompt": "If factorial(n)=n·factorial(n−1), how is the input reduced?",
-                "answer": "Each call decreases n by 1.",
-                "solution": "The calls move toward n=0, the stopping case."
-              },
-              {
-                "prompt": "Why is a recursive function with no reachable base case unsafe?",
-                "answer": "It may continue calling itself without terminating.",
-                "solution": "No call returns at a stopping point, so the recursion can continue indefinitely or exhaust resources."
-              }
-            ]
-          }
-        ]
-      },
-      {
-        "section": "3.6",
-        "title": "Recursion Trees and the Fibonacci Function",
-        "summary": "A recursion tree displays the calls spawned by a recursive computation. Fibonacci recursion repeats many subproblems, explaining its rapid call growth and why memoization or iteration can be more efficient.",
-        "videos": [
-          {
-            "id": 306,
-            "url": "https://www.youtube.com/watch?v=2l3cSfE885g",
-            "title": "Recursion Tree and Fibonacci (English)",
-            "summary": "English lesson aligned with Recursion Trees and the Fibonacci Function.",
-            "done": false,
-            "questions": [
-              {
-                "prompt": "Using F₁=F₂=1, what is F₇?",
-                "answer": "13.",
-                "solution": "Continue 1,1,2,3,5,8,13; the seventh term is 13."
-              },
-              {
-                "prompt": "Why does naïve recursive Fibonacci repeat work?",
-                "answer": "Different calls compute the same smaller Fibonacci values.",
-                "solution": "For example, computing F₅ requires F₄ and F₃; computing F₄ also requires F₃. That repeats the F₃ computation."
-              },
-              {
-                "prompt": "What does each level of a recursion tree represent?",
-                "answer": "Calls made at the corresponding depth of recursion.",
-                "solution": "The root is the initial call; child nodes are calls it makes, and later levels continue this pattern."
-              }
-            ]
-          }
-        ]
-      },
-      {
-        "section": "3.7",
-        "title": "Recursive Searching: Binary Search",
-        "summary": "Binary search compares the target with the middle item of a sorted list, then recursively searches only the half that could still contain it. Each step reduces the search interval substantially.",
-        "videos": [
-          {
-            "id": 307,
-            "url": "https://www.youtube.com/watch?v=JD8DwwJsxXw",
-            "title": "خوارزمية البحث الثنائي ومقارنتها بالبحث الخطي",
-            "summary": "فيديو عربي مستقل مرتبط بموضوع Recursive Searching: Binary Search.",
-            "done": false,
-            "questions": [
-              {
-                "prompt": "Can binary search be applied directly to an unsorted list?",
-                "answer": "No, the list must be sorted.",
-                "solution": "The midpoint comparison determines which half to discard only when order is known."
-              },
-              {
-                "prompt": "For sorted [2,4,6,8,10,12,14], what is the first middle value?",
-                "answer": "8.",
-                "solution": "The central item is the fourth value, 8."
-              },
-              {
-                "prompt": "What is a natural failure base case for binary search?",
-                "answer": "The search interval is empty.",
-                "solution": "If no elements remain, the target is not in the list."
-              }
-            ]
-          }
-        ]
-      },
-      {
-        "section": "3.8",
-        "title": "Recursive Sorting: Merge Sort",
-        "summary": "Merge sort recursively divides a list into smaller lists, sorts them, and merges sorted pieces. Splitting reaches single-item base cases, and merging preserves order while combining all items.",
-        "videos": [
-          {
-            "id": 308,
-            "url": "https://www.youtube.com/watch?v=xU0S6SEA1Sc",
-            "title": "خوارزمية الترتيب بالدمج",
-            "summary": "فيديو عربي مستقل مرتبط بموضوع Recursive Sorting: Merge Sort.",
-            "done": false,
-            "questions": [
-              {
-                "prompt": "What are the base cases in merge sort?",
-                "answer": "Lists of size 0 or 1 are already sorted.",
-                "solution": "No reordering is needed when at most one element exists."
-              },
-              {
-                "prompt": "Merge [1,4] and [2,3].",
-                "answer": "[1,2,3,4].",
-                "solution": "Compare the fronts in order: take 1, then 2, then 3, then 4."
-              },
-              {
-                "prompt": "Why must each merge step preserve sorted order?",
-                "answer": "Because the final list is built from sorted sublists in increasing order.",
-                "solution": "At each step choose the smaller available front value, so no smaller remaining item is skipped."
-              }
-            ]
-          }
-        ]
-      },
-      {
-        "section": "3.9",
-        "title": "Induction versus Recursion",
-        "summary": "Induction is a proof technique that establishes propositions over a sequence of cases. Recursion is a definition or algorithm that refers to smaller instances; their structures are related but their purposes differ.",
-        "videos": [
-          {
-            "id": 309,
-            "url": "https://www.youtube.com/watch?v=YSzLi5vllx0",
-            "title": "Induction and Recursion (English)",
-            "summary": "English lesson aligned with Induction versus Recursion.",
-            "done": false,
-            "questions": [
-              {
-                "prompt": "Is mathematical induction itself an algorithm for computing a value?",
-                "answer": "No; it is a proof method.",
-                "solution": "Induction proves a statement across integer cases rather than producing a computed sequence of outputs."
-              },
-              {
-                "prompt": "What does recursion do that induction does not necessarily do?",
-                "answer": "Defines or computes an object through smaller instances.",
-                "solution": "A recursive rule calls or refers to earlier/smaller cases to construct its result."
-              },
-              {
-                "prompt": "What common structure appears in both induction and recursion?",
-                "answer": "A starting/base case and a step involving smaller or succeeding cases.",
-                "solution": "Both use a base case and a rule that connects cases, though they serve proof and computation respectively."
-              }
-            ]
-          }
-        ]
-      },
-      {
-        "section": "4.1",
-        "title": "Proof Templates",
-        "summary": "The chapter’s proof templates organize ordinary induction and strong induction into explicit base and step phases. Stating the proposition and hypothesis clearly makes the logical dependency visible.",
-        "videos": [
-          {
-            "id": 310,
-            "url": "https://www.youtube.com/watch?v=J5fscdCoTd0",
-            "title": "البرهان بالاستقراء الرياضي",
-            "summary": "فيديو عربي مستقل مرتبط بموضوع Proof Templates.",
-            "done": false,
-            "questions": [
-              {
-                "prompt": "Which proof template uses only P(k) to establish P(k+1)?",
-                "answer": "Ordinary induction.",
-                "solution": "Its induction hypothesis assumes the single arbitrary case P(k)."
-              },
-              {
-                "prompt": "Which template assumes all cases from the base through k?",
-                "answer": "Strong induction.",
-                "solution": "That broader hypothesis supports proofs using multiple earlier cases."
-              },
-              {
-                "prompt": "Why should P(n) be written before the proof begins?",
-                "answer": "It fixes exactly what the base case and step must establish.",
-                "solution": "A clear proposition prevents changing the claim or proving a weaker statement mid-proof."
-              }
-            ]
-          }
-        ]
-      },
-      {
-        "section": "4.2",
-        "title": "Useful Facts to Recognize",
-        "summary": "Recognize factorial values, sequence recurrences, divisibility patterns, and standard identities that simplify induction proofs. The induction hypothesis should be applied only after the next case is written accurately.",
-        "videos": [
-          {
-            "id": 311,
-            "url": "https://www.youtube.com/watch?v=NmcdiMIVWs4",
-            "title": "مقدمة في Big-O وتعقيد الخوارزميات",
-            "summary": "فيديو عربي مستقل مرتبط بموضوع Useful Facts to Recognize.",
-            "done": false,
-            "questions": [
-              {
-                "prompt": "What is 5!?",
-                "answer": "120.",
-                "solution": "5!=5·4·3·2·1=120."
-              },
-              {
-                "prompt": "What is the base value of 0!?",
-                "answer": "1.",
-                "solution": "By definition, 0!=1; this also anchors the recursive factorial rule."
-              },
-              {
-                "prompt": "Is k³−k divisible by 3 for every integer k?",
-                "answer": "Yes.",
-                "solution": "k³−k=k(k−1)(k+1), the product of three consecutive integers, one of which is divisible by 3."
-              }
-            ]
-          }
-        ]
-      },
-      {
-        "section": "4.3",
-        "title": "Recursion Rules and Costs",
-        "summary": "A recursive procedure needs a valid base case, smaller recursive inputs, and a finite path to termination. Its call tree helps count work and identify repeated subproblems or costly branching.",
-        "videos": [
-          {
-            "id": 312,
-            "url": "https://www.youtube.com/watch?v=81T4gMgTQP4",
-            "title": "تحليل تعقيد الخوارزميات",
-            "summary": "فيديو عربي مستقل مرتبط بموضوع Recursion Rules and Costs.",
-            "done": false,
-            "questions": [
-              {
-                "prompt": "For n≥0, a recurrence T(n)=T(n−1)+1 makes one smaller call. How many calls are made before n reaches 0, starting at n?",
-                "answer": "n+1 calls, including the initial call.",
-                "solution": "The inputs are n,n−1,…,1,0, which contains n+1 values. Independent check: there are n decrements to reach zero plus the initial call."
-              },
-              {
-                "prompt": "Why is naïve Fibonacci recursion expensive?",
-                "answer": "It recomputes overlapping subproblems many times.",
-                "solution": "The recursion tree contains repeated calls for identical smaller indices."
-              },
-              {
-                "prompt": "What is one way to avoid repeated Fibonacci work?",
-                "answer": "Store computed values or use an iterative loop.",
-                "solution": "Memoization reuses previous results; iteration computes each term once in order."
-              }
-            ]
-          }
-        ]
-      }
-    ]
-  },
-  {
     "title": "Chapter 4: Relations and Functions",
     "summary": "Represent relations as sets of ordered pairs, matrices, and digraphs; classify their properties; then study partial orders and functions, including composition, inverses, and special integer functions.",
     "topics": [
@@ -1268,9 +10,9 @@
         "videos": [
           {
             "id": 401,
-            "url": "https://www.youtube.com/watch?v=rhVon_BL0c4",
-            "title": "العلاقة على مجموعة والأزواج المرتبة",
-            "summary": "شرح عربي مرتبط بموضوع Relations, Ordered Pairs, and Cartesian Products.",
+            "url": "https://www.youtube.com/watch?v=dbihQ6tiRJ0",
+            "title": "Introduction to Relations (English)",
+            "summary": "English video selected for the book topic: Relations, Ordered Pairs, and Cartesian Products.",
             "done": false,
             "questions": [
               {
@@ -1299,9 +41,9 @@
         "videos": [
           {
             "id": 402,
-            "url": "https://www.youtube.com/watch?v=ubM90xJn76E",
-            "title": "المجال والمدى ومعكوس العلاقة",
-            "summary": "شرح عربي مرتبط بموضوع Domain, Codomain, and Range.",
+            "url": "https://www.youtube.com/watch?v=xmYElMUObcQ",
+            "title": "Introduction to Relations: Domain and Range (English)",
+            "summary": "English video selected for the book topic: Domain, Codomain, and Range.",
             "done": false,
             "questions": [
               {
@@ -1331,8 +73,8 @@
           {
             "id": 403,
             "url": "https://www.youtube.com/watch?v=SD3vOqCalfE",
-            "title": "Find Relation Matrix, Draw Graph, and Transitive Closure (English)",
-            "summary": "English lesson aligned with Representing Relations: Matrices and Directed Graphs.",
+            "title": "Relation Matrices and Directed Graphs (English)",
+            "summary": "English video selected for the book topic: Representing Relations: Matrices and Directed Graphs.",
             "done": false,
             "questions": [
               {
@@ -1361,9 +103,9 @@
         "videos": [
           {
             "id": 404,
-            "url": "https://www.youtube.com/watch?v=cSSXepvGlHg",
-            "title": "العلاقات الانعكاسية والذاتية",
-            "summary": "شرح عربي مرتبط بموضوع Properties of Relations on a Set.",
+            "url": "https://www.youtube.com/watch?v=KK-gZo2N0wk",
+            "title": "Matrix Representations and Properties of Relations (English)",
+            "summary": "English video selected for the book topic: Properties of Relations on a Set.",
             "done": false,
             "questions": [
               {
@@ -1392,9 +134,9 @@
         "videos": [
           {
             "id": 405,
-            "url": "https://www.youtube.com/watch?v=dZRbmpFv10s",
-            "title": "صفوف التكافؤ – الجزء الأول",
-            "summary": "شرح عربي مرتبط بموضوع Equivalence Relations and Equivalence Classes.",
+            "url": "https://www.youtube.com/watch?v=ZgcTX16borA",
+            "title": "Equivalence Relations (English)",
+            "summary": "English video selected for the book topic: Equivalence Relations and Equivalence Classes.",
             "done": false,
             "questions": [
               {
@@ -1423,9 +165,9 @@
         "videos": [
           {
             "id": 406,
-            "url": "https://www.youtube.com/watch?v=dSb3g8PdyJs",
-            "title": "العلاقات المرتبة جزئيًا وكليًا",
-            "summary": "شرح عربي مرتبط بموضوع Partial Orders and Hasse Diagrams.",
+            "url": "https://www.youtube.com/watch?v=XJQqDDTNvJA",
+            "title": "Partially Ordered Sets and Hasse Diagrams (English)",
+            "summary": "English video selected for the book topic: Partial Orders and Hasse Diagrams.",
             "done": false,
             "questions": [
               {
@@ -1454,9 +196,9 @@
         "videos": [
           {
             "id": 407,
-            "url": "https://www.youtube.com/watch?v=Jb-q3XorONg",
-            "title": "العلاقات – الجزء الثاني",
-            "summary": "شرح عربي مرتبط بموضوع Composition and Inverse of Relations.",
+            "url": "https://www.youtube.com/watch?v=aEcAh-lcsgY",
+            "title": "Combining Relations (English)",
+            "summary": "English video selected for the book topic: Composition and Inverse of Relations.",
             "done": false,
             "questions": [
               {
@@ -1485,9 +227,9 @@
         "videos": [
           {
             "id": 408,
-            "url": "https://www.youtube.com/watch?v=szXEykUAC3o",
-            "title": "الدالة أو التطبيق",
-            "summary": "شرح عربي مرتبط بموضوع Functions.",
+            "url": "https://www.youtube.com/watch?v=BaaC0IOkfWI",
+            "title": "Introduction to Functions (English)",
+            "summary": "English video selected for the book topic: Functions.",
             "done": false,
             "questions": [
               {
@@ -1516,9 +258,9 @@
         "videos": [
           {
             "id": 409,
-            "url": "https://www.youtube.com/watch?v=Ixk1Q28Fcsc",
-            "title": "أنواع التطبيقات – الجزء الأول",
-            "summary": "شرح عربي مرتبط بموضوع One-to-One, Onto, and Bijective Functions.",
+            "url": "https://www.youtube.com/watch?v=plSzGYwo-ew",
+            "title": "One-to-One and Onto Functions (English)",
+            "summary": "English video selected for the book topic: One-to-One, Onto, and Bijective Functions.",
             "done": false,
             "questions": [
               {
@@ -1549,7 +291,7 @@
             "id": 410,
             "url": "https://www.youtube.com/watch?v=aQefXelCN5Y",
             "title": "Inverse Functions and Composition of Functions (English)",
-            "summary": "English lesson aligned with Composition and Inverse of Functions.",
+            "summary": "English video selected for the book topic: Composition and Inverse of Functions.",
             "done": false,
             "questions": [
               {
@@ -1579,8 +321,8 @@
           {
             "id": 411,
             "url": "https://www.youtube.com/watch?v=bEQlEBBfwzo",
-            "title": "دوال الجزء الصحيح والسقف وباقي القسمة",
-            "summary": "شرح عربي مرتبط بموضوع Special Functions: Floor, Ceiling, and Modulo.",
+            "title": "Floor, Ceiling, and Modulo Functions (English)",
+            "summary": "English video selected for the book topic: Special Functions: Floor, Ceiling, and Modulo.",
             "done": false,
             "questions": [
               {
@@ -1611,7 +353,7 @@
             "id": 412,
             "url": "https://www.youtube.com/watch?v=uGxPGT6boYQ",
             "title": "Properties of Relations: Reflexive, Symmetric, Antisymmetric, Transitive (English)",
-            "summary": "English lesson aligned with Properties of Relations.",
+            "summary": "English video selected for the book topic: Properties of Relations.",
             "done": false,
             "questions": [
               {
@@ -1641,8 +383,8 @@
           {
             "id": 413,
             "url": "https://www.youtube.com/watch?v=229MM9KQtyE",
-            "title": "Count the Number of Functions (English)",
-            "summary": "English lesson aligned with Properties of Functions and Counting Rules.",
+            "title": "Counting the Number of Functions (English)",
+            "summary": "English video selected for the book topic: Properties of Functions and Counting Rules.",
             "done": false,
             "questions": [
               {
@@ -1671,9 +413,9 @@
         "videos": [
           {
             "id": 414,
-            "url": "https://www.youtube.com/watch?v=jOjUY7gg5n0",
-            "title": "تركيب التطبيقات – الجزء الثاني",
-            "summary": "شرح عربي مرتبط بموضوع Composition and Inverse Rules.",
+            "url": "https://www.youtube.com/watch?v=vHFlUatEY8Y",
+            "title": "Composition of Functions and Its Properties (English)",
+            "summary": "English video selected for the book topic: Composition and Inverse Rules.",
             "done": false,
             "questions": [
               {
@@ -1698,35 +440,35 @@
     ]
   },
   {
-    "title": "Chapter 5: Semigroups",
-    "summary": "Study binary operations and their algebraic laws, then build semigroups and monoids, including strings under concatenation. Substructures, structure-preserving maps, powers, and idempotents complete the chapter.",
+    "title": "Chapter 3: Mathematical Induction and Recursion",
+    "summary": "Build induction proofs from a base case and inductive step, then connect recursive definitions and algorithms to computation trees, searching, and sorting.",
     "topics": [
       {
         "section": "3.1",
-        "title": "Binary Operations and Closure",
-        "summary": "A binary operation on S combines every ordered pair of elements of S and returns an element of S. Closure is essential: an operation that sometimes leaves S is not a binary operation on S.",
+        "title": "Mathematical Induction",
+        "summary": "To prove P(n) for all integers from a starting value, verify the base case and prove P(k) implies P(k+1). This is the domino-style logic that extends one case to every later case.",
         "videos": [
           {
-            "id": 501,
-            "url": "https://www.youtube.com/watch?v=87gXL25-PBo",
-            "title": "العملية الثنائية وشروط الانغلاق",
-            "summary": "فيديو عربي مستقل مرتبط بموضوع Binary Operations and Closure.",
+            "id": 301,
+            "url": "https://www.youtube.com/watch?v=ZJeBDVMbhJE",
+            "title": "Proof Using Mathematical Induction - Summation Formulae (English)",
+            "summary": "English video selected for the book topic: Mathematical Induction.",
             "done": false,
             "questions": [
               {
-                "prompt": "Is subtraction closed on the positive integers?",
-                "answer": "No.",
-                "solution": "For example, 2−5=−3 is not a positive integer."
+                "prompt": "For an induction proof starting at n=1, what must the base case establish?",
+                "answer": "P(1) is true.",
+                "solution": "The base case anchors the chain at the first value in the claimed range."
               },
               {
-                "prompt": "What makes an operation binary on S?",
-                "answer": "It maps every pair in S×S to one element of S.",
-                "solution": "The operation must be defined for every ordered input pair and remain within S."
+                "prompt": "In the inductive step, what is assumed and what is proved?",
+                "answer": "Assume P(k), then prove P(k+1).",
+                "solution": "The assumption is the induction hypothesis; the target is the next integer case."
               },
               {
-                "prompt": "Is addition closed on the integers?",
-                "answer": "Yes.",
-                "solution": "The sum of any two integers is an integer."
+                "prompt": "Why do base case and inductive step prove all n≥1?",
+                "answer": "They establish the first case and connect every case to its successor.",
+                "solution": "Starting at 1, repeated application of the implication reaches each positive integer."
               }
             ]
           }
@@ -1734,30 +476,30 @@
       },
       {
         "section": "3.2",
-        "title": "Operation Tables",
-        "summary": "An operation table records the result for each ordered pair of elements. Row and column labels show how to evaluate products and inspect identity, commutativity, or other properties.",
+        "title": "The Structure of an Induction Proof",
+        "summary": "A reliable proof names the proposition P(n), states the base case, writes the induction hypothesis precisely, and derives the next case without assuming the conclusion.",
         "videos": [
           {
-            "id": 502,
-            "url": "https://www.youtube.com/watch?v=DG45qTfO0JE",
-            "title": "أمثلة على العمليات والبنى الجبرية",
-            "summary": "فيديو عربي مستقل مرتبط بموضوع Operation Tables.",
+            "id": 302,
+            "url": "https://www.youtube.com/watch?v=t-9XQHh6idk",
+            "title": "How to Prove by Induction | Proofs (English)",
+            "summary": "English video selected for the book topic: The Structure of an Induction Proof.",
             "done": false,
             "questions": [
               {
-                "prompt": "In an operation table, how do you find a*b?",
-                "answer": "Read the entry in row a and column b.",
-                "solution": "The row gives the first operand and the column the second operand."
+                "prompt": "When proving 1+3+…+(2n−1)=n², what is the induction hypothesis?",
+                "answer": "Assume 1+3+…+(2k−1)=k².",
+                "solution": "The hypothesis is the statement for an arbitrary fixed k; it does not yet assert the k+1 case."
               },
               {
-                "prompt": "What table pattern indicates commutativity?",
-                "answer": "The table is symmetric across its main diagonal.",
-                "solution": "a*b and b*a appear in mirrored cells and must be equal for every pair."
+                "prompt": "What is the new term when moving from the sum through k to the sum through k+1?",
+                "answer": "2k+1.",
+                "solution": "The (k+1)th odd number is 2(k+1)−1=2k+1."
               },
               {
-                "prompt": "What does a row of unchanged labels indicate for candidate e?",
-                "answer": "It may show e is a left or right identity, depending on its row/column position.",
-                "solution": "Check whether combining e with every element returns that element in both operand orders."
+                "prompt": "What should the final line of the inductive step establish?",
+                "answer": "The formula for P(k+1).",
+                "solution": "After using the hypothesis, simplify until the expression equals the claimed right side for k+1."
               }
             ]
           }
@@ -1765,30 +507,30 @@
       },
       {
         "section": "3.3",
-        "title": "Associativity, Commutativity, Identity, and Idempotents",
-        "summary": "Associativity changes grouping without changing order; commutativity swaps the operands; an identity leaves each element unchanged; an idempotent element satisfies a*a=a.",
+        "title": "Strong Induction",
+        "summary": "Strong induction assumes all earlier cases from the starting point through k, then uses them to prove P(k+1). It is useful when a case depends on several smaller cases, such as decompositions or recurrence rules.",
         "videos": [
           {
-            "id": 503,
-            "url": "https://www.youtube.com/watch?v=7THRadthJ_I",
-            "title": "خواص الزمر: الإبدال وعدم الإبدال",
-            "summary": "فيديو عربي مستقل مرتبط بموضوع Associativity, Commutativity, Identity, and Idempotents.",
+            "id": 303,
+            "url": "https://www.youtube.com/watch?v=-vJhahLdmLI",
+            "title": "Proof by Strong Induction (English)",
+            "summary": "English video selected for the book topic: Strong Induction.",
             "done": false,
             "questions": [
               {
-                "prompt": "Is integer addition associative?",
-                "answer": "Yes.",
-                "solution": "For all integers a,b,c, (a+b)+c=a+(b+c)."
+                "prompt": "What is assumed in the strong-induction step for P(k+1)?",
+                "answer": "P(n) for every starting value n through k.",
+                "solution": "Strong induction provides the whole earlier interval as the hypothesis."
               },
               {
-                "prompt": "Is integer subtraction commutative?",
-                "answer": "No.",
-                "solution": "For example, 7−2=5 while 2−7=−5."
+                "prompt": "A proof needs a representation of n using smaller values. Why might strong induction help?",
+                "answer": "The decomposition may use any earlier case, not only k.",
+                "solution": "The hypothesis includes all smaller cases that could appear in the decomposition."
               },
               {
-                "prompt": "In (ℤ₆, multiplication mod 6), is 3 idempotent?",
+                "prompt": "Does strong induction require checking its base cases?",
                 "answer": "Yes.",
-                "solution": "3×3=9, and 9 mod 6=3."
+                "solution": "The chain still needs enough verified starting cases to support the recurrence or decomposition."
               }
             ]
           }
@@ -1796,30 +538,30 @@
       },
       {
         "section": "3.4",
-        "title": "Semigroups and Monoids",
-        "summary": "A semigroup is a set with a closed associative binary operation. A monoid is a semigroup that also has an identity element, which must work on both sides.",
+        "title": "Recursive Definitions",
+        "summary": "A recursive definition specifies initial objects and rules that build new objects from previously defined ones. Both parts are required to determine exactly which values or structures belong.",
         "videos": [
           {
-            "id": 504,
-            "url": "https://www.youtube.com/watch?v=Yp33AKL-_U0",
-            "title": "البنيات الجبرية من الصهارة إلى الزمرة",
-            "summary": "فيديو عربي مستقل مرتبط بموضوع Semigroups and Monoids.",
+            "id": 304,
+            "url": "https://www.youtube.com/watch?v=j-7BQ6V5ZPo",
+            "title": "Revisiting Recursive Definitions (English)",
+            "summary": "English video selected for the book topic: Recursive Definitions.",
             "done": false,
             "questions": [
               {
-                "prompt": "Is (ℤ,+) a monoid?",
-                "answer": "Yes, with identity 0.",
-                "solution": "Integer addition is closed and associative, and 0+a=a+0=a."
+                "prompt": "Given a₁=4 and aₙ=aₙ₋₁+3, find a₄.",
+                "answer": "13.",
+                "solution": "The terms are 4,7,10,13, so a₄=13."
               },
               {
-                "prompt": "Why is (positive integers, +) not a monoid?",
-                "answer": "It has no additive identity in the set.",
-                "solution": "The required identity is 0, which is not a positive integer."
+                "prompt": "What happens if a recursive definition omits all initial values?",
+                "answer": "It does not uniquely determine a sequence.",
+                "solution": "The recurrence can generate later terms only after a starting value is supplied."
               },
               {
-                "prompt": "What extra property does a monoid have beyond a semigroup?",
-                "answer": "A two-sided identity element.",
-                "solution": "Both structures require a closed associative operation; only a monoid requires identity."
+                "prompt": "For F₁=F₂=1 and Fₙ=Fₙ₋₁+Fₙ₋₂, find F₆.",
+                "answer": "8.",
+                "solution": "The sequence is 1,1,2,3,5,8; therefore F₆=8."
               }
             ]
           }
@@ -1827,30 +569,30 @@
       },
       {
         "section": "3.5",
-        "title": "The Free Monoid of Strings",
-        "summary": "All finite strings over an alphabet form a monoid under concatenation. Concatenation is associative, and the empty string is its identity; generally it is not commutative.",
+        "title": "Recursive Algorithms: Base Case and Recursive Case",
+        "summary": "A recursive algorithm solves a smaller instance of the same problem. Its base case stops recursion; its recursive case must reduce the input toward that base case and combine returned results correctly.",
         "videos": [
           {
-            "id": 505,
-            "url": "https://www.youtube.com/watch?v=WU5CFhl9PWI",
-            "title": "مقدمة عربية في أنصاف الزمر",
-            "summary": "فيديو عربي مستقل مرتبط بموضوع The Free Monoid of Strings.",
+            "id": 305,
+            "url": "https://www.youtube.com/watch?v=d5Ru22xhqJU",
+            "title": "Recursive Algorithms (English)",
+            "summary": "English video selected for the book topic: Recursive Algorithms: Base Case and Recursive Case.",
             "done": false,
             "questions": [
               {
-                "prompt": "What is the identity string for concatenation?",
-                "answer": "The empty string ε.",
-                "solution": "For every string w, εw=wε=w."
+                "prompt": "What is the base case of factorial n when n is a nonnegative integer?",
+                "answer": "0! = 1.",
+                "solution": "The recursive computation stops at zero and returns 1."
               },
               {
-                "prompt": "Compute “ab” concatenated with “c”.",
-                "answer": "“abc”.",
-                "solution": "Concatenation appends the second string after the first."
+                "prompt": "If factorial(n)=n·factorial(n−1), how is the input reduced?",
+                "answer": "Each call decreases n by 1.",
+                "solution": "The calls move toward n=0, the stopping case."
               },
               {
-                "prompt": "Is string concatenation commutative?",
-                "answer": "No, in general.",
-                "solution": "For example, “ab”·“c”=“abc”, while “c”·“ab”=“cab”."
+                "prompt": "Why is a recursive function with no reachable base case unsafe?",
+                "answer": "It may continue calling itself without terminating.",
+                "solution": "No call returns at a stopping point, so the recursion can continue indefinitely or exhaust resources."
               }
             ]
           }
@@ -1858,30 +600,30 @@
       },
       {
         "section": "3.6",
-        "title": "Subsemigroups and Submonoids",
-        "summary": "A subsemigroup is a nonempty subset closed under the inherited operation. A submonoid is a subsemigroup that contains the ambient monoid’s identity and uses it as its identity.",
+        "title": "Recursion Trees and the Fibonacci Function",
+        "summary": "A recursion tree displays the calls spawned by a recursive computation. Fibonacci recursion repeats many subproblems, explaining its rapid call growth and why memoization or iteration can be more efficient.",
         "videos": [
           {
-            "id": 506,
-            "url": "https://www.youtube.com/watch?v=qw4NSnDKNgA",
-            "title": "نصف الزمرة: تعريف وأمثلة",
-            "summary": "فيديو عربي مستقل مرتبط بموضوع Subsemigroups and Submonoids.",
+            "id": 306,
+            "url": "https://www.youtube.com/watch?v=cDdSVCcugxg",
+            "title": "Solving Recurrences: Fibonacci with a Recursion Tree (English)",
+            "summary": "English video selected for the book topic: Recursion Trees and the Fibonacci Function.",
             "done": false,
             "questions": [
               {
-                "prompt": "Is the even integers a subsemigroup of (ℤ,+)?",
-                "answer": "Yes.",
-                "solution": "The sum of two even integers is even, so the subset is closed under addition."
+                "prompt": "Using F₁=F₂=1, what is F₇?",
+                "answer": "13.",
+                "solution": "Continue 1,1,2,3,5,8,13; the seventh term is 13."
               },
               {
-                "prompt": "Is the positive integers a submonoid of (ℤ,+)?",
-                "answer": "No.",
-                "solution": "They omit the identity 0, so they cannot be a submonoid under addition."
+                "prompt": "Why does naïve recursive Fibonacci repeat work?",
+                "answer": "Different calls compute the same smaller Fibonacci values.",
+                "solution": "For example, computing F₅ requires F₄ and F₃; computing F₄ also requires F₃. That repeats the F₃ computation."
               },
               {
-                "prompt": "What must be checked first for a candidate subsemigroup?",
-                "answer": "Closure under the inherited operation.",
-                "solution": "For every two members of the subset, their operation result must also belong to it."
+                "prompt": "What does each level of a recursion tree represent?",
+                "answer": "Calls made at the corresponding depth of recursion.",
+                "solution": "The root is the initial call; child nodes are calls it makes, and later levels continue this pattern."
               }
             ]
           }
@@ -1889,30 +631,30 @@
       },
       {
         "section": "3.7",
-        "title": "Homomorphisms and Isomorphisms",
-        "summary": "A homomorphism preserves the operation: mapping a product gives the product of mapped elements. An isomorphism is a bijective homomorphism, showing that two structures have the same algebraic form.",
+        "title": "Recursive Searching: Binary Search",
+        "summary": "Binary search compares the target with the middle item of a sorted list, then recursively searches only the half that could still contain it. Each step reduces the search interval substantially.",
         "videos": [
           {
-            "id": 507,
-            "url": "https://www.youtube.com/watch?v=iyc0rHFzRS8",
-            "title": "التشاكلات الجبرية: أمثلة",
-            "summary": "فيديو عربي مستقل مرتبط بموضوع Homomorphisms and Isomorphisms.",
+            "id": 307,
+            "url": "https://www.youtube.com/watch?v=ZmOEkt7029g",
+            "title": "Searching Algorithms: Binary Search (English)",
+            "summary": "English video selected for the book topic: Recursive Searching: Binary Search.",
             "done": false,
             "questions": [
               {
-                "prompt": "For φ(n)=2n from (ℤ,+) to (ℤ,+), does φ preserve addition?",
-                "answer": "Yes.",
-                "solution": "φ(a+b)=2(a+b)=2a+2b=φ(a)+φ(b)."
+                "prompt": "Can binary search be applied directly to an unsorted list?",
+                "answer": "No, the list must be sorted.",
+                "solution": "The midpoint comparison determines which half to discard only when order is known."
               },
               {
-                "prompt": "What extra condition turns a homomorphism into an isomorphism?",
-                "answer": "It must be bijective.",
-                "solution": "A bijective operation-preserving map pairs the structures exactly while preserving their operation."
+                "prompt": "For sorted [2,4,6,8,10,12,14], what is the first middle value?",
+                "answer": "8.",
+                "solution": "The central item is the fourth value, 8."
               },
               {
-                "prompt": "If φ(a*b)=φ(a)*φ(b) for all a,b, what property does φ have?",
-                "answer": "It is a homomorphism.",
-                "solution": "Preserving the binary operation is the defining homomorphism condition."
+                "prompt": "What is a natural failure base case for binary search?",
+                "answer": "The search interval is empty.",
+                "solution": "If no elements remain, the target is not in the list."
               }
             ]
           }
@@ -1920,30 +662,61 @@
       },
       {
         "section": "3.8",
-        "title": "Powers and Idempotents",
-        "summary": "Powers repeat an element under an associative operation, with aⁿ formed from n copies of a. Idempotents satisfy a²=a, so repeated positive powers remain equal to that element.",
+        "title": "Recursive Sorting: Merge Sort",
+        "summary": "Merge sort recursively divides a list into smaller lists, sorts them, and merges sorted pieces. Splitting reaches single-item base cases, and merging preserves order while combining all items.",
         "videos": [
           {
-            "id": 508,
-            "url": "https://www.youtube.com/watch?v=hiIvRTezCGU",
-            "title": "الزمرة الدورية وقوى عناصرها",
-            "summary": "فيديو عربي مستقل مرتبط بموضوع Powers and Idempotents.",
+            "id": 308,
+            "url": "https://www.youtube.com/watch?v=e5ik2UGjHBk",
+            "title": "Sorting Algorithm: Merge Sort (English)",
+            "summary": "English video selected for the book topic: Recursive Sorting: Merge Sort.",
             "done": false,
             "questions": [
               {
-                "prompt": "If a²=a in a semigroup, what is a³?",
-                "answer": "a.",
-                "solution": "a³=a²*a=a*a=a."
+                "prompt": "What are the base cases in merge sort?",
+                "answer": "Lists of size 0 or 1 are already sorted.",
+                "solution": "No reordering is needed when at most one element exists."
               },
               {
-                "prompt": "In (ℤ₅,+₅), what is 3+₅3?",
-                "answer": "1.",
-                "solution": "3+3=6, and 6 mod 5=1."
+                "prompt": "Merge [1,4] and [2,3].",
+                "answer": "[1,2,3,4].",
+                "solution": "Compare the fronts in order: take 1, then 2, then 3, then 4."
               },
               {
-                "prompt": "What equation defines an idempotent element?",
-                "answer": "a*a=a.",
-                "solution": "Applying the operation to the element with itself leaves it unchanged."
+                "prompt": "Why must each merge step preserve sorted order?",
+                "answer": "Because the final list is built from sorted sublists in increasing order.",
+                "solution": "At each step choose the smaller available front value, so no smaller remaining item is skipped."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "section": "3.9",
+        "title": "Induction versus Recursion",
+        "summary": "Induction is a proof technique that establishes propositions over a sequence of cases. Recursion is a definition or algorithm that refers to smaller instances; their structures are related but their purposes differ.",
+        "videos": [
+          {
+            "id": 309,
+            "url": "https://www.youtube.com/watch?v=YSzLi5vllx0",
+            "title": "Induction and Recursion (English translated audio)",
+            "summary": "English video selected for the book topic: Induction versus Recursion.",
+            "done": false,
+            "questions": [
+              {
+                "prompt": "Is mathematical induction itself an algorithm for computing a value?",
+                "answer": "No; it is a proof method.",
+                "solution": "Induction proves a statement across integer cases rather than producing a computed sequence of outputs."
+              },
+              {
+                "prompt": "What does recursion do that induction does not necessarily do?",
+                "answer": "Defines or computes an object through smaller instances.",
+                "solution": "A recursive rule calls or refers to earlier/smaller cases to construct its result."
+              },
+              {
+                "prompt": "What common structure appears in both induction and recursion?",
+                "answer": "A starting/base case and a step involving smaller or succeeding cases.",
+                "solution": "Both use a base case and a rule that connects cases, though they serve proof and computation respectively."
               }
             ]
           }
@@ -1951,30 +724,30 @@
       },
       {
         "section": "4.1",
-        "title": "Properties of Operations",
-        "summary": "Closure, associativity, commutativity, identities, and idempotence are independent properties. Identify each directly from its definition instead of inferring one law from another.",
+        "title": "Proof Templates",
+        "summary": "The chapter’s proof templates organize ordinary induction and strong induction into explicit base and step phases. Stating the proposition and hypothesis clearly makes the logical dependency visible.",
         "videos": [
           {
-            "id": 509,
-            "url": "https://www.youtube.com/watch?v=5B05dE2O3jM",
-            "title": "العملية الثنائية وخواصها",
-            "summary": "فيديو عربي مستقل مرتبط بموضوع Properties of Operations.",
+            "id": 310,
+            "url": "https://www.youtube.com/watch?v=OFU64V8rEDM",
+            "title": "Proof Using Mathematical Induction: Inequalities (English)",
+            "summary": "English video selected for the book topic: Proof Templates.",
             "done": false,
             "questions": [
               {
-                "prompt": "Does associativity imply commutativity?",
-                "answer": "No.",
-                "solution": "String concatenation is associative but not commutative."
+                "prompt": "Which proof template uses only P(k) to establish P(k+1)?",
+                "answer": "Ordinary induction.",
+                "solution": "Its induction hypothesis assumes the single arbitrary case P(k)."
               },
               {
-                "prompt": "Is multiplication on ℤ closed?",
-                "answer": "Yes.",
-                "solution": "The product of any two integers is an integer."
+                "prompt": "Which template assumes all cases from the base through k?",
+                "answer": "Strong induction.",
+                "solution": "That broader hypothesis supports proofs using multiple earlier cases."
               },
               {
-                "prompt": "What must be true of identity e?",
-                "answer": "e*a=a and a*e=a for every a.",
-                "solution": "Identity must leave each element unchanged from both sides."
+                "prompt": "Why should P(n) be written before the proof begins?",
+                "answer": "It fixes exactly what the base case and step must establish.",
+                "solution": "A clear proposition prevents changing the claim or proving a weaker statement mid-proof."
               }
             ]
           }
@@ -1982,377 +755,30 @@
       },
       {
         "section": "4.2",
-        "title": "The Hierarchy of Structures",
-        "summary": "Algebraic structures add axioms in stages: a semigroup requires an associative operation, a monoid adds identity, and a group adds inverses. Extra commutativity gives an Abelian group.",
+        "title": "Useful Facts to Recognize",
+        "summary": "Recognize factorial values, sequence recurrences, divisibility patterns, and standard identities that simplify induction proofs. The induction hypothesis should be applied only after the next case is written accurately.",
         "videos": [
           {
-            "id": 510,
-            "url": "https://www.youtube.com/watch?v=T8dmPs9qZ4A",
-            "title": "ضرب البنى الجزئية وأمثلة عليها",
-            "summary": "فيديو عربي مستقل مرتبط بموضوع The Hierarchy of Structures.",
+            "id": 311,
+            "url": "https://www.youtube.com/watch?v=Qzy6hHgyb1g",
+            "title": "Divisibility (English)",
+            "summary": "English video selected for the book topic: Useful Facts to Recognize.",
             "done": false,
             "questions": [
               {
-                "prompt": "What property distinguishes a monoid from a semigroup?",
-                "answer": "A monoid has an identity.",
-                "solution": "Both require closure and associativity; identity is the additional monoid axiom."
+                "prompt": "What is 5!?",
+                "answer": "120.",
+                "solution": "5!=5·4·3·2·1=120."
               },
               {
-                "prompt": "What extra axiom turns a monoid into a group?",
-                "answer": "Every element has an inverse.",
-                "solution": "A group is a monoid in which each element can combine with an inverse to yield identity."
-              },
-              {
-                "prompt": "What is an Abelian group?",
-                "answer": "A group whose operation is commutative.",
-                "solution": "It satisfies all group axioms plus a*b=b*a for all elements."
-              }
-            ]
-          }
-        ]
-      },
-      {
-        "section": "4.3",
-        "title": "Basic Theorems and Counting Facts",
-        "summary": "An operation on a finite n-element set is determined by one of n outputs for each of n² input pairs, giving nⁿ² binary operations. Identities are unique, and structure-preserving maps obey their defining laws.",
-        "videos": [
-          {
-            "id": 511,
-            "url": "https://www.youtube.com/watch?v=b7ebD2g0lhI",
-            "title": "مبرهنة أساسية في الزمر الجزئية",
-            "summary": "فيديو عربي مستقل مرتبط بموضوع Basic Theorems and Counting Facts.",
-            "done": false,
-            "questions": [
-              {
-                "prompt": "How many binary operations exist on a 2-element set?",
-                "answer": "16.",
-                "solution": "There are 2²=4 ordered input pairs, with 2 output choices each: 2⁴=16."
-              },
-              {
-                "prompt": "Can a monoid have two distinct identity elements?",
-                "answer": "No.",
-                "solution": "If e and f are identities, e=e*f=f, so they must be equal."
-              },
-              {
-                "prompt": "How many entries are in an operation table for an n-element set?",
-                "answer": "n².",
-                "solution": "There is one cell for each ordered pair from S×S."
-              }
-            ]
-          }
-        ]
-      }
-    ]
-  },
-  {
-    "title": "Chapter 6: Groups",
-    "summary": "Groups extend monoids by requiring inverses. The chapter studies finite group tables and properties, subgroups, cyclic structures, cosets, permutations, and operation-preserving maps.",
-    "topics": [
-      {
-        "section": "3.1",
-        "title": "Groups and Abelian Groups",
-        "summary": "A group has a closed associative operation, an identity, and an inverse for every element. If the operation is also commutative, the group is Abelian.",
-        "videos": [
-          {
-            "id": 601,
-            "url": "https://www.youtube.com/watch?v=e9aRDGYXGa0&t=2s",
-            "title": "تعريف الزمرة والزمر الإبدالية",
-            "summary": "شرح عربي لموضوع Groups and Abelian Groups، مع توجيه الفيديو إلى الجزء المرتبط بالدرس.",
-            "done": false,
-            "questions": [
-              {
-                "prompt": "What is the identity in (ℤ,+)?",
-                "answer": "0.",
-                "solution": "For every integer a, a+0=0+a=a."
-              },
-              {
-                "prompt": "What is the additive inverse of 5 in (ℤ,+)?",
-                "answer": "−5.",
-                "solution": "5+(−5)=0, the identity for addition."
-              },
-              {
-                "prompt": "What extra property defines an Abelian group?",
-                "answer": "Commutativity.",
-                "solution": "An Abelian group satisfies a*b=b*a for every pair in addition to the group axioms."
-              }
-            ]
-          }
-        ]
-      },
-      {
-        "section": "3.2",
-        "title": "Cayley Tables of Groups",
-        "summary": "A Cayley table lists every group product. Each row and column contains all group elements once, and the table can reveal identity, inverses, commutativity, and group order.",
-        "videos": [
-          {
-            "id": 602,
-            "url": "https://www.youtube.com/watch?v=ej6svPp8HLs",
-            "title": "زمرة الأعداد الصحيحة Zn وأمثلتها",
-            "summary": "محاضرة عربية عن الزمر Zn وأمثلتها؛ تصلح للمراجعة على عمليات الزمر المنتهية وجداولها.",
-            "done": false,
-            "questions": [
-              {
-                "prompt": "How many entries does a Cayley table for a group of order 5 contain?",
-                "answer": "25.",
-                "solution": "There is one product entry for each ordered pair, so 5²=25."
-              },
-              {
-                "prompt": "How do you find the inverse of a in a Cayley table?",
-                "answer": "Find b such that a*b=e (and b*a=e).",
-                "solution": "The inverse is the element whose product with a gives the identity."
-              },
-              {
-                "prompt": "What table property indicates that a group is Abelian?",
-                "answer": "The table is symmetric across its main diagonal.",
-                "solution": "Symmetry means a*b=b*a for all pairs."
-              }
-            ]
-          }
-        ]
-      },
-      {
-        "section": "3.3",
-        "title": "Basic Properties of Groups",
-        "summary": "Group axioms imply cancellation, uniqueness of identity and inverses, and familiar inverse rules. These properties can be proved from the axioms rather than added as separate assumptions.",
-        "videos": [
-          {
-            "id": 603,
-            "url": "https://www.youtube.com/watch?v=lKDkHfMxYRI&t=2s",
-            "title": "خواص الزمر الأساسية",
-            "summary": "شرح عربي لموضوع Basic Properties of Groups، مع توجيه الفيديو إلى الجزء المرتبط بالدرس.",
-            "done": false,
-            "questions": [
-              {
-                "prompt": "In a group, can an element have two different inverses?",
-                "answer": "No; its inverse is unique.",
-                "solution": "If b and c are both inverses of a, associativity gives b=b(ac)=(ba)c=c."
-              },
-              {
-                "prompt": "What is (ab)⁻¹ in a group?",
-                "answer": "b⁻¹a⁻¹.",
-                "solution": "Reverse the order: (ab)(b⁻¹a⁻¹)=a(bb⁻¹)a⁻¹=e."
-              },
-              {
-                "prompt": "Does every group operation permit cancellation?",
-                "answer": "Yes.",
-                "solution": "Multiply both sides by the inverse of the common factor and use associativity and identity."
-              }
-            ]
-          }
-        ]
-      },
-      {
-        "section": "3.4",
-        "title": "Subgroups",
-        "summary": "A subgroup is a subset that is itself a group under the inherited operation. It contains the identity and is closed under the operation and inverses; a standard subgroup test can combine these checks.",
-        "videos": [
-          {
-            "id": 604,
-            "url": "https://www.youtube.com/watch?v=ntTHs72JuJQ",
-            "title": "الزمر الجزئية",
-            "summary": "شرح عربي لموضوع Subgroups، مع توجيه الفيديو إلى الجزء المرتبط بالدرس.",
-            "done": false,
-            "questions": [
-              {
-                "prompt": "Is {0,3,6,9} a subgroup of (ℤ₁₂,+₁₂)?",
-                "answer": "Yes.",
-                "solution": "It contains 0 and is closed under addition modulo 12 and additive inverses."
-              },
-              {
-                "prompt": "Must every subgroup contain the group identity?",
-                "answer": "Yes.",
-                "solution": "The identity is required by the group axioms for the subset under its inherited operation."
-              },
-              {
-                "prompt": "Is {1,2} a subgroup of (ℤ,+)?",
-                "answer": "No.",
-                "solution": "It is not closed under addition, since 1+2=3 is absent."
-              }
-            ]
-          }
-        ]
-      },
-      {
-        "section": "3.5",
-        "title": "Order of an Element and Cyclic Groups",
-        "summary": "The order of an element is the smallest positive power that yields identity. A cyclic group is generated by one element, whose repeated powers or multiples produce every group element.",
-        "videos": [
-          {
-            "id": 605,
-            "url": "https://www.youtube.com/watch?v=dVyF_J-Ol2g",
-            "title": "رتبة العنصر والزمر الدورية",
-            "summary": "شرح عربي لموضوع Order of an Element and Cyclic Groups، مع توجيه الفيديو إلى الجزء المرتبط بالدرس.",
-            "done": false,
-            "questions": [
-              {
-                "prompt": "Find the order of 3 in (ℤ₁₂,+₁₂).",
-                "answer": "4.",
-                "solution": "The multiples are 3,6,9,0; the first positive k with 3k≡0 mod 12 is k=4."
-              },
-              {
-                "prompt": "How many elements are in the cyclic group generated by an element of order 6?",
-                "answer": "6.",
-                "solution": "Its distinct powers repeat at the first positive exponent 6, giving six elements."
-              },
-              {
-                "prompt": "What does it mean for a group to be cyclic?",
-                "answer": "One element generates the entire group.",
-                "solution": "Every group element is a power or integer multiple of that generator."
-              }
-            ]
-          }
-        ]
-      },
-      {
-        "section": "3.6",
-        "title": "Cosets and Lagrange’s Theorem",
-        "summary": "A coset translates a subgroup by a fixed group element. Cosets partition a finite group into equal-sized sets, so Lagrange’s theorem says the subgroup order divides the group order.",
-        "videos": [
-          {
-            "id": 606,
-            "url": "https://www.youtube.com/watch?v=1W_1jUsmpYw",
-            "title": "الفئات الجانبية ومبرهنة لاغرانج",
-            "summary": "شرح عربي لموضوع Cosets and Lagrange’s Theorem، مع توجيه الفيديو إلى الجزء المرتبط بالدرس.",
-            "done": false,
-            "questions": [
-              {
-                "prompt": "If |G|=12 and H is a subgroup, which values can |H| have?",
-                "answer": "1, 2, 3, 4, 6, or 12.",
-                "solution": "Lagrange’s theorem requires the subgroup order to be a positive divisor of 12."
-              },
-              {
-                "prompt": "How many left cosets does a subgroup H of size 3 have in a group of size 12?",
-                "answer": "4.",
-                "solution": "The index is |G|/|H|=12/3=4."
-              },
-              {
-                "prompt": "Do distinct left cosets of H overlap?",
-                "answer": "No; they are disjoint.",
-                "solution": "Cosets either coincide or are disjoint, and together partition G."
-              }
-            ]
-          }
-        ]
-      },
-      {
-        "section": "3.7",
-        "title": "Permutation Groups",
-        "summary": "Permutations are bijections from a set to itself, and compose to form groups. The symmetric group Sₙ contains all n! permutations, with composition as its operation.",
-        "videos": [
-          {
-            "id": 607,
-            "url": "https://www.youtube.com/watch?v=OKcEJfJiO0s",
-            "title": "زمر التبديلات",
-            "summary": "شرح عربي لموضوع Permutation Groups، مع توجيه الفيديو إلى الجزء المرتبط بالدرس.",
-            "done": false,
-            "questions": [
-              {
-                "prompt": "How many elements are in S₃?",
-                "answer": "6.",
-                "solution": "There are 3!=3·2·1=6 permutations of three objects."
-              },
-              {
-                "prompt": "What is the identity permutation?",
-                "answer": "The permutation that leaves every element fixed.",
-                "solution": "Composing it with any permutation changes nothing."
-              },
-              {
-                "prompt": "Are permutations under composition generally commutative?",
-                "answer": "No.",
-                "solution": "The order of applying two rearrangements can change the resulting mapping."
-              }
-            ]
-          }
-        ]
-      },
-      {
-        "section": "3.8",
-        "title": "Homomorphisms and Isomorphisms of Groups",
-        "summary": "A group homomorphism preserves the operation and therefore maps identity and inverses consistently. A group isomorphism is a bijective homomorphism, identifying two groups with the same structure.",
-        "videos": [
-          {
-            "id": 608,
-            "url": "https://www.youtube.com/watch?v=f3g1AroWsh4",
-            "title": "التشاكلات والتماثلات بين الزمر",
-            "summary": "شرح عربي لموضوع Homomorphisms and Isomorphisms of Groups، مع توجيه الفيديو إلى الجزء المرتبط بالدرس.",
-            "done": false,
-            "questions": [
-              {
-                "prompt": "What does φ(ab)=φ(a)φ(b) express?",
-                "answer": "φ preserves the group operation; it is a homomorphism.",
-                "solution": "The image of the product equals the product of the images for all a,b."
-              },
-              {
-                "prompt": "What extra property makes a group homomorphism an isomorphism?",
-                "answer": "Bijectivity.",
-                "solution": "A bijection preserving the operation matches all elements of the two group structures."
-              },
-              {
-                "prompt": "If φ is a group homomorphism, what is φ(e)?",
-                "answer": "The identity in the target group.",
-                "solution": "φ(e)=φ(e·e)=φ(e)·φ(e), so φ(e) must be idempotent in the target group, whose only idempotent is its identity."
-              }
-            ]
-          }
-        ]
-      },
-      {
-        "section": "4.1",
-        "title": "Standard Examples of Groups",
-        "summary": "Integers under addition, modular addition, nonzero residues under multiplication, and permutation groups illustrate different group operations. Check each example against closure, associativity, identity, and inverses.",
-        "videos": [
-          {
-            "id": 609,
-            "url": "https://www.youtube.com/watch?v=7cBMaUD9dG8",
-            "title": "أمثلة قياسية للزمر",
-            "summary": "شرح عربي لموضوع Standard Examples of Groups، مع توجيه الفيديو إلى الجزء المرتبط بالدرس.",
-            "done": false,
-            "questions": [
-              {
-                "prompt": "Is (ℤ₇,+₇) a group?",
-                "answer": "Yes.",
-                "solution": "Modular addition is closed and associative, has identity 0, and each residue has an additive inverse."
-              },
-              {
-                "prompt": "What is the identity in (ℤ₅\\{0}, multiplication mod 5)?",
+                "prompt": "What is the base value of 0!?",
                 "answer": "1.",
-                "solution": "Multiplying any nonzero residue by 1 leaves it unchanged."
+                "solution": "By definition, 0!=1; this also anchors the recursive factorial rule."
               },
               {
-                "prompt": "Is (ℤ,−) a group?",
-                "answer": "No.",
-                "solution": "Subtraction is not associative, and there is no two-sided identity for all integers."
-              }
-            ]
-          }
-        ]
-      },
-      {
-        "section": "4.2",
-        "title": "Theorems and Rules",
-        "summary": "Lagrange’s theorem restricts subgroup and element orders in finite groups. Inverse, cancellation, and homomorphism rules follow from the group axioms and simplify calculations and proofs.",
-        "videos": [
-          {
-            "id": 610,
-            "url": "https://www.youtube.com/watch?v=DHL6hhKkw28",
-            "title": "مبرهنات وقواعد في نظرية الزمر",
-            "summary": "شرح عربي لموضوع Theorems and Rules، مع توجيه الفيديو إلى الجزء المرتبط بالدرس.",
-            "done": false,
-            "questions": [
-              {
-                "prompt": "If a finite group has order 10, can it have a subgroup of order 4?",
-                "answer": "No.",
-                "solution": "4 does not divide 10, so this contradicts Lagrange’s theorem."
-              },
-              {
-                "prompt": "If an element has order 6, what must the group order be divisible by?",
-                "answer": "6.",
-                "solution": "The element generates a cyclic subgroup of order 6, which must divide the finite group order."
-              },
-              {
-                "prompt": "In any group, simplify (ab)⁻¹.",
-                "answer": "b⁻¹a⁻¹.",
-                "solution": "Check by multiplying ab by b⁻¹a⁻¹ and using associativity and inverses."
+                "prompt": "Is k³−k divisible by 3 for every integer k?",
+                "answer": "Yes.",
+                "solution": "k³−k=k(k−1)(k+1), the product of three consecutive integers, one of which is divisible by 3."
               }
             ]
           }
@@ -2360,30 +786,30 @@
       },
       {
         "section": "4.3",
-        "title": "Counting Facts",
-        "summary": "A finite group of order n has n elements, its subgroups have divisor orders, and Sₙ has n! elements. Counting these structures uses factorials, divisibility, and element orders.",
+        "title": "Recursion Rules and Costs",
+        "summary": "A recursive procedure needs a valid base case, smaller recursive inputs, and a finite path to termination. Its call tree helps count work and identify repeated subproblems or costly branching.",
         "videos": [
           {
-            "id": 611,
-            "url": "https://www.youtube.com/watch?v=PMGkDskGeok",
-            "title": "حقائق العد في زمر التبديلات",
-            "summary": "شرح عربي لموضوع Counting Facts، مع توجيه الفيديو إلى الجزء المرتبط بالدرس.",
+            "id": 312,
+            "url": "https://www.youtube.com/watch?v=QaAQ-bKCUME",
+            "title": "Recurrence Relations (English)",
+            "summary": "English video selected for the book topic: Recursion Rules and Costs.",
             "done": false,
             "questions": [
               {
-                "prompt": "How many permutations are there of 4 distinct objects?",
-                "answer": "24.",
-                "solution": "There are 4!=4·3·2·1=24 bijections."
+                "prompt": "For n≥0, a recurrence T(n)=T(n−1)+1 makes one smaller call. How many calls are made before n reaches 0, starting at n?",
+                "answer": "n+1 calls, including the initial call.",
+                "solution": "The inputs are n,n−1,…,1,0, which contains n+1 values. Independent check: there are n decrements to reach zero plus the initial call."
               },
               {
-                "prompt": "Can a group of order 15 have a subgroup of order 6?",
-                "answer": "No.",
-                "solution": "6 is not a divisor of 15."
+                "prompt": "Why is naïve Fibonacci recursion expensive?",
+                "answer": "It recomputes overlapping subproblems many times.",
+                "solution": "The recursion tree contains repeated calls for identical smaller indices."
               },
               {
-                "prompt": "If |G|=8, what are the possible orders of an element in G?",
-                "answer": "1, 2, 4, or 8.",
-                "solution": "Each element order divides |G| by Lagrange’s theorem."
+                "prompt": "What is one way to avoid repeated Fibonacci work?",
+                "answer": "Store computed values or use an iterative loop.",
+                "solution": "Memoization reuses previous results; iteration computes each term once in order."
               }
             ]
           }
