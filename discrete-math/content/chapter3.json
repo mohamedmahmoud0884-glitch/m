@@ -69,9 +69,9 @@
       "videos": [
         {
           "id": 303,
-          "url": "https://www.youtube.com/watch?v=G1lxhtUqbxw",
-          "title": "الاستقراء الرياضي القوي",
-          "summary": "فيديو عربي مستقل مرتبط بموضوع Strong Induction.",
+          "url": "https://www.youtube.com/watch?v=-vJhahLdmLI",
+          "title": "Proof by Strong Induction (English)",
+          "summary": "English lesson aligned with Strong Induction.",
           "questions": [
             {
               "prompt": "What is assumed in the strong-induction step for P(k+1)?",
@@ -99,9 +99,9 @@
       "videos": [
         {
           "id": 304,
-          "url": "https://www.youtube.com/watch?v=hPbHWaWg78g",
-          "title": "الاستقراء الرياضي وتطبيقاته",
-          "summary": "فيديو عربي مستقل مرتبط بموضوع Recursive Definitions.",
+          "url": "https://www.youtube.com/watch?v=j-7BQ6V5ZPo",
+          "title": "Revisiting Recursive Definitions (English)",
+          "summary": "English lesson aligned with Recursive Definitions.",
           "questions": [
             {
               "prompt": "Given a₁=4 and aₙ=aₙ₋₁+3, find a₄.",
@@ -129,8 +129,8 @@
       "videos": [
         {
           "id": 305,
-          "url": "https://www.youtube.com/watch?v=rJyTfqdCvlk",
-          "title": "الاستدعاء الذاتي في الخوارزميات",
+          "url": "https://www.youtube.com/watch?v=UK8AzR9EMOE",
+          "title": "الدوال التكرارية: الحالة الأساسية والحالة التكرارية",
           "summary": "فيديو عربي مستقل مرتبط بموضوع Recursive Algorithms: Base Case and Recursive Case.",
           "questions": [
             {
@@ -159,9 +159,9 @@
       "videos": [
         {
           "id": 306,
-          "url": "https://www.youtube.com/watch?v=ZVEy04M0kR0",
-          "title": "الخوارزميات: الاستدعاء الذاتي وتحليلها",
-          "summary": "فيديو عربي مستقل مرتبط بموضوع Recursion Trees and the Fibonacci Function.",
+          "url": "https://www.youtube.com/watch?v=2l3cSfE885g",
+          "title": "Recursion Tree and Fibonacci (English)",
+          "summary": "English lesson aligned with Recursion Trees and the Fibonacci Function.",
           "questions": [
             {
               "prompt": "Using F₁=F₂=1, what is F₇?",
@@ -249,9 +249,9 @@
       "videos": [
         {
           "id": 309,
-          "url": "https://www.youtube.com/watch?v=YAGvr0KYl_o",
-          "title": "المتتاليات العودية وعلاقتها بالاستقراء",
-          "summary": "فيديو عربي مستقل مرتبط بموضوع Induction versus Recursion.",
+          "url": "https://www.youtube.com/watch?v=YSzLi5vllx0",
+          "title": "Induction and Recursion (English)",
+          "summary": "English lesson aligned with Induction versus Recursion.",
           "questions": [
             {
               "prompt": "Is mathematical induction itself an algorithm for computing a value?",
@@ -279,8 +279,8 @@
       "videos": [
         {
           "id": 310,
-          "url": "https://www.youtube.com/watch?v=2X4QsTo8fAs",
-          "title": "مراجعة عربية في الرياضيات المتقطعة",
+          "url": "https://www.youtube.com/watch?v=J5fscdCoTd0",
+          "title": "البرهان بالاستقراء الرياضي",
           "summary": "فيديو عربي مستقل مرتبط بموضوع Proof Templates.",
           "questions": [
             {

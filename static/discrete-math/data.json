@@ -512,8 +512,8 @@
         "videos": [
           {
             "id": 204,
-            "url": "https://www.youtube.com/watch?v=XHGFPkWjDu0",
-            "title": "المتتاليات الحسابية والهندسية",
+            "url": "https://www.youtube.com/watch?v=LoPrAu6sIgI",
+            "title": "حساب المتتاليات باستخدام الدوال التكرارية",
             "summary": "فيديو عربي مستقل مرتبط بموضوع Recursive Sequences and Explicit Formulas.",
             "done": false,
             "questions": [
@@ -543,9 +543,9 @@
         "videos": [
           {
             "id": 205,
-            "url": "https://www.youtube.com/watch?v=OU1auPtwyf4",
-            "title": "المجاميع والترميز التجميعي",
-            "summary": "فيديو عربي مستقل مرتبط بموضوع Summation Notation.",
+            "url": "https://www.youtube.com/watch?v=w9zIex42wnY",
+            "title": "Summations and Sigma Notation (English)",
+            "summary": "English lesson aligned with Summation Notation.",
             "done": false,
             "questions": [
               {
@@ -574,9 +574,9 @@
         "videos": [
           {
             "id": 206,
-            "url": "https://www.youtube.com/watch?v=xXZat9maenA",
-            "title": "محاضرة الخوارزميات",
-            "summary": "فيديو عربي مستقل مرتبط بموضوع What Is an Algorithm?.",
+            "url": "https://www.youtube.com/watch?v=oAEjrhiOK_o",
+            "title": "What Is an Algorithm? (English)",
+            "summary": "English lesson aligned with What Is an Algorithm?.",
             "done": false,
             "questions": [
               {
@@ -952,9 +952,9 @@
         "videos": [
           {
             "id": 303,
-            "url": "https://www.youtube.com/watch?v=G1lxhtUqbxw",
-            "title": "الاستقراء الرياضي القوي",
-            "summary": "فيديو عربي مستقل مرتبط بموضوع Strong Induction.",
+            "url": "https://www.youtube.com/watch?v=-vJhahLdmLI",
+            "title": "Proof by Strong Induction (English)",
+            "summary": "English lesson aligned with Strong Induction.",
             "done": false,
             "questions": [
               {
@@ -983,9 +983,9 @@
         "videos": [
           {
             "id": 304,
-            "url": "https://www.youtube.com/watch?v=hPbHWaWg78g",
-            "title": "الاستقراء الرياضي وتطبيقاته",
-            "summary": "فيديو عربي مستقل مرتبط بموضوع Recursive Definitions.",
+            "url": "https://www.youtube.com/watch?v=j-7BQ6V5ZPo",
+            "title": "Revisiting Recursive Definitions (English)",
+            "summary": "English lesson aligned with Recursive Definitions.",
             "done": false,
             "questions": [
               {
@@ -1014,8 +1014,8 @@
         "videos": [
           {
             "id": 305,
-            "url": "https://www.youtube.com/watch?v=rJyTfqdCvlk",
-            "title": "الاستدعاء الذاتي في الخوارزميات",
+            "url": "https://www.youtube.com/watch?v=UK8AzR9EMOE",
+            "title": "الدوال التكرارية: الحالة الأساسية والحالة التكرارية",
             "summary": "فيديو عربي مستقل مرتبط بموضوع Recursive Algorithms: Base Case and Recursive Case.",
             "done": false,
             "questions": [
@@ -1045,9 +1045,9 @@
         "videos": [
           {
             "id": 306,
-            "url": "https://www.youtube.com/watch?v=ZVEy04M0kR0",
-            "title": "الخوارزميات: الاستدعاء الذاتي وتحليلها",
-            "summary": "فيديو عربي مستقل مرتبط بموضوع Recursion Trees and the Fibonacci Function.",
+            "url": "https://www.youtube.com/watch?v=2l3cSfE885g",
+            "title": "Recursion Tree and Fibonacci (English)",
+            "summary": "English lesson aligned with Recursion Trees and the Fibonacci Function.",
             "done": false,
             "questions": [
               {
@@ -1138,9 +1138,9 @@
         "videos": [
           {
             "id": 309,
-            "url": "https://www.youtube.com/watch?v=YAGvr0KYl_o",
-            "title": "المتتاليات العودية وعلاقتها بالاستقراء",
-            "summary": "فيديو عربي مستقل مرتبط بموضوع Induction versus Recursion.",
+            "url": "https://www.youtube.com/watch?v=YSzLi5vllx0",
+            "title": "Induction and Recursion (English)",
+            "summary": "English lesson aligned with Induction versus Recursion.",
             "done": false,
             "questions": [
               {
@@ -1169,8 +1169,8 @@
         "videos": [
           {
             "id": 310,
-            "url": "https://www.youtube.com/watch?v=2X4QsTo8fAs",
-            "title": "مراجعة عربية في الرياضيات المتقطعة",
+            "url": "https://www.youtube.com/watch?v=J5fscdCoTd0",
+            "title": "البرهان بالاستقراء الرياضي",
             "summary": "فيديو عربي مستقل مرتبط بموضوع Proof Templates.",
             "done": false,
             "questions": [
@@ -1330,9 +1330,9 @@
         "videos": [
           {
             "id": 403,
-            "url": "https://www.youtube.com/watch?v=JYdKdPOF5Ho",
-            "title": "تمثيل العلاقات وخواصها",
-            "summary": "شرح عربي مرتبط بموضوع Representing Relations: Matrices and Directed Graphs.",
+            "url": "https://www.youtube.com/watch?v=SD3vOqCalfE",
+            "title": "Find Relation Matrix, Draw Graph, and Transitive Closure (English)",
+            "summary": "English lesson aligned with Representing Relations: Matrices and Directed Graphs.",
             "done": false,
             "questions": [
               {
@@ -1547,9 +1547,9 @@
         "videos": [
           {
             "id": 410,
-            "url": "https://www.youtube.com/watch?v=-dtH2kOiisI",
-            "title": "الدالة العكسية",
-            "summary": "شرح عربي مرتبط بموضوع Composition and Inverse of Functions.",
+            "url": "https://www.youtube.com/watch?v=aQefXelCN5Y",
+            "title": "Inverse Functions and Composition of Functions (English)",
+            "summary": "English lesson aligned with Composition and Inverse of Functions.",
             "done": false,
             "questions": [
               {
@@ -1609,9 +1609,9 @@
         "videos": [
           {
             "id": 412,
-            "url": "https://www.youtube.com/watch?v=-Fy6dFAvfIo",
-            "title": "العلاقة ضد التناظرية",
-            "summary": "شرح عربي مرتبط بموضوع Properties of Relations.",
+            "url": "https://www.youtube.com/watch?v=uGxPGT6boYQ",
+            "title": "Properties of Relations: Reflexive, Symmetric, Antisymmetric, Transitive (English)",
+            "summary": "English lesson aligned with Properties of Relations.",
             "done": false,
             "questions": [
               {
@@ -1640,9 +1640,9 @@
         "videos": [
           {
             "id": 413,
-            "url": "https://www.youtube.com/watch?v=6Rb7h25cvB4",
-            "title": "أنواع التطبيقات – الجزء الثاني",
-            "summary": "شرح عربي مرتبط بموضوع Properties of Functions and Counting Rules.",
+            "url": "https://www.youtube.com/watch?v=229MM9KQtyE",
+            "title": "Count the Number of Functions (English)",
+            "summary": "English lesson aligned with Properties of Functions and Counting Rules.",
             "done": false,
             "questions": [
               {
